@@ -1,0 +1,1310 @@
+# Checked notes about the questions English learners ask most often.
+# For these questions Lumen shows the note word for word, so the AI cannot change it. You can add your own.
+#
+# A note has lines like these. Leave an empty line between two notes.
+#   ? borrow/borrowed + lend/lent     the question has these words, and asks about English ("difference", "correct", "use").
+#                                     "+" joins words that must all be there, and "/" separates different forms of a word
+#   ? = present perfect               a grammar term. It always fits
+#   ? ! discussed about               a common mistake. It fits if the user asks whether something is correct
+#   ? ~ mentioned about               a common mistake that only helps to correct a message. It never answers a question
+#   Any other line                    the explanation
+#   * Ben needs a pen ...             an easier explanation, for "I still don't understand"
+#   + "I borrowed a book."            more correct examples, for when the user asks for another one
+
+# ---- pairs of words that are easy to mix up ----
+
+? borrow/borrowed/borrowing + lend/lent/lending
+? ! borrow me/borrow us
+"Borrow" = take something and give it back later: "Can I borrow your pen?"
+"Lend" = give something to someone who will give it back later: "Can you lend me your pen?"
+The owner lends, the other person borrows.
+"Can you borrow me your pen?" is wrong: the other person gives the pen, so the word is "lend".
+* Ben needs a pen, and Anna has one. Anna gives Ben her pen, and he will give it back later.
+* So Ben borrows the pen from Anna, and Anna lends the pen to Ben.
+* Get it for a short time = borrow. Give it for a short time = lend.
++ "I borrowed two books from the library." "My brother lent me his jacket." "Could you lend me some money? I'll give it back on Friday."
+
+? say/said/saying + tell/told/telling
+? ! said me/say me
+? ~ says me/said him/said us/said them
+Use "tell" + the person who hears it: "She told me the truth."
+Use "say" without a person, or with "to": "She said (that) she was tired." "She said hello to me."
+"She said me the truth" is wrong, because "say" does not take a person without "to".
+Fixed phrases: tell a story, tell a lie, tell the truth; say hello, say sorry, say thank you.
+* Look at the next word. Is it a person, such as "me" or "Anna"? Use "tell": "Ben told Anna the news."
+* Is there no person? Use "say": "Ben said the news was good."
++ "He told me his name." "He said his name was Ali." "What did you say to her?"
+
+? speak/speaking + talk/talking
+The meaning is very similar.
+"Talk" is more usual for a relaxed conversation: "We talked for hours."
+"Speak" is a little more formal, and it is the word for languages: "She speaks three languages."
+* You can use both here: "Anna is talking to Ben." "Anna is speaking to Ben."
+* But for languages, use only "speak": "Anna speaks English."
++ "Can you speak Spanish?" "We talked about our holiday."
+
+? look + see
+? see + watch
+? look + watch
+"See" = notice with your eyes, without trying: "I saw a bird."
+"Look at" = turn your eyes to something on purpose: "Look at this photo."
+"Watch" = look for some time at something that moves or changes: "watch TV, watch a match".
+* A bird flies past the window. Anna sees it, but she did not plan that.
+* Ben shows her a photo. Anna turns her eyes to it, so she looks at it.
+* Then they sit down for a film. They watch it for two hours.
++ "Can you see that star?" "Look at me when I talk to you." "I watched a film last night."
+
+? hear/heard + listen
+? ! listen music
+? ~ listen songs/listening music/listened music/listen the/listening the
+"Hear" = a sound comes to your ears, without trying: "I heard a noise."
+"Listen to" = pay attention on purpose: "I listen to music every day." It is always "listen TO something". "Listen music" is wrong.
+* A dog barks outside. Anna hears it, because the sound comes to her.
+* Then she plays a song and pays attention to it. She listens to the song.
++ "Can you hear the rain?" "She listens to podcasts on the bus."
+
+? bring + take
+"Bring" = move something to the place where the speaker or listener is: "Bring your book to my house."
+"Take" = move something away to another place: "Take an umbrella when you go out."
+* To this place = bring. Away from this place = take.
+* Ben is on his way to Anna's house. She says: "Bring some milk, please." Later Ben goes home, and she says: "Take an umbrella."
++ "Could you bring me a glass of water?" "Take your keys with you when you leave."
+
+? come + go
+"Come" = move to where the speaker or the listener is: "Come here." "I'm coming to your party."
+"Go" = move to another place: "I go to school by bus."
+* To me or to you = come. To any other place = go.
+* Ben calls Anna: "Can you come to my house?" Anna says: "Sorry, I have to go to work."
++ "Can you come to my house tonight?" "We went to the beach on Sunday."
+
+? remember + remind
+"Remember" = keep something in your own mind: "I remember her name."
+"Remind" = make another person remember: "Please remind me to call her." "She reminds me of my sister" means she is like my sister.
+* You remember something by yourself. Another person or a thing reminds you.
+* Ben forgot Anna's birthday. His sister reminded him, and now he remembers it.
++ "Did you remember to lock the door?" "This song reminds me of my childhood."
+
+? learn/learned/learnt + study
+? learn/learned/learnt + teach/taught
+"Study" = the activity of reading, practising or going to classes: "I study English for an hour a day."
+"Learn" = get new knowledge or a skill: "I learned 20 new words."
+"Teach" = help someone learn: "She teaches me English." "She learns me English" is wrong.
+* Ben reads his English book for an hour: he studies.
+* Now he knows ten new words: he has learned them.
+* His teacher helps him: she teaches him.
++ "He is studying for his exam." "I learned to swim last year." "My father taught me to drive."
+
+? win/won + beat
+You "win" a game, match, prize or competition: "We won the match."
+You "beat" a person or a team: "We beat them 2-0." "We won them" is wrong.
+* After "win" comes the game or the prize. After "beat" comes the other player or team.
+* Anna and Ben play chess, and Anna wins the game. So Anna beats Ben.
++ "Our team won the cup." "My sister always beats me at chess."
+
+? win/won + earn
+You "earn" money by working: "She earns a good salary."
+You "win" a game, a prize or a competition: "He won $100 in a competition."
+* Ben works in a shop for a week and gets $300: he earns it.
+* Anna is the best in a competition and gets $300: she wins it.
++ "He earns $15 an hour." "They won a free holiday."
+
+? job + work
+? work + works
+? ~ his works/her works/their works/the works/works of
+"Job" is countable. It means the position you are paid for: "I have a new job."
+"Work" as a noun is uncountable, so no "a" and no plural: "I have a lot of work."
+"Work" is also a verb: "I work in a bank." For a position, "a work" is wrong.
+"Works" as a noun means the books, paintings or music of an artist: "His works are in the museum."
+* You can count jobs: one job, two jobs. You cannot count work: some work, a lot of work.
+* Anna has a job in a bank. Today she has a lot of work there.
++ "She is looking for a job." "I can't go out. I have too much work."
+
+? travel + trip
+? trip + journey
+? travel + journey
+"Trip" = going somewhere and coming back: "a business trip".
+"Journey" = going from one place to another, often a long way: "The journey takes six hours."
+"Travel" is mostly a verb: "I love to travel." As a noun it is uncountable, so "a travel" is wrong.
+* Anna goes to Japan and comes home a week later: that is her trip.
+* The way from her house to Tokyo takes ten hours: that is her journey.
+* "Travel" is what she does: "Anna travels a lot."
++ "We went on a trip to Japan." "The train journey was long but beautiful." "He travels a lot for work."
+
+? sick + ill
+The meaning is nearly the same.
+"Sick" is more usual in American English and in everyday speech.
+"Ill" is a little more formal and more British.
+Before a noun, use "sick": "a sick child". In British English, "be sick" can also mean vomit.
++ "I feel sick." "He has been ill for a week."
+
+? good + well
+"Good" is an adjective and describes a noun: "Her English is good."
+"Well" is an adverb and describes a verb: "She speaks English well." "She speaks English good" is wrong in standard English.
+For health, "I'm well" and "I'm good" are both used.
+* What is the person or thing like? Good: "Ben is a good singer."
+* How does somebody do it? Well: "Ben sings well."
++ "He is a good driver." "He drives well."
+
+? hope + wish
+? ! i wish i have/i wish i can/i wish i am/i wish i know
+Use "hope" for things that are possible: "I hope you pass the exam."
+Use "wish" + a past form for things that are not true now, or did not happen: "I wish I had more time." "I wish I had studied harder."
+In greetings: "I wish you good luck."
+* The exam is tomorrow, and Ben can still pass it. He says: "I hope I pass."
+* Ben has no car, but he wants one. He says: "I wish I had a car."
++ "I hope it doesn't rain tomorrow." "I wish I could fly."
+
+? suggest/suggested + me/him/her/us/them
+? ! suggested me to/suggest me to/suggested him to/suggest him to
+? ~ suggest me/suggested me/suggests me/suggest us/suggested us
+"He suggested me to go" is wrong.
+After "suggest", use an -ing form: "He suggested going early."
+Or use "that" + a person + the simple verb: "He suggested that I go early."
+With a thing, leave out the person: "Can you suggest a good film?" or "Can you recommend a good film?"
+The verb "advise" is different: "He advised me to go early."
+* Do not put "me", "him" or another person right after "suggest".
+* Ben says to Anna: "Let's take the bus." So Ben suggests taking the bus. You can also say: "Ben suggests that they take the bus."
++ "She suggested taking the bus." "I suggest that you talk to your teacher."
+
+? rob/robbed + steal/stole/stolen
+You "rob" a person or a place: "They robbed a bank."
+You "steal" a thing: "They stole the money."
+So "My phone was stolen", not "My phone was robbed".
+* After "rob" comes the place or the person. After "steal" comes the thing.
+* A man robbed a shop. He stole $500.
++ "Someone stole my bike." "The shop was robbed last night."
+
+? raise/raised + rise/rose/risen
+"Raise" needs an object, because someone lifts or increases something: "Raise your hand." (raise, raised, raised)
+"Rise" has no object, because something goes up by itself: "The sun rises." "Prices rose." (rise, rose, risen)
+* Somebody lifts it = raise: "Anna raises her hand."
+* It goes up by itself = rise: "The sun rises in the east."
++ "She raised her voice." "The river rises every spring."
+
+? lie/lies/lying + lay/laid/laying
+"Lie" = be in a flat position, with no object: "I lie on the bed." Its past form is "lay": "Yesterday I lay on the bed." (lie, lay, lain)
+"Lay" = put something down, with an object: "Lay the book on the table." (lay, laid, laid)
+"Lie" = say something untrue is a different verb: lie, lied, lied.
+* Put something down = lay. After it comes a thing: "Anna lays the book on the bed."
+* Be flat = lie. No thing comes after it: "Ben lies on the bed."
++ "The cat is lying on the sofa." "She laid the baby in the bed."
+
+? expect/expecting + wait/waiting
+"Wait for" = stay until something happens: "I'm waiting for the bus."
+"Expect" = think that something will happen: "I expect it will rain." "I'm expecting a call."
+* Ben stands at the bus stop. He is waiting for the bus.
+* He thinks it will come at nine. He expects it at nine.
++ "We waited for an hour." "I didn't expect this present."
+
+? wear + put on/dress
+"Put on" is the action: "Put on your coat."
+"Wear" = have it on your body: "She is wearing a red coat."
+"Get dressed" = put on your clothes.
+* Anna puts on her coat at eight o'clock. That takes ten seconds.
+* She wears it all morning, so it is on her body the whole time.
++ "He wears glasses." "She put on her shoes and left."
+
+? house + home
+"House" is the building.
+"Home" is the place where you live and feel you belong.
+Say "go home" without "to": "I'm going home."
+* A house is a building, just like a school or a shop.
+* Home is the place where you live. Ben lives in a flat. It is not a house, but it is his home.
++ "They bought a big house." "I stayed at home all day."
+
+? big + large
+? big + great
+"Big" and "large" both describe size.
+"Large" is a little more formal and is usual with amounts: "a large number".
+"Great" mostly means very good or important: "a great idea, a great leader".
++ "They live in a big house." "A large number of people came." "It was a great film."
+
+? cook + cooker
+A "cook" is a person who prepares food. In British English, a "cooker" is the machine you cook on. Americans call it a "stove".
++ "My uncle is a good cook." "The pan is on the cooker."
+
+? affect + effect
+"Affect" is usually a verb = change or influence something: "Stress affects sleep."
+"Effect" is usually a noun = the result of a change: "Stress has a bad effect on sleep."
+* A for action: "affect" is what something does. "The rain affects the game."
+* E for end: "effect" is what you get at the end. "One effect is a wet field."
++ "The rain affected our plans." "The medicine had no effect."
+
+? advice + advise
+"Advice" (ends with an "s" sound) is an uncountable noun: "She gave me good advice."
+Say "a piece of advice", never "an advice" or "advices".
+"Advise" (ends with a "z" sound) is the verb: "She advised me to rest."
+* Advice is a thing that you give: "Anna gives Ben some advice."
+* Advise is something that you do: "Anna advises Ben to rest."
++ "Can you give me some advice?" "The doctor advised him to drink more water."
+
+? accept + except
+"Accept" is a verb = say yes to something: "I accept your offer."
+"Except" = but not: "Everyone came except Tom."
+* Ben offers Anna a job. She says yes, so she accepts it.
+* "Except" means "but not": "Everyone is here except Ben." Only Ben is not here.
++ "She accepted the job." "The shop is open every day except Sunday."
+
+? lose + loose
+"Lose" is a verb = not be able to find something, or not win: "Don't lose your keys."
+"Loose" is an adjective = not tight: "These trousers are loose."
+* One "o" = lose. It is something that happens to you: "Ben loses his keys."
+* Two "o"s = loose. It is the opposite of tight: "Ben's shoes are loose."
++ "I always lose my glasses." "This button is loose."
+
+? quite + quiet
+? quit + quiet
+"Quiet" = with little noise: "a quiet room".
+"Quite" = fairly or very: "The film was quite good."
+"Quit" = stop doing something or leave a job.
+* "Quiet" is about sound: "The library is quiet."
+* "Quite" goes before another word and makes it a little stronger: "The library is quite big."
++ "Please be quiet." "It's quite cold today." "He quit his job."
+
+? passed + past
+"Passed" is the past form of the verb "pass": "She passed the exam."
+"Past" = the time before now, or beyond a place: "in the past", "Walk past the bank."
+* Is it what somebody did? Passed: "Anna passed the test."
+* Is it a time or a place? Past: "in the past", "past the bank".
++ "We passed the school on the way." "It's ten past six."
+
+? weather + whether
+"Weather" = sun, rain and wind: "The weather is nice."
+"Whether" = if: "I don't know whether she is coming."
++ "The weather was terrible." "Tell me whether you can come."
+
+? principal + principle
+"Principal" = the head of a school, or an adjective meaning main: "the principal reason".
+"Principle" = a basic rule or belief: "It is against my principles."
++ "The principal spoke to the students." "Honesty is an important principle."
+
+? stationary + stationery
+"Stationary" = not moving: "a stationary car".
+"Stationery" = paper, pens and envelopes.
++ "The bus was stationary at the lights." "I bought some pens at the stationery shop."
+
+? desert + dessert
+A "desert" is a very dry place, often with sand.
+A "dessert" is sweet food at the end of a meal.
++ "It hardly ever rains in the desert." "We had ice cream for dessert."
+
+? complement + compliment
+A "compliment" is something nice you say about someone: "She paid me a compliment."
+"Complement" = go well together, or make something complete: "The sauce complements the fish."
++ "He complimented her on her English." "The two colours complement each other."
+
+? sensible + sensitive
+"Sensible" = showing good judgement: "a sensible decision".
+"Sensitive" = easily hurt or affected: "She is sensitive to criticism." "sensitive skin"
++ "Wear sensible shoes for the walk." "He is sensitive about his height."
+
+? economic + economical
+"Economic" = about the economy: "economic growth".
+"Economical" = using little money, fuel or time: "an economical car".
++ "The country has economic problems." "It is more economical to cook at home."
+
+? historic + historical
+"Historic" = important in history: "a historic day".
+"Historical" = about the past: "a historical novel".
++ "It was a historic victory." "The library has many historical documents."
+
+? fun + funny
+"Fun" = enjoyable: "The party was fun."
+"Funny" = makes you laugh, or strange: "He told a funny joke."
+* A day at the beach is fun, because you have a good time.
+* A joke is funny, because it makes you laugh.
++ "Swimming is fun." "Her joke was so funny that we all laughed."
+
+? hard + hardly
+"Hard" = with a lot of effort: "She works hard."
+"Hardly" = almost not: "She hardly works." So they mean nearly the opposite.
+* Ben works hard = he works a lot.
+* Ben hardly works = he does almost nothing.
++ "It rained hard all night." "I can hardly hear you."
+
+? late + lately
+"Late" = not on time: "He arrived late."
+"Lately" = recently: "I haven't seen him lately."
+* "Ben arrived late" = he came after the right time.
+* "Ben has been tired lately" = in the last days or weeks.
++ "The bus came late." "Have you seen any good films lately?"
+
+? beside + besides
+"Beside" = next to: "Sit beside me."
+"Besides" = also, or in addition to: "Besides English, she speaks Malay."
+* "Beside" is about a place: "the chair beside the bed".
+* "Besides" adds something: "Besides tea, Anna likes coffee." So she likes both.
++ "She sat beside her mother." "I don't want to go out. Besides, it's raining."
+
+? among/amongst + between
+"Between" is for two people or things, or for separate, clear ones: "between Penang and Ipoh".
+"Among" is for a group, not seen one by one: "He is popular among his friends."
+* Can you name each one? Between: "Ben sits between Anna and Tom."
+* Is it one big group? Among: "Ben sits among his friends."
++ "The shop is between the bank and the school." "She found her keys among the papers on her desk."
+
+? everyday + every day
+"Every day" (two words) = on all days: "I run every day."
+"Everyday" (one word) is an adjective = normal, usual: "everyday clothes".
+* Say "each day". Does it fit? Then write two words: "I run every day" = "I run each day".
+* Before a noun, write one word: "everyday shoes" = normal shoes.
++ "She reads every day." "These are my everyday shoes."
+
+? sometimes + sometime/some time
+"Sometimes" = on some occasions: "I sometimes cook."
+"Sometime" = at a time that is not fixed yet: "Let's meet sometime next week."
+"Some time" = a period of time: "I need some time."
++ "Sometimes I walk to school." "Come and see us sometime." "It took some time to finish."
+
+? maybe + may be
+"Maybe" (one word) = perhaps, often at the start: "Maybe she is ill."
+"May be" (two words) is a verb: "She may be ill."
++ "Maybe we should ask." "The answer may be wrong."
+
+? then + than
+"Than" compares: "She is taller than me."
+"Then" is about time or the next step: "We ate, then we went home."
+* For two things = than: "Anna is older than Ben."
+* After that = then: "They eat, and then they go home."
++ "My bag is heavier than yours." "First wash the rice, then cook it."
+
+? its + it's
+"Its" shows that something belongs to it: "The dog wagged its tail."
+"It's" = "it is" or "it has": "It's raining." "It's been a long day."
+A test: if you can say "it is" or "it has", write "it's".
+* Read it as "it is" or "it has". Does the sentence still make sense? Then write "it's": "It's cold" = "It is cold".
+* If not, write "its": "The cat eats its food."
++ "The cat is cleaning its paws." "It's time to go."
+
+? their + there/they're
+? there + they're
+"Their" = belonging to them: "their house".
+"There" = in that place, or "there is / there are": "Sit there."
+"They're" = they are: "They're late."
+* Of them = their: "Anna and Ben love their cat."
+* In that place = there: "The cat sleeps there."
+* They are = they're: "They're happy."
++ "Their car is red." "There is a bank near here." "They're my friends."
+
+? your + you're
+"Your" = belonging to you: "your book".
+"You're" = you are: "You're right."
+* Say "you are". Does it fit? Then write "you're": "You're late" = "You are late".
+* If not, write "your": "your bag".
++ "Is this your pen?" "You're early today."
+
+? whose + who's
+"Whose" asks who something belongs to: "Whose bag is this?"
+"Who's" = who is or who has: "Who's there?"
+* Say "who is" or "who has". Does it fit? Then write "who's": "Who's there?" = "Who is there?"
+* If not, write "whose": "Whose bag is this?"
++ "Whose phone is ringing?" "Who's coming tonight?"
+
+? = whom
+? who + whom
+"Who" is for the subject: "Who called you?"
+"Whom" is for the object and is formal: "Whom did you call?"
+In everyday English people say "Who did you call?"
+Right after a preposition, use "whom": "To whom should I write?"
+* Answer the question. If the answer has "he", use "who": "Who called?" "He called."
+* If the answer has "him", you can use "whom": "Whom did you call?" "I called him."
+* In everyday English, "who" is fine in both questions.
++ "The man whom I met was kind." "With whom did you speak?"
+
+# ---- small words ----
+
+? since + for
+? ! since two years/since 2 years/since three years/since 3 years/since five years/since 5 years/since many years/since a long time
+? ~ since one year/since a year/since 1 year/since four years/since 4 years/since six years/since 6 years/since ten years/since 10 years/since few years/since long time/since one month/since a month/since two months/since 2 months/since three months/since 3 months/since six months/since 6 months/since one week/since a week/since two weeks/since 2 weeks/since two days/since 2 days/since three days/since 3 days/since one hour/since two hours/since 2 hours
+Use "since" with the moment something started: since 2019, since Monday, since I was a child.
+Use "for" with a length of time: for three years, for two hours. "Since two years" is wrong.
+Both often go with the present perfect: "I have lived here since 2019." "I have lived here for seven years."
+* Anna moved to Penang in 2020. Now it is 2026.
+* When did it start? "She has lived there since 2020."
+* How long is it? "She has lived there for six years."
++ "She has worked here since May." "We have known each other for ten years."
+
+? since + am/is/are
+? ~ i am living/i'm living/im living/i am working/i'm working/im working/i am studying/i'm studying/im studying/i am learning/i'm learning/im learning/i am waiting/i'm waiting/im waiting + since + last/yesterday/this morning/monday/tuesday/wednesday/thursday/friday/saturday/sunday/january/february/april/june/july/august/september/october/november/december/2005/2006/2007/2008/2009/2010/2011/2012/2013/2014/2015/2016/2017/2018/2019/2020/2021/2022/2023/2024/2025/2026/2027/i was/childhood/birth
+? ! am here since/is here since/are here since/am living here since/am working here since/live here since/work here since/am here for
+For something that started in the past and is still true, use the present perfect with "since" or "for", not the present: "I have been here since Monday." "I have lived here for two years."
+"I am here since Monday" is wrong.
+* Anna came here on Monday, and she is still here today.
+* "I am here" is only about now. "I have been here since Monday" is about all the time from Monday until now.
++ "She has been ill since Friday." "They have lived in Ipoh for five years."
+
+? ago + before
+"Ago" counts back from now and goes with the past simple: "I saw him two days ago."
+"Before" counts back from another moment in the past: "I had seen him two days before."
+* Now it is three o'clock. "Anna left an hour ago" = at two o'clock.
+* Ben came yesterday at six. "Anna had left an hour before" = yesterday at five.
++ "The film started ten minutes ago." "I had never seen snow before."
+
+? during + while
+"During" + a noun: "during the lesson".
+"While" + a subject and a verb: "while I was sleeping".
+To say how long, use "for": "for two hours", not "during two hours".
+* After "during" comes a thing: "during the film".
+* After "while" comes a person who does something: "while we were watching the film".
++ "I fell asleep during the film." "She called while I was cooking."
+
+? by + until/till
+"By" = not later than that moment: "Finish it by Friday." (on Friday or earlier)
+"Until" = the action continues up to that moment: "I work until Friday."
+* You do it once, and not later than this time = by: "Be home by six." Five o'clock is fine too.
+* It goes on up to this time = until: "The shop is open until six."
++ "I need the report by noon." "The shop is open until nine."
+
+? already + yet
+? still + yet
+? already + still
+? just + already
+"Already" = sooner than expected: "I've already eaten."
+"Yet" = up to now, at the end of negative sentences and questions: "I haven't eaten yet." "Have you eaten yet?"
+"Still" = it continues: "I'm still hungry."
+"Just" = a very short time ago: "I've just eaten."
+* Anna and Ben have homework. Anna has already finished.
+* Ben hasn't finished yet. He is still writing.
++ "She has already left." "Is dinner ready yet?" "He still lives with his parents."
+
+? so + such
+"So" + an adjective or adverb: "so tired", "so quickly".
+"Such" + (a/an) + an adjective + a noun: "such a good film", "such nice people".
+* Is there a noun after it, such as "day" or "people"? Use "such": "It was such a nice day."
+* Is there no noun? Use "so": "The day was so nice."
++ "The test was so easy." "It was such an easy test."
+
+? too + very
+? too + enough
+? very + enough
+"Very" makes a word stronger: "It's very hot."
+"Too" = more than is good or possible: "It's too hot to go out."
+"Enough" = as much as you need. It goes after an adjective but before a noun: "big enough", "enough money".
+* The tea is very hot. Ben likes hot tea, so that is fine.
+* The tea is too hot. Ben can't drink it.
+* Ten minutes later, the tea is cool enough. Now he can drink it.
++ "This bag is too heavy to carry." "He isn't old enough to drive."
+
+? also + too
+? also + as well
+? too + either
+"Also" goes before the main verb, or after "be": "I also like tea." "She is also a teacher."
+"Too" and "as well" go at the end: "I like tea too."
+In negative sentences use "either" at the end: "I don't like tea either."
+* The meaning is the same, but the place is different: "Anna also likes tea." "Anna likes tea too."
+* After a sentence with "not", use "either": "Anna doesn't like milk. Ben doesn't like it either."
++ "He plays the guitar, and he also sings." "My sister came too." "I can't swim either."
+
+? me too + me neither
+? so do i + neither do i
+To agree with a positive sentence, say "Me too" or "So do I": "I like tea." "So do I."
+To agree with a negative sentence, say "Me neither" or "Neither do I": "I don't like tea." "Neither do I."
+* Anna says: "I like tea." Ben likes it too, so he says: "Me too."
+* Anna says: "I don't like tea." Ben doesn't like it, so he says: "Me neither."
++ "I'm hungry. – Me too." "I can't drive. – Me neither."
+
+? either + neither
+? both + either
+? both + neither
+"Both" = the two of them: "Both are good."
+"Either" = one or the other: "Either day is fine."
+"Neither" = not one and not the other, with a positive verb: "Neither answer is right."
+Pairs: both ... and, either ... or, neither ... nor.
+* There are two cakes. Ben takes both = he takes two cakes.
+* He can take either = he takes one, and it doesn't matter which.
+* He takes neither = he takes no cake.
++ "Both of my parents are teachers." "You can have either tea or coffee." "Neither of us was hungry."
+
+? some + any
+Use "some" in positive sentences, offers and requests: "I have some milk." "Would you like some tea?"
+Use "any" in negative sentences and most questions: "I don't have any milk." "Do you have any questions?"
+* Anna has milk: "Anna has some milk."
+* Ben has no milk: "Ben doesn't have any milk."
+* You don't know, so you ask: "Do you have any milk?"
++ "There are some eggs in the fridge." "There isn't any milk." "Is there any milk?"
+
+? much + many
+? ! many information/much people/much friends/much books
+? ~ much students/much things/much cars/much problems/much mistakes/many money/many time/many water/many work/many traffic/many food/many homework/many furniture/many news/many advice
+? a lot of + many/much
+Use "many" with plural things you can count: "many books, many people".
+Use "much" with things you can't count: "much water, much time".
+"A lot of" works with both and sounds more natural in positive sentences: "I have a lot of friends."
+* If you can count it (one apple, two apples), use "many": "How many apples?"
+* If you can't count it, use "much": "How much water?"
++ "How many brothers do you have?" "How much money do you need?"
+
+? few and a few/a few and few/few or a few/a few or few/few vs a few/a few vs few
+? little and a little/a little and little/little or a little/a little or little/little vs a little/a little vs little
+"Few" and "a few" go with plural things.
+"Little" and "a little" go with things you can't count.
+With "a", it means some: "I have a few friends." "I have a little money."
+Without "a", it means almost none: "He has few friends." "We have little time."
+* With "a", the feeling is good: "Anna has a few friends here, so she is happy."
+* Without "a", the feeling is bad: "Ben has few friends here, so he is lonely."
+* "A little" and "little" work in the same way, for things you can't count.
++ "I know a few words of Thai." "Can I have a little sugar?" "He is lonely, because he has few friends."
+
+? less + fewer
+? ! less people/less cars/less books
+? ~ less friends/less students/less mistakes/less things/less words
+Use "fewer" with plural things you can count: "fewer people, fewer cars".
+Use "less" with things you can't count: "less time, less water".
+You often hear "less people" in informal speech, but in exams and good writing use "fewer people".
+* If you can count it, use "fewer": "fewer cars", "fewer people".
+* If you can't count it, use "less": "less water", "less time".
++ "I eat less sugar now." "There were fewer cars on the road today."
+
+? each + every
+"Each" looks at the members one by one, and also works for two: "Each student got a book."
+"Every" looks at all of a group of three or more: "Every student passed."
+Both take a singular noun and verb.
+* Most of the time, you can use both: "Each student has a book." "Every student has a book."
+* For only two things, use "each": "She had a bag in each hand."
++ "Each player has four cards." "I walk to school every day."
+
+? another + other/others
+"Another" + one singular thing = one more, or a different one: "another coffee".
+"Other" + a plural or uncountable noun: "other people".
+"The other" = the second of two: "One is red, the other is blue."
+"Others" has no noun after it: "Some agree, others don't."
+* Ben drinks a cup of tea and wants one more. He says: "Another cup, please."
+* There are two cups. One is red, and the other is blue.
+* For more than one thing, say "other": "other cups", "other people".
++ "Can I have another cup of tea?" "Do you have this shirt in other colours?"
+
+? a or an/an or a/a and an/an and a/a vs an/an vs a/a an
+? ! an university/a hour/a apple/an european
+? "a university" + an
+Choose by the SOUND of the next word, not by its letter.
+"An" goes before a vowel sound: "an apple", "an hour" (the h is silent).
+"A" goes before a consonant sound: "a book", "a university" (it starts with the consonant sound "y", as in "you"), "a one-way street" (it starts with the consonant sound "w").
+"An university" and "a hour" are wrong.
+* Say the next word aloud. Listen to its first sound, and forget the letters.
+* "Apple" and "hour" start with a vowel sound: "an apple", "an hour".
+* "Book" and "university" do not. "University" starts like "you": "a book", "a university".
++ "She ate an orange." "He is an honest man." "We wear a uniform." "It is a European country."
+
+? a and the/a or the/the or a/the and a/a vs the/an and the/a an the/a an and the
+? = definite article/indefinite article/articles in english/english articles
+Use "a" or "an" for one thing when the listener does not know which one: "I saw a dog."
+Use "the" when both of you know which one: "The dog was huge." "the sun", "the best".
+Use no article for things in general: "I like dogs." "Water is important."
+Most countries and cities have no "the", but say "the USA", "the UK", "the Philippines".
+* Anna says: "I saw a dog." Ben does not know which dog.
+* Then she says: "The dog was brown." Now he knows which dog: the one that she saw.
++ "I bought a shirt and a hat. The shirt was cheap." "The moon is bright tonight."
+
+? in + on + at
+? preposition/prepositions + time/place
+? in and on/on and in/in or on/on or in/in vs on/on vs in
+? on and at/at and on/on or at/at or on/on vs at/at vs on
+? in and at/at and in/in or at/at or in/in vs at/at vs in
+For time:
+- "at" + clock times: "at 5 pm", "at night"
+- "on" + days and dates: "on Monday", "on 5 May"
+- "in" + months, years, seasons and parts of the day: "in July", "in 2020", "in the morning"
+For places:
+- "at" = a point: "at the door"
+- "on" = a surface: "on the table"
+- "in" = inside something: "in the box", "in Malaysia"
+* Think from small to big.
+* A point = at: "at six o'clock", "at the bus stop".
+* A day or a surface = on: "on Monday", "on the table".
+* Something big, or inside something = in: "in May", "in 2026", "in Japan", "in the box".
++ "The meeting is at 3 pm on Friday." "My birthday is in June." "She is waiting at the bus stop."
+
+? ! in monday/in tuesday/in wednesday/in thursday/in friday/in saturday/in sunday
+? ~ at monday/at tuesday/at wednesday/at thursday/at friday/at saturday/at sunday
+Use "on" with days and dates: "on Monday", "on Friday morning", "on 5 May". "In Monday" is wrong.
+Use "in" with months, years and parts of the day: "in July", "in the morning".
+Use "at" with clock times: "at 5 pm".
+* From small to big: a time = at, a day = on, a month or a year = in.
+* "The party is at six o'clock." "The party is on Monday." "The party is in May."
++ "We have English on Tuesdays." "My exam is on 12 March." "It's cold in December."
+
+? ! arrive to/arrived to
+? arrive in and arrive at/arrive at and arrive in/arrive in or arrive at/arrive at or arrive in/arrive in or at/arrive at or in
+Say "arrive in" + a city or country: "arrive in Penang".
+Say "arrive at" + a place such as a station, a school or a party: "arrive at the airport". "Arrive to" is wrong. With "home", use no preposition: "arrive home".
+* A big place = in: "arrive in Japan". A small place = at: "arrive at the station".
++ "We arrived in Tokyo at night." "She arrived at the station early."
+
+? ! good in math/good in maths/good in english/good in cooking/bad in math/bad in maths
+? ~ good in mathematics/good in science/good in sport/good in sports/good in singing/good in drawing/good in speaking/bad in english/bad in speaking
+? good at + good in
+Say "good at" or "bad at" + a skill or a subject: "good at maths", "good at cooking".
+"Good in maths" is not standard.
+More fixed pairs: interested in, afraid of, married to, different from, famous for, proud of.
++ "My brother is good at drawing." "I'm bad at remembering names."
+
+? ! discuss about/discussed about/discussing about
+"Discuss" has no preposition: "We discussed the plan." "We discussed about the plan" is wrong. "Talk about" is right: "We talked about the plan."
++ "Let's discuss your homework." "We need to talk about the money."
+
+? married to + married with
+? ! married with a/married with an/married with my/married with his/married with her/married with him/marry with/say married with
+Say "married to": "She is married to a doctor." The verb "marry" has no preposition: "She married a doctor." "Married with" a person is wrong.
++ "He has been married to Lisa for ten years." "They got married in 2019."
+
+? ! explain me/explained me/explain him/explain her
+? ~ explain you/explain us/explain them/explains me/explained him/explained her/explained us
+Say "explain something to someone": "Can you explain this word to me?" "Explain me this word" is wrong.
++ "She explained the rule to us." "Could you explain it to me again?"
+
+? depend on + depend of
+? depends on + depends of
+? ! depends of the/depends of what/depends of how/depends of my/depends of your/depends of you/depend of the/depend of you/say depends of/say depend of
+? ~ depends of me/depends of it/depends of us/depends of them/depend of me/depend of it/depend of us/depend of them/depends of who/depends of his/depends of her/depends of where/depends of when/depend of my/depend of your/depend of what/depend from/depends from/depending of the
+Say "depend on": "It depends on the weather." "Depend of" is wrong.
++ "The price depends on the size." "It depends on you."
+
+? ! am agree/i'm agree/is agree/are agree
+? ~ im agree/am not agree/i'm not agree/im not agree/am totally agree/am completely agree/i'm totally agree
+"Agree" is a verb, so it does not need "am": "I agree with you." "I am agree" is wrong. "Agree with" a person or an idea, "agree to" a plan or a request.
++ "Do you agree with me?" "She doesn't agree."
+
+? because and because of/because of and because/because or because of/because of or because/because vs because of
+"Because" + a subject and a verb: "We stayed in because it was raining."
+"Because of" + a noun: "We stayed in because of the rain."
+* After "because" comes a small sentence: "because it rained".
+* After "because of" comes only a thing: "because of the rain".
++ "I was late because I missed the bus." "I was late because of the traffic."
+
+? although/though + despite/however/in spite of/but
+? ~ although/though/even though + but
+? despite + however
+"Although" + a subject and a verb: "Although it was late, we went out."
+"Despite" or "in spite of" + a noun or -ing: "Despite the rain, we went out."
+"However" starts a new sentence, with a comma after it: "It was late. However, we went out."
+Do not use "although" and "but" in the same sentence.
+* It rained, but Anna and Ben went out. You can say this in three ways:
+* "Although it rained, they went out."
+* "Despite the rain, they went out."
+* "It rained. However, they went out."
++ "Although he was tired, he kept working." "Despite the noise, she fell asleep."
+
+? if + whether
+Both work in indirect questions: "I don't know if / whether she is coming."
+Use only "whether" before "to" + verb, after a preposition, and right before "or not": "whether to go", "about whether", "whether or not".
+For conditions use only "if": "If it rains, we'll stay home."
+* Is the answer "yes" or "no"? Then you can use both: "I don't know if he is coming." "I don't know whether he is coming."
+* Before "to", use only "whether": "I don't know whether to go."
++ "Ask him if he is hungry." "I can't decide whether to go."
+
+? like and as/as and like/like or as/as or like/like vs as/as vs like
+"Like" = similar to: "He swims like a fish."
+"As" + a job or a role = really being it: "She works as a teacher."
+"As" + a subject and a verb: "Do as I say."
+* "Ben works like a machine." He is not a machine, but he is similar to one.
+* "Ben works as a teacher." He really is a teacher.
++ "She looks like her mother." "I used a box as a table."
+
+? which and that/that and which/which or that/that or which/which vs that/that vs which
+? = relative clause/relative clauses/relative pronoun/relative pronouns
+? who and that/that and who/who or that/that or who/who and which/which and who/who or which/which or who
+Use "that" or "which" for information you need to know which thing: "The book that I bought is great."
+Use "which" with commas for extra information: "My car, which is ten years old, still runs well." For people, use "who" or "that": "The woman who called is my aunt."
+* Take that part away. Do you still know which thing it is?
+* If not, use "that" or "which" without commas: "The book that Anna bought is great."
+* If you still know it, use "which" with commas: "Paris, which is in France, is beautiful."
++ "This is the bus that goes to the airport." "The teacher who helped me was very kind."
+
+? me and my friend/my friend and me/my friend and i
+? i or me/me or i/i and me/me and i
+"I" is the subject: "My friend and I went out."
+"Me" is the object: "She called my friend and me."
+A test: take away the other person. "She called me" is right, so "She called my friend and me" is right.
+* Take the other person away and listen.
+* "I went out" sounds right, so say: "My friend and I went out."
+* "Anna saw me" sounds right, so say: "Anna saw my friend and me."
++ "My sister and I share a room." "He invited my sister and me."
+
+# ---- verbs and tenses ----
+
+? present perfect + past simple/simple past/past tense
+? have been + went
+? ! have been last/have been yesterday/have seen yesterday/have gone yesterday/have went
+With a finished time (yesterday, last year, in 2019, ago) use the past simple: "I went to Japan last year."
+With no finished time, or a link to now, use the present perfect (have/has + past participle): "I have been to Japan." "I have lost my keys."
+"I have been to Japan last year" is wrong, because "last year" is a finished time.
+* If you say when it happened, use the past simple: "Anna went to Japan in 2019."
+* If you don't say when, use the present perfect: "Anna has been to Japan."
+* If it is still true now, use the present perfect too: "Anna has lived here for two years."
++ "I have finished my homework." "I finished my homework at six." "Have you ever eaten sushi?"
+
+? ~ about weather/a weather/weathers/a bad weather/a good weather/a nice weather/very bad weather/very good weather
+"Weather" has no plural and no "a": "bad weather", not "a bad weather".
+For today or for one place, say "the weather": "The weather is nice today." As a general topic, "weather" without "the" is also right: "three words about weather".
++ "We had bad weather all week." "What is the weather like in Ipoh?"
+
+? = present perfect continuous/present perfect progressive
+The present perfect continuous is have/has been + -ing.
+It shows how long an activity has lasted, when it is still going on or has just stopped: "I have been waiting for an hour."
+The simple form is about a result or a number: "I have read three books." With verbs like know, like and be, use the simple form: "I have known her for years."
+* Ben came to the bus stop an hour ago, and he is still there: "Ben has been waiting for an hour."
+* So it started before now, and it goes on until now.
++ "She has been studying all day." "How long have you been learning English?"
+
+? = present perfect
+The present perfect is have/has + past participle (the third form of the verb): have eaten, has gone, have seen. "I have ate" and "I have went" are wrong.
+Use it for:
+1) life experience without an exact time: "I have been to Japan."
+2) a past action with a result now: "I have lost my keys."
+3) something that started in the past and continues, with "since" or "for": "I have lived here for ten years."
+With a finished time such as yesterday or last year, use the past simple: "I went to Japan last year."
+* It connects the past with now: "Anna has lost her keys." She lost them before, and now she can't open her door.
+* To make it, use "have" or "has" and the third form of the verb (eat, ate, eaten): "Ben has eaten."
+* If you say when it happened, use the past simple: "Ben ate at noon."
++ "She has just left." "Have you ever ridden a horse?" "We have known him since 2018."
+
+? = past continuous/past progressive
+The past continuous is was/were + -ing. It shows an action that was in progress at a moment in the past: "At 8 pm I was cooking."
+It often goes with a short action in the past simple: "I was cooking when the phone rang."
+* There is a long action and a short one: "Anna was cooking when Ben called."
+* Cooking is the long action. The call is the short one.
++ "They were sleeping at midnight." "What were you doing when I called?"
+
+? = past perfect
+The past perfect is had + past participle. It shows that one past action happened before another past action: "When I arrived, the train had left."
+First the train left, then I arrived.
+* Two things happened in the past. The first one gets "had".
+* First Anna left, and then Ben came: "When Ben came, Anna had left."
++ "She was sad because she had lost her ring." "I had never flown before that trip."
+
+? present simple/simple present + present continuous/present progressive
+? = present continuous/present progressive
+? = present simple/simple present
+Present simple = habits and facts: "I work in a bank." "Water boils at 100 degrees Celsius."
+Present continuous (am/is/are + -ing) = now, around now, or a fixed plan: "I'm working from home today." "I'm meeting Ana tomorrow."
+Verbs like know, want, like, need and believe do not normally take the continuous.
+* Every day, or always = present simple: "Ben drinks tea."
+* At this moment = present continuous: "Ben is drinking tea."
++ "She plays tennis every Saturday." "She is playing tennis now."
+
+? will + going to
+? = future tense/future tenses
+Use "will" for a decision you make now, an offer, a promise, or what you think will happen: "I'll help you."
+Use "going to" for a plan you already have, or when you can see that something is about to happen: "I'm going to visit my aunt on Sunday." "Look at those clouds. It's going to rain."
+* The phone rings. Anna decides at this moment: "I'll answer it."
+* Ben decided last week: "I'm going to visit my aunt on Sunday."
++ "The phone is ringing. I'll get it." "We're going to move to a new house next month."
+
+? = conditional/conditionals/if clause/if clauses/if sentence/if sentences
+Zero: if + present, present = always true: "If you heat ice, it melts."
+First: if + present, will = possible: "If it rains, I will stay home."
+Second: if + past, would = not real now: "If I had more money, I would travel."
+Third: if + had + past participle, would have + past participle = it did not happen: "If I had studied, I would have passed."
+Do not put "will" or "would" in the if-part.
+* Always true: "If you heat ice, it melts."
+* Possible: "If it rains, Anna will stay home."
+* Not real now: "If Ben had a car, he would drive." But he has no car.
+* Too late: "If Ben had studied, he would have passed." But he did not study.
++ "If you study, you will pass." "If I were rich, I would buy a boat." "If she had left earlier, she would have caught the train."
+
+? ! if i will/if it will/if you will/if i would
+After "if" in a condition, use the present for a possible future: "If it rains, I will stay home", not "If it will rain, I will stay home".
+For something not real now, use the past: "If I had more money, I would travel", not "If I would have more money".
+When "if" means "whether", "will" is right: "I don't know if it will rain."
+* There is only one "will" in the sentence, and it is not in the "if" part.
+* "If it rains, I will stay home." "I will stay home if it rains."
++ "If she calls, tell me." "If he comes, we will start."
+
+? = reported speech/indirect speech/direct speech
+When you report words later, the verb usually moves one step into the past: "I am tired" becomes "She said she was tired." "I will call" becomes "He said he would call."
+Words such as "I" and "today" change too.
+Reported questions use normal word order: "He asked me where I lived."
+* On Monday Anna says: "I am tired." On Tuesday Ben tells you: "Anna said she was tired."
+* The verb goes one step back: "am" becomes "was", and "will" becomes "would".
++ "He said he liked the film." "She told me she was busy." "They asked me what I wanted."
+
+? ! where do i live/where does he live + asked
+? ~ asked me where is/asked me where are/asked me where do/asked me where did/asked me what do/asked me what did/asked me what is/asked me why do/asked me how do/asked me when is
+? ~ know where is/know where are/know when is/know when does/know where does/know what does/know what time is/know how much is/know how much does/know what should i/know what can i/know how can i/know how should i/know where can i/know what should we/tell me where is/tell me where are/tell me what time is
+Inside a longer sentence, a question has normal word order, with no "do" or "does": "He asked me where I lived", not "He asked me where do I live".
+The same goes for "know" and "tell me": "Do you know where the station is?" "I don't know what I should do."
+* Alone, it is a question: "Where do you live?" Inside a longer sentence, "do" goes away: "Tell me where you live."
+* With "is", two words change places: "Where is the station?" becomes "Do you know where the station is?"
++ "She asked me what my name was." "He asked me if I was ready."
+
+? = passive voice/passive sentence/passive sentences/active and passive
+? passive
+The passive is a form of "be" + past participle.
+Use it when the action matters more than the person who does it, or when you do not know the person: "The window was broken." "English is spoken here."
+To name the person, add "by": "The book was written by Orwell." The tense is in "be": is made, was made, has been made, will be made.
+* Anna is important: "Anna cleans the room."
+* The room is important: "The room is cleaned."
+* To make the passive, use "is" or "was" and the third form of the verb.
++ "This cake was made by my mother." "The rooms are cleaned every morning."
+
+? = gerund/gerunds
+? = infinitive/infinitives
+? ~ enjoy to/enjoyed to/enjoys to/avoid to/avoided to/finish to/finished to/suggest to/consider to/practise to/practice to
+? ~ want go/want buy/want learn/want know/want eat/want see/want improve/want study/want ask/want be/need go/need buy/need learn/need study
+Use -ing after enjoy, finish, avoid, mind, suggest, keep and practise, and after prepositions: "I enjoy reading." "good at swimming".
+Use to + verb after want, need, hope, decide, plan, agree and would like: "I want to go."
+After like, love, hate and start, both are possible.
+"Stop smoking" = end the habit.
+"Stop to smoke" = pause in order to smoke.
+* Some verbs want -ing after them: "Anna enjoys reading."
+* Other verbs want "to" after them: "Ben wants to read."
+* There is no easy rule for this, so learn each verb with a short example.
++ "She avoids eating sugar." "He decided to stay." "I'm interested in learning French."
+
+? ! look forward to meet/look forward to see/look forward to hear/looking forward to meet/looking forward to see/looking forward to hear
+? ~ look forward to go/looking forward to go/look forward to visit/looking forward to visit/look forward to work/looking forward to work/look forward to get/looking forward to get/look forward to start/looking forward to start
+? look forward to
+In "look forward to", the word "to" is a preposition, so use a noun or -ing after it: "I look forward to meeting you." "I look forward to the party."
+"I look forward to meet you" is wrong.
+* Can you put "it" after the word "to"? "I look forward to it" is right.
+* So "to" needs a thing or an -ing form: "I look forward to the party." "I look forward to meeting you."
++ "We look forward to hearing from you." "She is looking forward to her birthday."
+
+? used to
+"Used to" + verb = a past habit or state that is finished: "I used to live in Ipoh."
+"Be used to" + a noun or -ing = something is normal for you now: "I'm used to the heat."
+"Get used to" = something slowly becomes normal: "I'm getting used to my new school."
+* True before, but not now: "Ben used to have a dog." Today he has no dog.
+* Normal for you now: "Anna is used to the noise." She hears it every day, so it is no problem.
++ "She used to have long hair." "Did you use to play football?" "He is used to getting up early."
+
+? make and do/do and make/make or do/do or make/make vs do/do vs make
+? ! make homework/do a mistake/do mistakes/make exercise
+? ! make a homework/did a mistake/did mistakes/make my homework/do a decision/do a cake/make sport
+? ~ made homework/made my homework/doing mistakes/doing a mistake/did a decision/do a party/make the dishes/making homework
+"Do" is for work and activities: do homework, do the dishes, do exercise.
+"Make" is for creating or causing something: make a cake, make a plan, make a mistake, make a decision, make friends.
+These are fixed pairs: "do homework", not "make homework"; "make a mistake", not "do a mistake".
+* Is there something new at the end? Often it is "make": "make a cake", "make a plan".
+* Is it work or an activity? Often it is "do": "do homework", "do the shopping".
+* Some pairs have no reason, so learn them as one piece: "make a mistake", "make a decision".
++ "She made a cake for us." "I have to do the washing." "He did his best." "Don't make a noise."
+
+? can and could/could and can/can or could/could or can/can vs could
+? can and may/may and can/can or may/may or can/can vs may
+"Can" = ability now: "I can swim."
+"Could" = ability in the past: "I could swim when I was five."
+For requests, "Could you ...?" is more polite than "Can you ...?"
+For permission, "Can I ...?" is everyday English and "May I ...?" is formal.
+* Now = can: "Ben can swim." In the past = could: "Ben could swim when he was five."
+* To ask politely, use "could" too: "Could you help me, please?"
++ "She can play the piano." "Could you help me, please?" "May I sit here?"
+
+? must + have to/has to
+? must + should
+? should + have to/has to
+? mustn't + don't have to
+"Must" and "have to" both mean something is necessary.
+"Have to" is more usual in speech and for rules from other people: "I have to wear a uniform."
+The negatives are different: "You mustn't smoke here" = it is not allowed.
+"You don't have to come if you are tired" = it is not necessary, but you can.
+"Should" is only advice: "You should rest."
+* You have no choice = must, have to: "You have to stop at a red light."
+* It is a good idea = should: "You should drink more water."
+* Don't do it = mustn't: "You mustn't drive so fast."
+* You can, but you don't need to = don't have to: "You don't have to come."
++ "You must wear a seat belt." "Do I have to pay?" "You mustn't touch that. It's hot."
+
+? may + might
+Both mean that something is possible: "It may rain." "It might rain." "Might" sometimes sounds a little less sure.
+"May" is also used for formal permission: "May I come in?"
+* You are not sure, so you use "may" or "might".
+* "It may rain" and "It might rain" both mean: maybe it will rain.
++ "She may be at home." "We might go to the beach."
+
+? been + gone
+"She has been to Paris" = she went there and came back.
+"She has gone to Paris" = she is there now, or on her way.
+* Ben is back at home, and he can tell you about Paris: "He has been to Paris."
+* Anna isn't here, because she is in Paris now: "She has gone to Paris."
++ "I've been to the shop, so we have milk." "Dad isn't here. He has gone to work."
+
+? ! she don't/he don't/it don't/she don't has/he don't has
+? ~ she dont/he dont/it dont
+? do and does/does and do/do or does/does or do/do vs does
+? third person
+In the present simple, he, she and it need a verb with -s: "She works." "He has a car."
+Negatives and questions use "does", and then the main verb has no -s: "She doesn't work." "Does he have a car?"
+"She don't" and "he have" are wrong in standard English.
+* After "he", "she" or "it", the verb gets an -s: "I work." "She works."
+* In questions and with "not", the -s moves to "does": "Does she work?" "She doesn't work."
++ "My sister likes coffee." "He doesn't eat meat." "Does she live here?"
+
+? was and were/were and was/was or were/were or was/was vs were
+"Was" goes with I, he, she and it: "I was tired."
+"Were" goes with you, we and they: "They were late." For something that is not real, "were" is used with every person: "If I were you, I would rest."
+* One person or thing = was: "Ben was late." "I was late."
+* More than one = were: "Anna and Ben were late." With "you", it is always "were".
++ "The shop was closed." "We were at home last night."
+
+? ! didn't went/did not went/didn't saw/didn't knew/didn't ate/didn't came
+? ~ didnt went/didnt saw/didnt knew/didnt ate/didnt came/didnt had/didnt got/didnt told/didnt said/didnt bought/did not saw/did not knew/did not came/did not had/did not got/didn't bought/didn't took/didn't made/didn't had/didn't got/didn't found/didn't told/didn't said/didn't wrote/didn't understood/didn't heard/didn't thought/didn't gave/didn't did/didn't slept
+After "did" or "didn't", use the base form of the verb, because "did" already shows the past: "I didn't go." "I didn't see it." "I didn't went" is wrong.
+* You need the past only once, and "did" shows it already.
+* So the next verb goes back to its base form. "Went" becomes "go": "I didn't go."
++ "He didn't call me." "Did you see her yesterday?"
+
+? ! there is many/there is a lot of people
+? ~ there is so many/there is a lot of things/there is some people/there is two/there is three/there is several
+"There is" + one thing or something you can't count: "There is a problem." "There is some milk."
+"There are" + plural things: "There are many people." "There is many people" is wrong.
+* One = is: "There is a dog." Two or more = are: "There are two dogs."
+* "Many people" is more than one, so say: "There are many people."
++ "There is a book on the table." "There are three chairs in the room."
+
+# ---- nouns and adjectives ----
+
+? = countable/uncountable
+? ! informations/advices/homeworks/furnitures/an advice/a homework/an information about/an important information/need an information/have an information/equipments/luggages
+? ~ a news/a good news/a bad news/a good advice/a furniture/a new furniture/an equipment/a useful information/a new information/knowledges
+Uncountable nouns have no plural and no "a" or "an": advice, information, homework, furniture, news, luggage, equipment, money, work, bread, rice, knowledge, research, traffic.
+To count them, say "a piece of advice", "a piece of furniture", "two pieces of news". They take a singular verb: "The news is good."
+* Can you say one, two, three? "One apple, two apples" is right, so "apple" is countable.
+* "One rice, two rices" is wrong, so "rice" is uncountable. Say "some rice".
++ "I need some information." "We don't have much furniture." "She gave me two pieces of advice."
+
+? hair + hairs
+? ! long hairs/short hairs/black hairs/brown hairs/dark hairs/blond hairs/curly hairs/straight hairs/beautiful hairs/my hairs/your hairs/her hairs/his hairs/their hairs
+"Hair" is uncountable when it means all the hair on your head: "She has long hair." "I brush my hair every day." "Long hairs" is wrong.
+You can only count single hairs: "There are two hairs on your coat."
+* Can you count them one by one? On a coat, yes: "two hairs". On a head, no: "long hair".
++ "He has short black hair." "I washed my hair this morning." "I found a cat hair on my jacket."
+
+? ~ two hairs/three hairs/some hairs/a few hairs/hairs in/hairs on/hairs from
+"Hairs" is right for single hairs that you can count: "There are two hairs on your coat." "There are some hairs on the floor."
++ "I found some cat hairs on my jacket."
+
+? = plurals/plural nouns/plural forms/irregular plural/irregular plurals
+? ! childs/childrens/womans/mens/womens/sheeps/deers/fishs/two foots/my foots/feets/tooths/teeths/mices/two mouses/two knifes/lifes/wifes/shelfs/boxs/babys/citys/countrys/familys/aircrafts/two peoples/many peoples
+Most nouns take -s: "one book, two books". After s, x, ch and sh, add -es: "buses", "boxes", "watches".
+After a consonant, -y becomes -ies: "one baby, two babies". But "one boy, two boys".
+Some plurals are irregular: child, children; man, men; woman, women; person, people; foot, feet; tooth, teeth; mouse, mice; knife, knives; life, lives.
+A few nouns do not change: "one sheep, two sheep", "one fish, two fish".
+* Think of "two" before the word: "one cat, two cats". Most words only need -s.
+* A few common words are special, so learn them by heart: "one child, two children", "one person, two people".
++ "The children are at school." "My feet hurt." "There are ten sheep in the field."
+
+? = comparative/comparatives/superlative/superlatives
+? ! a shoes/a new shoes/a nice shoes/a trousers/a new trousers/a jeans/a new jeans/a glasses/a new glasses/a scissors/a clothes/a new clothes/a pyjamas/a shorts
+? shoes/trousers/jeans/glasses/scissors/pyjamas + pair of/plural/singular
+"Shoes", "trousers", "jeans", "glasses" and "scissors" are plural, so do not use "a": "I bought new shoes."
+For one set, use "a pair of": "I bought a new pair of shoes."
+"Clothes" is always plural too: "I bought some new clothes."
+"I bought a new shoes" is wrong.
++ "These trousers are too long." "Where are my glasses?" "I need a pair of scissors."
+
+? ! more better/more taller/more bigger/more easier/more cheaper/most biggest/most tallest
+? ~ more happier/more faster/more slower/more stronger/more smarter/more older/more younger/more nicer/more higher/more lower/more longer/more shorter/more smaller/more healthier/more prettier/more worse/more harder/more hotter/more colder/more richer/most best/most worst/most fastest/most happiest/most easiest/most cheapest
+Short adjectives take -er and the -est: tall, taller, the tallest. Adjectives with -y: happy, happier, the happiest.
+Longer adjectives take "more" and "the most": more expensive, the most expensive.
+Irregular: good, better, the best; bad, worse, the worst.
+Never use both: "more taller" and "more better" are wrong.
+* Two people or things: "Ben is taller than Anna."
+* Three or more: "Ben is the tallest in his class."
+* Is the adjective long? Use "more" and "the most": "more expensive", "the most expensive".
++ "This book is better than that one." "It was the best day of my life." "My bag is heavier than yours."
+
+? bored + boring
+? interested + interesting
+? excited + exciting
+? tired + tiring
+? confused + confusing
+? ed + ing + adjective/adjectives
+The -ed form says how a person feels: "I'm bored." "I'm interested in history."
+The -ing form describes the thing that causes the feeling: "The film is boring." "History is interesting."
+So "I am boring" means that other people find you dull.
+* The film is boring, so Anna is bored.
+* The film gives the feeling (-ing), and Anna has the feeling (-ed).
++ "The news was surprising. We were surprised." "The long walk was tiring, so I was tired."
+
+? ! am interesting in/i'm interesting in/am boring/i'm boring
+? ~ im interesting in/am very interesting in/i'm very interesting in/am so interesting in/am very boring/am so boring/i'm so boring/i was boring/am very exciting/am so exciting/i'm very exciting/i'm so exciting/i was very exciting
+To say how you feel, use the -ed form: "I am interested in history." "I am bored."
+The -ing form describes the thing: "History is interesting." "I am interesting in history" is wrong.
+* History gives the feeling (-ing): "History is interesting."
+* Ben has the feeling (-ed): "Ben is interested in history."
++ "She is interested in art." "The children were bored."
+
+? people/police/everyone/everybody/nobody/news + singular or plural/plural or singular/singular/plural
+? ! people is/peoples are/police is/police was/news are/news were/everyone are/everybody are/nobody are
+? ~ the peoples of/police has/people has/people was/people likes/people wants/people thinks/many peoples/some peoples/all peoples/every people/everyone have/everybody have/everyone know/everybody know/everyone like/everybody like/everyone want/nobody know/nobody have/nobody like
+"People" and "police" are plural: "People are friendly here." "The police are coming."
+"Everyone", "everybody", "nobody" and "news" take a singular verb: "Everyone is here." "The news is good."
+"Peoples" is only for several nations: "the peoples of Asia".
+* Learn them with the verb: people are, the police are, but everyone is, nobody is, the news is.
++ "Many people like football." "Everybody knows the answer." "The police have found the car."
+
+? = british + american + english
+? british + american
+Both are correct, and neither is better. Choose one and use it all the time.
+Examples (British / American): colour / color, organise / organize, flat / apartment, holiday / vacation, lift / elevator, "at the weekend" / "on the weekend".
+In IELTS you can use either one, but do not mix them.
++ "I live in a flat. (British)" "I live in an apartment. (American)"
+
+# ---- more small words and pairs ----
+
+? to and too/too and to/to or too/too or to/to vs too/too vs to/to too and two/to two and too/too to and two/to and two/two and to
+"To" shows a direction, or goes before a verb: "I go to school." "I want to eat."
+"Too" = also, or more than is good: "She is coming too." "It's too hot."
+"Two" is the number 2: "two cats".
+* "Too" has one more "o", so think of "more": "too hot", "me too".
+* "Two" is the number 2. In all other places, write "to": "to school", "to eat".
++ "This soup is too salty." "I walked to the shop." "We have two dogs."
+
+? have and has/has and have/have or has/has or have/have vs has/has vs have/have has and had
+"Has" goes with he, she and it: "She has a dog."
+"Have" goes with I, you, we and they: "They have a dog."
+After "does", "did" and words like "can" or "will", always use "have": "Does she have a dog?"
+The past form is "had" for everyone: "He had a dog."
+* He, she, it = has: "Anna has a cat."
+* I, you, we, they = have: "I have a cat." "They have a cat."
++ "My brother has a new phone." "We have two cats." "She doesn't have time."
+
+? is and are/are and is/is or are/are or is/is vs are/are vs is/am is and are/is am and are/am are and is/am is are
+"Am" goes with I, "is" goes with he, she and it, and "are" goes with you, we and they: "I am tired." "He is late." "They are here."
+For things: one thing takes "is", and more than one takes "are": "My bag is heavy." "My bags are heavy."
++ "My parents are at work." "The weather is nice today."
+
+? this + these
+? that + those
+? this and that/that and this/this or that/that or this
+"This" (one) and "these" (more than one) are for things near you: "this book, these books".
+"That" (one) and "those" (more than one) are for things that are farther away: "that house, those houses".
+* Near me: "this book" (one), "these books" (more than one).
+* Not near me: "that book" (one), "those books" (more than one).
++ "These shoes are new." "Who is that man over there?"
+
+? will and would/would and will/will or would/would or will/will vs would/would vs will
+"Will" is for the real future, offers and promises: "I will call you tonight."
+"Would" is for things that are not real, and for polite requests: "I would help if I had time." "Would you open the window, please?"
+"Would" is also the past form of "will": "He said he would come."
+* Real: "I will call you tonight." It is going to happen.
+* Not real: "I would call her, but I don't have her number." It is not going to happen.
++ "She will be here soon." "Would you like some tea?"
+
+? find + look for/looking for
+"Look for" = try to find something: "I'm looking for my keys."
+"Find" = see or get the thing you were looking for: "I found my keys."
+* First Ben looks for his keys: he searches the whole house.
+* Then he sees them under the sofa: he finds them.
++ "She is looking for a job." "Did you find your phone?"
+
+? amount + number
+Use "number of" with plural things you can count: "a large number of people".
+Use "amount of" with things you can't count: "a large amount of water".
+* If you can count it, use "number": "a large number of cars".
+* If you can't count it, use "amount": "a large amount of water".
++ "The number of students is growing." "We use only a small amount of sugar."
+
+? start + begin
+The meaning is the same. "Begin" is a little more formal: begin, began, begun.
+For machines, use only "start": "Start the car."
++ "The film starts at eight." "She began to cry."
+
+? tall + high
+Use "tall" for people, trees and buildings: "She is tall." "a tall building"
+"High" = far above the ground, or a large amount: "a high mountain", "a high shelf", "high prices".
++ "My father is tall." "The shelf is too high for me."
+
+? ! at cinema/in cinema/to cinema/at library/in library/to library/at supermarket/to supermarket/at beach/to beach/at airport/to airport/at office/to office/at station/to station
+? ! at the home/go to home/going to home/went to home/go to the home/went to the home/at the work/go to the work/went to the work/go to the bed/went to the bed/going to the bed
+With most places, use "the": "at the cinema", "to the library", "at the beach", "to the airport".
+Use no "the" with "school", "university", "work" and "bed" when you mean the usual activity there: "I go to school by bus." "She is at work."
+Say "at home", but "go home" without "to".
++ "We met at the cinema." "I go to bed at eleven." "He went home early."
+
+# ---- more verbs and tenses ----
+
+? = past simple/simple past/past tense
+The past simple is for finished actions in the past: "I visited my aunt yesterday."
+Regular verbs take -ed: work, worked. Many common verbs are irregular: go, went; see, saw; buy, bought.
+Negatives and questions use "did" and the base form: "I didn't go." "Did you see it?"
+* It is finished, and often you can say when: "Anna called yesterday."
+* In questions and with "not", "did" shows the past: "Did Anna call?" "Anna didn't call."
++ "She called me last night." "We didn't have time." "Where did you buy that?"
+
+? = past perfect continuous/past perfect progressive
+The past perfect continuous is had been + -ing.
+It shows how long something had been going on before another moment in the past: "I had been waiting for an hour when the bus came."
++ "She was tired because she had been working all night."
+
+? = future perfect
+The future perfect is will have + past participle. It shows that something will be finished before a moment in the future: "By Friday I will have finished the book."
++ "She will have left before you arrive."
+
+? = future continuous/future progressive
+The future continuous is will be + -ing. It shows an action in progress at a moment in the future: "At 8 pm I will be studying."
++ "This time tomorrow we will be flying to Japan."
+
+? = modal verb/modal verbs/modals
+? ~ must to/can to/should to/could to/might to/may to/cannot to/can't to/can able/will can/will must
+Modal verbs are can, could, may, might, must, shall, should, will and would.
+After a modal verb, use the base form without "to": "She can swim", not "She can to swim" or "She can swims".
++ "You should sleep more." "It might snow tonight." "We must leave now."
+
+? = phrasal verb/phrasal verbs
+A phrasal verb is a verb with a small word such as up, off or out.
+Together they have a new meaning: "give up" = stop trying, "find out" = discover, "put off" = do later.
+With "it" or "them", put the pronoun in the middle: "Turn it off", not "Turn off it".
+* The small word gives the verb a new meaning:
+* look = use your eyes, look for = try to find, look after = take care of.
++ "I gave up smoking." "She takes off her shoes at the door." "Can you turn the music down?"
+
+? = question tag/question tags/tag question/tag questions
+A question tag is a short question at the end of a sentence.
+After a positive sentence, the tag is negative: "It's cold, isn't it?" After a negative sentence, the tag is positive: "You don't smoke, do you?"
+If there is no helping verb, use do, does or did: "She likes tea, doesn't she?"
+* The end is the opposite of the start.
+* With "is" at the start, the end has "isn't": "It is cold, isn't it?"
+* With "isn't" at the start, the end has "is": "It isn't cold, is it?"
++ "You can drive, can't you?" "They didn't call, did they?"
+
+# ---- describing words and punctuation ----
+
+? adjective/adjectives + adverb/adverbs
+? = adverb/adverbs/adjective/adjectives
+An adjective describes a person or a thing: "a slow car", "She is careful."
+An adverb often describes how something happens: "He drives slowly."
+Many adverbs are an adjective + -ly: quick, quickly; careful, carefully. Some do not change: fast, hard, late. The adverb of "good" is "well".
+* What is Ben like? Use an adjective: "Ben is careful."
+* How does he drive? Use an adverb: "He drives carefully."
++ "She sings beautifully." "He works hard." "They are quiet children, and they play quietly."
+
+? = order of adjectives/adjective order
+Before a noun, adjectives usually go in this order: opinion, size, age, colour, where it is from, material.
+"a lovely old wooden table", "a big red bag" (not "a red big bag"). It is best to use no more than three.
++ "She wore a nice long dress." "They have two small black dogs."
+
+? = adverb of frequency/adverbs of frequency/frequency adverb/frequency adverbs
+Words such as always, usually, often, sometimes and never go before the main verb: "I always drink tea."
+They go after "am", "is" and "are": "She is always late." With "have" or "can", they go in the middle: "I have never been there."
++ "He never eats meat." "We are usually at home on Sundays."
+
+? = comma/commas
+Use a comma:
+1) between things in a list: "I bought eggs, milk and bread."
+2) before "and", "but" or "so" when it joins two full sentences: "It was raining, so we stayed at home."
+3) after a part that comes before the main sentence: "After lunch, we went for a walk."
+4) around extra information: "My brother, who lives in Perth, is a nurse."
+Do not join two full sentences with only a comma: "It was late, we went home" is wrong.
++ "When I got home, I made dinner." "She is small, but she is strong."
+
+? = apostrophe/apostrophes
+An apostrophe has two jobs.
+1) It shows that letters are missing: "don't" = do not, "it's" = it is.
+2) It shows that something belongs to someone: "Anna's car" (one person), "my parents' house" (more than one).
+Do not use it for a plural: write "two apples", not "two apple's".
++ "That is my brother's room." "We're ready." "The students' books are new."
+
+? = semicolon/semicolons/colon/colons
+A semicolon (;) joins two full sentences that are closely connected: "It was late; we went home."
+A colon (:) comes before a list or an explanation: "You need three things: a pen, some paper and time."
++ "I like tea; my sister prefers coffee." "There is one problem: we have no money."
+
+? = capital letter/capital letters
+Use a capital letter for: the first word of a sentence, "I", names of people and places, days, months, languages and nationalities.
+"On Monday I have English with Mr Tan."
+Seasons and most school subjects have small letters: "summer", "history".
++ "My birthday is in July." "She speaks French and Malay."
+
+# ---- typical mistakes of learners ----
+
+? = infinitive of purpose
+? ! for buy/for learn/for get/for improve/for see/for become
+? ~ for find/for speak/for visit/for meet/for eat/for cook/for practise/for understand/for make/for pass/for take/for go/for watch/for ask/for tell/for give/for send/for pay/for sell/for read/for write
+To say why you do something, use "to" + the base form of the verb: "I went there to buy milk." "She studies hard to become a doctor."
+"I went there for buy milk" is wrong. "For" goes before a noun: "I went to the shop for some milk."
++ "I'm learning English to get a better job." "He called me to say sorry."
+
+? preposition/prepositions + last week/last year/last night/next week/next year/yesterday/tomorrow/every day/every morning
+? ! in last week/on last week/in last year/on last year/in last night/on last night/in yesterday/on yesterday/in tomorrow/on tomorrow/in next week/on next week/in next year
+? ~ at last week/at last year/at last night/at yesterday/at tomorrow/at next week/in last month/in next month/on last monday/on next monday/on last sunday/on next sunday/in every day/on every day/in the last night/on every morning/in every morning
+Do not use "in", "on" or "at" before last, next, this, every, yesterday, today and tomorrow: "I saw her last week." "See you next Monday." "I run every morning."
+"I saw her in last week" is wrong.
++ "We went to Ipoh last year." "I'll call you tomorrow." "What are you doing this evening?"
+
+? very and really/really and very/very or really/really or very/very vs really/really vs very/very and very much/very much and very/very or very much/very much or very/very vs very much/very much vs very
+? ! i very like/i very love/i very want/i very miss/i very enjoy/we very like/they very like/she very likes/he very likes
+? ~ i very need/i very hope/i very hate/i very appreciate/i very agree/i am very like/i'm very like/i am very love/very very like
+Do not put "very" before a verb. Use "really": "I really like it." Or put "very much" at the end: "I like it very much."
+"I very like it" is wrong. "Very" goes before adjectives and adverbs: "very good", "very quickly".
++ "I really enjoyed the film." "Thank you very much." "She is very kind."
+
+? most and most of/most of and most/most or most of/most of or most/most vs most of/most of vs most/most and almost/almost and most/most or almost/almost or most/most vs almost/almost vs most
+? ! most of people/most of students/most of children/almost people/almost students
+? ~ most of peoples/almost of/almost of people/almost all of people
+In general, use "most" + a plural noun: "Most people like music."
+Use "most of" before the, my, these or them: "Most of my friends like music." "Most of people" is wrong.
+"Almost" means nearly. It goes with all, every or a number: "almost all students", "almost every day". "Almost people" is wrong.
+* People everywhere: "most people".
+* One group that you know: "most of the people in my class".
++ "Most shops close at ten." "Most of the food was spicy." "Almost everyone was there."
+
+? one of + plural/singular
+? ! one of my friend/one of the student/one of the reason/one of the best way/one of the most important thing
+? ~ one of my teacher/one of my classmate/one of my brother/one of my sister/one of my cousin/one of my colleague/one of my hobby/one of my dream/one of my goal/one of my subject/one of my best friend/one of the teacher/one of the problem/one of the best friend/one of the best movie/one of the best film/one of the best place/one of the biggest problem/one of the country/one of the city/one of my favourite food/one of my favorite food/one of my favourite movie/one of my favorite movie/one of my favourite song/one of my favorite song
+After "one of", use a plural noun but a singular verb: "One of my friends is a doctor." "This is one of the best films of the year."
+"One of my friend" is wrong.
++ "One of the windows is broken." "She is one of my best friends." "Reading is one of my hobbies."
+
+? open and turn on/turn on and open/open or turn on/turn on or open/open vs turn on/turn on vs open/close and turn off/turn off and close/close or turn off/turn off or close/close vs turn off/turn off vs close
+? ! open the light/open the lights/close the light/close the lights/open the tv/close the tv/open the fan/close the fan
+? ~ open the radio/close the radio/open the aircon/close the aircon/open the air con/close the air con/open the air conditioner/close the air conditioner/off the light/off the lights/off the fan/off the tv/off the aircon/please on the
+Use "turn on" and "turn off" for lights and machines: "Turn on the light, please." "Can you turn off the fan?"
+Use "open" and "close" for doors, windows, books and shops, and for apps and files on a computer: "Open the window."
+"Open the light" is wrong.
+* Does it start to work? Use "turn on": "turn on the light", "turn on the TV".
+* Can you go in or look inside then? Use "open": "open the door", "open the box".
++ "Don't forget to turn off the TV." "Could you turn on the air conditioner?" "The shop opens at nine."
+
+? make and let/let and make/make or let/let or make/make vs let/let vs make/let and allow/allow and let/let or allow/allow or let/let vs allow/allow vs let
+? ! make me to/made me to/makes me to/let me to/made him to/made her to
+? ~ make him to/make her to/let him to/let her to/lets me to/let us to/make us to/made us to/make them to/made them to/let them to/makes him to/makes us to
+After "make" or "let" + a person, use the verb without "to": "The film made me cry." "My parents let me stay out late."
+"It made me to cry" is wrong. "Allow" needs "to": "My parents allow me to stay out late."
+* Ben has no choice = make: "His mother makes Ben clean his room."
+* Ben wants it, and he may do it = let: "She lets Ben watch TV."
+* After both words, do not use "to".
++ "Let me help you." "The teacher made us write it again." "She doesn't let her son play outside."
+
+? articles with jobs/article with jobs/articles before jobs/article before a job/a or an with jobs/a or an before a job
+? ! i am student/i'm student/i am teacher/i'm teacher/he is doctor/she is doctor/she is nurse/he is engineer
+? ~ im student/i am engineer/i am doctor/i am nurse/i am beginner/i'm beginner/i am university student/i am college student/i am high school student/he is student/she is student/he is teacher/she is teacher/she is engineer/father is teacher/father is doctor/father is engineer/father is businessman/father is driver/mother is teacher/mother is doctor/mother is nurse/mother is housewife/brother is student/sister is student
+Use "a" or "an" to say what someone's job or role is: "I am a student." "She is an engineer." "I am student" is wrong.
+With a plural, use no article: "They are students."
+* You are one of many students, so say: "I am a student."
+* It is the same for every job: "Anna is a doctor." "Ben is an engineer."
++ "My father is a driver." "He wants to be a doctor." "My sister is a nurse."
+
+? what do you think and how do you think/how do you think and what do you think/what do you think or how do you think/how do you think or what do you think/what do you think vs how do you think/how do you think vs what do you think/what do you call and how do you call/how do you call and what do you call/what do you call or how do you call/how do you call or what do you call/what do you call vs how do you call/how do you call vs what do you call
+? ! how do you call/how is it called/how is this called/how do you think about/how do you think of
+? ~ how do we call/how do i call/how you think about/how do you think my/how do you think this
+"How do you call this?" is wrong. Ask "What do you call this?" or "What is it called?"
+"How do you think about it?" is wrong too. Ask "What do you think about it?" But with "feel", use "how": "How do you feel about it?"
+For a translation, ask "How do you say this in English?"
++ "What do you call this fruit?" "What do you think of my plan?" "What is this called in English?"
+
+? verbs/verb + without a preposition/without preposition/no preposition
+? ! told to me/told to him/mentioned about/mention about/asked to him/asked to me
+? ~ tell to me/tell to him/tell to her/told to her/tell to you/ask to him/ask to her/ask to me/asked to her/answer to me/answer to him/answered to him/reached to/reach to the/enter to/entered to/enter into the room/entered into the room/requested for/emphasize on/emphasise on/emphasized on/contacted to/call to him/call to her/called to him/called to her
+These verbs need no preposition: tell me, ask him, answer the question, mention the problem, enter the room, reach the station, contact us.
+"He told to me" and "She mentioned about it" are wrong.
+"Speak", "talk", "explain" and "reply" need "to": "He spoke to me."
++ "She asked me a question." "He didn't mention the price." "We reached the hotel at noon."
+
+? take medicine and eat medicine/eat medicine and take medicine/take medicine or eat medicine/eat medicine or take medicine/take medicine vs eat medicine/eat medicine vs take medicine/take and eat medicine/eat medicine and take/take or eat medicine/eat medicine or take/take vs eat medicine/eat medicine vs take
+? ! eat medicine/eat the medicine/eat my medicine
+? ~ eat some medicine/ate medicine/ate the medicine/ate some medicine/ate my medicine/eating medicine/drink medicine/drink the medicine
+Say "take medicine", not "eat medicine": "Take this medicine twice a day."
+Other fixed pairs with "take": take a photo, take a shower, take a bus, take notes, take an exam.
++ "Did you take your medicine?" "I took the bus to school." "She takes a lot of photos."
+
+? ~ play computer/playing computer/played computer/play phone/playing phone/played phone/play my phone/playing my phone/play handphone/play with computer
+Say "play computer games" or "play games on my phone". "I play computer" is wrong.
+For other things, say "use": "I use my computer for homework."
++ "He plays computer games at night." "Don't use your phone in class."
+
+? learn knowledge and gain knowledge/gain knowledge and learn knowledge/learn knowledge or gain knowledge/gain knowledge or learn knowledge/learn knowledge vs gain knowledge/gain knowledge vs learn knowledge/learn and gain knowledge/gain knowledge and learn/learn or gain knowledge/gain knowledge or learn/learn vs gain knowledge/gain knowledge vs learn
+? ~ learn knowledge/learn more knowledge/learn new knowledge/learn a lot of knowledge/learn some knowledge/learn many knowledge/learn much knowledge/learned a lot of knowledge/learnt a lot of knowledge/study knowledge
+Say "gain knowledge", or just "learn": "I learned a lot from this course." "Learn knowledge" is not natural English.
++ "Reading gives you a lot of knowledge." "I want to learn more about history."

@@ -1,0 +1,8 @@
+fastapi>=0.168
+uvicorn>=0.58
+httpx>=0.29
+numpy>=2.3
+python-dotenv>=1.1
+pywhispercpp>=1.5
+sherpa-onnx>=2.0
+espeakng-loader>=0.2.4

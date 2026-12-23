@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Lumen</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <!-- Icons, used with <use href="#name"> -->
+  <svg hidden>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-speak" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-write" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+    <symbol id="i-words" viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M15.500 15.500L20 20"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10zM16 9a4 4 0 0 1 0 6"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M9 5H5v14h14v-4M13 5h6v6M19 5l-9 9"/></symbol>
+    <symbol id="i-coach" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+  </svg>
+
+  <div class="app">
+    <nav class="side" aria-label="Main">
+      <p class="brand">Lumen</p>
+      <div class="tabs">
+        <button type="button" data-page="chat"><svg><use href="#i-chat"/></svg><span>Chat</span></button>
+        <button type="button" data-page="speak"><svg><use href="#i-speak"/></svg><span>Speak</span></button>
+        <button type="button" data-page="write"><svg><use href="#i-write"/></svg><span>Write</span></button>
+        <button type="button" data-page="dictionary"><svg><use href="#i-search"/></svg><span>Dictionary</span></button>
+        <button type="button" data-page="words"><svg><use href="#i-words"/></svg><span>Words</span><b id="due-badge" hidden></b></button>
+      </div>
+      <div class="history">
+        <div class="history-head"><h2>Chats</h2><button type="button" id="new-chat" class="small"><svg><use href="#i-plus"/></svg>New</button></div>
+        <ul id="chat-list"></ul>
+      </div>
+      <button type="button" class="tab" data-page="settings"><svg><use href="#i-settings"/></svg><span>Settings</span></button>
+    </nav>
+
+    <main>
+      <div id="notice" class="notice" role="status" hidden></div>
+
+      <div class="views">
+        <button type="button" id="coach-toggle" class="coach-toggle" aria-expanded="false" aria-controls="coach"><svg><use href="#i-coach"/></svg>Coach</button>
+
+        <!-- Chat and Speak share this page -->
+        <section class="page talk" data-view="chat speak" aria-label="Conversation">
+          <header class="page-head">
+            <h1 id="talk-title">Chat</h1>
+            <button type="button" id="leave-talk" class="small" hidden>Change topic</button>
+          </header>
+          <div id="scroll" class="scroll">
+            <div id="welcome"></div>
+            <div id="messages" aria-live="polite"></div>
+          </div>
+          <form id="composer" class="composer">
+            <div id="listening" class="listening" hidden><i id="level"></i><span id="listening-text">Listening…</span></div>
+            <button type="button" id="mic" class="mic" aria-label="Speak"><svg><use href="#i-speak"/></svg></button>
+            <label class="hidden-label" for="message">Message</label>
+            <textarea id="message" rows="1" maxlength="2000" placeholder="Ask anything, or “open YouTube”"></textarea>
+            <button type="submit" id="send" class="send" aria-label="Send"><svg><use href="#i-send"/></svg></button>
+          </form>
+        </section>
+
+        <section class="page" data-view="write" aria-label="Write" hidden></section>
+        <section class="page" data-view="dictionary" aria-label="Dictionary" hidden></section>
+        <section class="page" data-view="words" aria-label="Words" hidden></section>
+        <section class="page" data-view="settings" aria-label="Settings" hidden></section>
+      </div>
+    </main>
+
+    <aside class="coach" id="coach" aria-label="Your coach">
+      <header class="coach-head"><h2>Coach</h2><button type="button" id="coach-close" class="small" aria-label="Close the coach panel"><svg><use href="#i-close"/></svg></button></header>
+      <div id="coach-body"></div>
+    </aside>
+  </div>
+
+  <div id="pop" class="pop" hidden></div>
+  <noscript>Lumen needs JavaScript. Please turn it on in your browser.</noscript>
+</body>
+</html>

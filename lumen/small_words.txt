@@ -1,0 +1,213 @@
+# Grammar words that WordNet leaves out or explains badly. Written for Lumen.
+# word | part | Chinese | meaning | example
+the | article | 这；那（特指） | used before a noun when people know which one you mean | Please close the door.
+a | article | 一；一个 | used before a noun when you talk about one thing for the first time | I saw a bird in the garden.
+an | article | 一；一个（用于元音前） | used instead of “a” before a vowel sound | She ate an egg for breakfast.
+i | pronoun | 我 | the person who is speaking or writing | I live near the school.
+me | pronoun | 我（宾格） | the person speaking, when something happens to them | Can you help me?
+my | determiner | 我的 | belonging to the person who is speaking | My brother is older than I am.
+mine | pronoun | 我的（东西） | the one that belongs to me | That blue bag is mine.
+myself | pronoun | 我自己 | used when “I” do something and it also happens to me; without help | I taught myself to cook.
+you | pronoun | 你；你们 | the person or people someone is speaking to | Do you like tea?
+your | determiner | 你的；你们的 | belonging to the person you are speaking to | Is this your pen?
+yours | pronoun | 你的（东西） | the one that belongs to you | My phone is old, but yours is new.
+yourself | pronoun | 你自己 | used when “you” do something and it also happens to you; without help | Be careful, or you will hurt yourself.
+yourselves | pronoun | 你们自己 | the plural of “yourself” | Help yourselves to some cake, everyone.
+he | pronoun | 他 | a man or boy already spoken about | My uncle is a doctor. He works at night.
+him | pronoun | 他（宾格） | a man or boy, when something happens to him | I gave him my notes.
+his | determiner | 他的 | belonging to a man or boy already spoken about | He forgot his umbrella.
+himself | pronoun | 他自己 | used when “he” does something and it also happens to him; without help | He looked at himself in the mirror.
+she | pronoun | 她 | a woman or girl already spoken about | My aunt is busy. She has two jobs.
+her | determiner | 她的 | belonging to a woman or girl already spoken about | She washed her hair.
+her | pronoun | 她（宾格） | a woman or girl, when something happens to her | I called her last night.
+hers | pronoun | 她的（东西） | the one that belongs to her | The red coat is hers.
+herself | pronoun | 她自己 | used when “she” does something and it also happens to her; without help | She made the dress herself.
+it | pronoun | 它 | a thing, animal or idea already spoken about | I bought a book, but I haven't read it yet.
+it | pronoun | （指天气、时间等） | used to talk about the weather, the time or a distance | It is raining again.
+its | determiner | 它的 | belonging to a thing or animal | The cat is cleaning its paws.
+itself | pronoun | 它自己 | used when a thing or animal does something and it also happens to it | The door closed by itself.
+we | pronoun | 我们 | the speaker and one or more other people | We are going to the beach.
+us | pronoun | 我们（宾格） | the speaker and other people, when something happens to them | The teacher told us a story.
+our | determiner | 我们的 | belonging to us | Our classroom is upstairs.
+ours | pronoun | 我们的（东西） | the one that belongs to us | Their house is big, but ours is warmer.
+ourselves | pronoun | 我们自己 | used when “we” do something and it also happens to us; without help | We painted the room ourselves.
+they | pronoun | 他们；她们；它们 | the people or things already spoken about | I like my neighbours. They are kind.
+them | pronoun | 他们；她们；它们（宾格） | the people or things already spoken about, when something happens to them | Where are my keys? I can't find them.
+their | determiner | 他们的；她们的；它们的 | belonging to them | The students opened their books.
+theirs | pronoun | 他们的（东西） | the one that belongs to them | This car is ours, and that one is theirs.
+themselves | pronoun | 他们自己 | used when “they” do something and it also happens to them; without help | The children dressed themselves.
+this | determiner | 这；这个 | the thing or person that is near you, or that you are talking about now | This soup is delicious.
+that | determiner | 那；那个 | the thing or person that is farther away, or already spoken about | Who is that man over there?
+that | conjunction | （引导从句） | used to join two parts of a sentence | I think that you are right.
+these | determiner | 这些 | the plural of “this” | These shoes are too small.
+those | determiner | 那些 | the plural of “that” | Those mountains are far away.
+who | pronoun | 谁；……的人 | which person; used to ask about a person or to say which person you mean | Who opened the window?
+whom | pronoun | 谁（宾格） | a formal form of “who”, used when something happens to the person | To whom should I send this letter?
+whose | determiner | 谁的 | belonging to which person | Whose jacket is this?
+which | determiner | 哪个；哪些 | used to ask about one thing from a group | Which colour do you like best?
+which | pronoun | ……的（那个） | used to add more information about a thing | The film, which lasted three hours, was great.
+what | pronoun | 什么 | used to ask for information about something | What is your favourite food?
+when | adverb | 什么时候 | at what time | When does the train leave?
+when | conjunction | 当……的时候 | at the time that something happens | Call me when you get home.
+where | adverb | 哪里；在哪里 | in or to what place | Where do you live?
+why | adverb | 为什么 | for what reason | Why are you laughing?
+how | adverb | 怎样；如何 | in what way | How do you spell your name?
+how | adverb | 多么；多少 | used to ask about an amount, age or size | How old is your sister?
+whoever | pronoun | 无论谁 | any person who; it does not matter who | Whoever finishes first can rest.
+whatever | pronoun | 无论什么 | anything that; it does not matter what | You can wear whatever you want.
+whichever | determiner | 无论哪个 | it does not matter which one | Take whichever seat you like.
+whenever | conjunction | 无论何时；每当 | at any time that; every time that | Whenever I hear this song, I smile.
+wherever | conjunction | 无论哪里 | in or to any place that | The dog follows me wherever I go.
+someone | pronoun | 某人；有人 | a person, when you don't know or don't say who | Someone left a bag here.
+somebody | pronoun | 某人；有人 | the same as “someone” | Somebody is knocking at the door.
+something | pronoun | 某事；某物 | a thing, when you don't know or don't say what | I want to tell you something.
+anyone | pronoun | 任何人 | any person; used mostly in questions and with “not” | Does anyone know the answer?
+anybody | pronoun | 任何人 | the same as “anyone” | I didn't see anybody in the park.
+anything | pronoun | 任何事物 | any thing; used mostly in questions and with “not” | I didn't eat anything this morning.
+everyone | pronoun | 每个人；大家 | all the people in a group | Everyone in my class passed the test.
+everybody | pronoun | 每个人；大家 | the same as “everyone” | Everybody loves a holiday.
+everything | pronoun | 一切；每件事 | all things | Everything in this shop is cheap.
+nobody | pronoun | 没有人 | no person | Nobody was at home.
+nothing | pronoun | 没有东西；没有什么 | not anything | There is nothing in the box.
+none | pronoun | 一个也没有 | not one, or not any | None of the shops were open.
+one | number | 一 | the number 1 | I have one sister.
+one | pronoun | （指代）一个 | used so you don't repeat a noun | My cup is broken, so I need a new one.
+some | determiner | 一些 | an amount or number that is not exact | I need some water.
+any | determiner | 任何；一些 | an amount, however small; used in questions and with “not” | Do you have any questions?
+each | determiner | 每个 | every one of two or more, thought of one at a time | Each student has a desk.
+every | determiner | 每一个 | all the members of a group | I walk to school every day.
+all | determiner | 所有的；全部 | the whole of something, or every one of a group | All my friends came to the party.
+both | determiner | 两者都 | the two together | Both my parents are teachers.
+either | determiner | （两者中）任一 | one or the other of two | You can sit on either side.
+neither | determiner | 两者都不 | not one and not the other of two | Neither answer is correct.
+much | determiner | 许多（不可数） | a large amount of something you cannot count | We don't have much time.
+many | determiner | 许多（可数） | a large number of things you can count | Many people learn English online.
+few | determiner | 很少；几乎没有 | not many | Few people live on this island.
+several | determiner | 几个；数个 | more than two, but not very many | I have read this book several times.
+other | determiner | 其他的 | different from the one already spoken about | Where are the other students?
+another | determiner | 另一个；再一个 | one more, or a different one | Would you like another biscuit?
+such | determiner | 这样的；如此 | of this kind; or used to make a description stronger | It was such a beautiful day.
+no | determiner | 没有；不 | not any | There are no eggs in the fridge.
+no | exclamation | 不 | used to give a negative answer | “Are you tired?” “No, I'm fine.”
+not | adverb | 不；没有 | used to make a word or sentence negative | I am not hungry.
+and | conjunction | 和；而且 | used to join words or parts of a sentence | We bought bread and milk.
+or | conjunction | 或者；还是 | used to give a choice | Would you like tea or coffee?
+but | conjunction | 但是 | used to add something different or surprising | He is small but very strong.
+nor | conjunction | 也不 | used after “neither” or “not” to add another negative | She speaks neither French nor German.
+so | conjunction | 所以；因此 | for that reason | I was tired, so I went to bed.
+so | adverb | 如此；非常 | very; to a great degree | This puzzle is so difficult!
+because | conjunction | 因为 | for the reason that | I stayed at home because I was ill.
+if | conjunction | 如果 | used to say that one thing depends on another | If it rains, we will stay inside.
+unless | conjunction | 除非 | except if; if not | You will be late unless you leave now.
+although | conjunction | 虽然；尽管 | used to add a fact that makes the other part surprising | Although he was tired, he kept working.
+though | conjunction | 虽然；尽管 | the same as “although”, but less formal | Though it was cold, the sun was shining.
+albeit | conjunction | 尽管 | a formal word for “although” | The trip was pleasant, albeit short.
+whereas | conjunction | 而；然而 | used to compare two different facts | My brother likes sport, whereas I prefer music.
+whether | conjunction | 是否 | used to talk about a choice between two possibilities | I don't know whether he will come.
+while | conjunction | 当……的时候；而 | during the time that; or used to compare two facts | She sang while she cooked.
+whilst | conjunction | 当……的时候；而 | a more formal British word for “while” | Please do not talk whilst the film is playing.
+until | preposition | 直到……为止 | up to a time and then no longer | The library is open until nine o'clock.
+till | preposition | 直到……为止 | a less formal word for “until” | I worked till midnight.
+since | preposition | 自从 | from a time in the past until now | I have lived here since 2019.
+since | conjunction | 因为；既然 | because | Since you are here, let's start.
+than | conjunction | 比 | used to compare two things | My bag is heavier than yours.
+as | conjunction | 当……时；因为；像 | while; because; or in the way that | He whistled as he walked home.
+as | preposition | 作为 | used to say what someone's job is or how a thing is used | She works as a nurse.
+once | conjunction | 一旦 | as soon as | Once you try it, you will love it.
+to | preposition | 到；向 | in the direction of a place or person | We walked to the station.
+to | infinitive marker | （用于动词原形前） | used before the basic form of a verb | I want to learn the guitar.
+of | preposition | ……的 | belonging to, part of, or containing | Would you like a cup of tea?
+in | preposition | 在……里面 | inside a place or thing | The keys are in my pocket.
+in | preposition | 在（月、年等） | used with months, years, seasons and parts of the day | My birthday is in May.
+on | preposition | 在……上面 | touching the top or the outside of something | Your glasses are on the table.
+on | preposition | 在（某日） | used with days and dates | The shop is closed on Sunday.
+at | preposition | 在（某地点） | used to say the exact place where someone or something is | I'll meet you at the bus stop.
+at | preposition | 在（某时刻） | used with an exact time | Lunch starts at noon.
+by | preposition | 被；由 | used to show who or what does something | This cake was made by my grandmother.
+by | preposition | 在……旁边 | next to | We sat by the river.
+by | preposition | 不迟于 | not later than | Please finish this by Friday.
+for | preposition | 为了；给 | used to say who will get something, or what its purpose is | This present is for you.
+for | preposition | （时间）长达 | used to say how long something lasts | We waited for two hours.
+from | preposition | 从；来自 | used to say where or when something starts | She comes from Malaysia.
+with | preposition | 和……一起 | together with a person or thing | I went to the cinema with my friends.
+with | preposition | 用；带有 | using something, or having something | Cut the paper with scissors.
+without | preposition | 没有 | not having or not using something | I can't see without my glasses.
+within | preposition | 在……之内 | before a time has passed, or not farther than a distance | You will get an answer within a week.
+about | preposition | 关于 | on the subject of | We talked about our plans.
+into | preposition | 进入 | from the outside to the inside | He jumped into the pool.
+onto | preposition | 到……上 | to a position on top of something | The cat climbed onto the roof.
+upon | preposition | 在……上 | a formal word for “on” | The castle stands upon a hill.
+over | preposition | 在……上方；越过 | above something, or from one side of it to the other | The plane flew over the city.
+under | preposition | 在……下面 | below something | The dog is sleeping under the bed.
+above | preposition | 在……上面；高于 | higher than something | There is a clock above the door.
+below | preposition | 在……下面；低于 | lower than something | The temperature fell below zero.
+between | preposition | 在……之间 | in the space or time that separates two things | The bank is between the café and the school.
+among | preposition | 在……之中 | in the middle of, or in a group of, three or more | I found your letter among my papers.
+amongst | preposition | 在……之中 | a more formal British word for “among” | They shared the food amongst themselves.
+amid | preposition | 在……之中 | in the middle of something, often noise or trouble | He spoke calmly amid the shouting.
+through | preposition | 穿过；通过 | from one side or end to the other | The train went through a tunnel.
+across | preposition | 横过；在对面 | from one side of something flat to the other | She swam across the lake.
+along | preposition | 沿着 | from one part of a road, river or line towards the other end | We walked along the beach.
+around | preposition | 围绕；在……周围 | on all sides of something, or in a circle | They sat around the fire.
+against | preposition | 反对；靠着 | not agreeing with; or touching something for support | Lean the ladder against the wall.
+towards | preposition | 朝；向 | in the direction of | The boy ran towards his mother.
+toward | preposition | 朝；向 | the American form of “towards” | She pointed toward the hills.
+behind | preposition | 在……后面 | at the back of | The garden is behind the house.
+beside | preposition | 在……旁边 | next to | Come and sit beside me.
+besides | preposition | 除……之外（还） | in addition to | Besides English, she speaks Malay.
+near | preposition | 在……附近 | not far from | Is there a bank near here?
+before | preposition | 在……之前 | earlier than | Wash your hands before lunch.
+after | preposition | 在……之后 | later than | We played football after school.
+during | preposition | 在……期间 | at some time in, or all through, a period | He fell asleep during the lesson.
+except | preposition | 除……之外 | not including | The museum is open every day except Monday.
+despite | preposition | 尽管 | used to say that something did not stop what happened | We went out despite the rain.
+like | preposition | 像 | similar to | Your sister looks like you.
+off | preposition | 离开；从……落下 | away from, or down from | He fell off his bike.
+per | preposition | 每 | for each | The car was travelling at 60 kilometres per hour.
+via | preposition | 经由；通过 | going through a place, or using a method | We flew to London via Dubai.
+versus | preposition | 对；与……相对 | against, or compared with | Tonight's match is Spain versus Italy.
+be | verb | 是；存在 | used to say what someone or something is, or where it is | I want to be a pilot.
+do | verb | 做 | to carry out an action or a job | I do my homework after dinner.
+do | auxiliary verb | （助动词） | used to make questions and negatives | Do you play chess?
+have | verb | 有 | to own or hold something | They have a large garden.
+have | auxiliary verb | 已经（完成时） | used with a past participle to make perfect tenses | I have finished my work.
+can | modal verb | 能；会；可以 | to be able to, or to be allowed to | My little sister can swim.
+could | modal verb | 能（can的过去式）；可以 | the past of “can”; also used to ask politely | Could you open the window, please?
+may | modal verb | 可以；可能 | used to ask for permission, or to say something is possible | May I come in?
+might | modal verb | 可能；也许 | used to say something is possible but not certain | It might snow tomorrow.
+must | modal verb | 必须；一定 | used to say something is necessary or very likely | You must wear a seat belt.
+shall | modal verb | 将；……好吗 | used with “I” and “we” to make offers and suggestions | Shall we go for a walk?
+should | modal verb | 应该 | used to say what is right or a good idea | You should drink more water.
+will | modal verb | 将；会 | used to talk about the future | The show will begin at eight.
+would | modal verb | 会；愿意 | used for imagined situations and polite requests | I would travel more if I had time.
+ought | modal verb | 应该 | used with “to” to say what is right or a good idea | You ought to call your parents.
+etc | adverb | 等等 | used at the end of a list to mean “and other similar things” | Bring pens, paper, rulers, etc.
+whereby | conjunction | 通过……；借以 | a formal word meaning “by which” | They have a system whereby students can borrow laptops.
+don't | short form | 不；不要 | short for “do not” | I don't like coffee.
+doesn't | short form | 不 | short for “does not” | She doesn't eat meat.
+didn't | short form | 没有 | short for “did not” | We didn't see the film.
+can't | short form | 不能；不会 | short for “cannot” | I can't find my shoes.
+couldn't | short form | 不能（过去） | short for “could not” | He couldn't open the jar.
+won't | short form | 不会；不愿 | short for “will not” | The car won't start.
+wouldn't | short form | 不会；不愿 | short for “would not” | I wouldn't say that.
+shouldn't | short form | 不应该 | short for “should not” | You shouldn't stay up so late.
+mustn't | short form | 不准；一定不要 | short for “must not” | You mustn't touch the wire.
+isn't | short form | 不是 | short for “is not” | This isn't my bag.
+aren't | short form | 不是 | short for “are not” | They aren't ready yet.
+wasn't | short form | （过去）不是 | short for “was not” | The test wasn't easy.
+weren't | short form | （过去）不是 | short for “were not” | We weren't at home.
+haven't | short form | 还没有 | short for “have not” | I haven't had lunch.
+hasn't | short form | 还没有 | short for “has not” | The bus hasn't come.
+hadn't | short form | （过去）还没有 | short for “had not” | They hadn't met before.
+i'm | short form | 我是 | short for “I am” | I'm from Penang.
+it's | short form | 它是；它已经 | short for “it is” or “it has” | It's cold today.
+let's | short form | 让我们……吧 | short for “let us”; used to suggest something | Let's order a pizza.
+look forward to | phrase | 期待；盼望 | to feel happy about something that is going to happen | I look forward to seeing you.
+used to | phrase | 过去常常 | used for something that was true or happened often in the past, but not now | I used to live in a village.
+be used to | phrase | 习惯于 | to know something well, so that it is no longer strange | I am used to the hot weather.
+as well as | phrase | 以及；和……一样好 | and also; in addition to | She sings as well as dances.
+as soon as | phrase | 一……就…… | at the moment that; right after | Phone me as soon as you arrive.
+even though | phrase | 即使；尽管 | a stronger way to say “although” | He smiled even though he had lost.
+in order to | phrase | 为了 | used to say why someone does something | She saved money in order to travel.
+because of | phrase | 因为；由于 | used before a noun to give the reason | The game stopped because of the storm.
+instead of | phrase | 代替；而不是 | in the place of something else | I drink tea instead of coffee.

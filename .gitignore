@@ -1,0 +1,9 @@
+# Private settings and personal data stay on this computer
+.env
+data/
+
+# Large downloads and generated files
+models/
+.venv/
+__pycache__/
+.pytest_cache/

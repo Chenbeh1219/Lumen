@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f1">
+  <title>Lumen — Word Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js?v=browser-relevance-2" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Lumen home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>Lumen<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-note"><span class="status-dot"></span><span id="server-status">Connecting to Python…</span></div>
+      <a class="top-link" href="https://github.com/karpathy/char-rnn/blob/master/Readme.md" target="_blank" rel="noreferrer">About the text ↗</a>
+    </header>
+
+    <main id="top" class="app-layout">
+      <aside class="side-panel" aria-label="Model details">
+        <div class="eyebrow"><span class="sparkle">✦</span> A little room to think</div>
+        <h1>Words in<br><span>motion.</span></h1>
+        <p class="intro">A tiny language model, trained on old plays and paired with a live window to public knowledge.</p>
+
+        <div class="model-card">
+          <div class="card-topline"><span class="mini-icon">✧</span><span>YOUR LOCAL MODEL</span><span class="ready-pill"><i></i> Ready</span></div>
+        <div class="model-title">Shakespeare + Alice</div>
+          <div class="model-copy">One word, one possibility at a time.</div>
+          <div class="stats-grid">
+            <div><strong>10k</strong><span>training updates</span></div>
+            <div><strong>256</strong><span>token vocabulary</span></div>
+          </div>
+          <div class="progress-label"><span>Model size</span><span>Small by design</span></div>
+          <div class="progress-track"><span></span></div>
+        </div>
+
+        <div class="source-card">
+          <div class="source-heading"><span class="source-symbol">↗</span><span>Connected source</span></div>
+          <div class="source-name">Wikipedia</div>
+          <p>Turn on live lookup to add a sourced note to your reply.</p>
+          <span class="source-tag">PUBLIC WEB · READ ONLY</span>
+        </div>
+
+        <div class="sidebar-foot"><span class="lock-symbol">⌑</span> Runs on this computer · Python</div>
+      </aside>
+
+      <section class="chat-panel" aria-label="Chat">
+        <div class="chat-heading">
+          <div class="chat-person">
+            <div class="avatar bot-avatar" aria-hidden="true">✳</div>
+            <div><h2>Lumen Chat</h2><p>Curious by nature · small by design</p></div>
+          </div>
+          <button id="clear-chat" class="quiet-button" type="button" title="Start a new chat"><span aria-hidden="true">↻</span> New chat</button>
+        </div>
+
+        <div class="chat-scroll" id="chat-scroll">
+          <div class="day-stamp"><span></span> A FRESH CONVERSATION <span></span></div>
+          <div class="welcome-row">
+            <div class="avatar bot-avatar small" aria-hidden="true">✳</div>
+            <article class="message assistant-message welcome-card">
+              <div class="message-kicker">HELLO THERE <span>✦</span></div>
+              <p>For knowledge questions, I look up source notes. For creative prompts, my small next-word model can continue text in the style of its training books.</p>
+              <div class="prompt-chips" aria-label="Try a prompt">
+                <button type="button" class="prompt-chip" data-prompt="Tell me about the moon">Tell me about the moon <span>↗</span></button>
+                <button type="button" class="prompt-chip" data-prompt="What is a sonnet?">What is a sonnet? <span>↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div id="messages" aria-live="polite" aria-relevant="additions"></div>
+          <div id="typing" class="typing-row hidden" aria-label="Lumen is thinking">
+            <div class="avatar bot-avatar small" aria-hidden="true">✳</div>
+            <div class="typing-bubble"><i></i><i></i><i></i><span>Searching for a relevant answer…</span></div>
+          </div>
+        </div>
+
+        <div class="composer-wrap">
+          <div class="composer-card">
+            <form id="chat-form">
+              <label class="sr-only" for="message-input">Message Lumen</label>
+              <textarea id="message-input" rows="1" maxlength="420" placeholder="Write a question or a thought…" required></textarea>
+              <div class="composer-bottom">
+                <label class="lookup-toggle" for="online-toggle">
+                  <input id="online-toggle" type="checkbox" checked>
+                  <span class="toggle-track"><i></i></span>
+                  <span>Online answers</span>
+                </label>
+                <select id="voice-lang" aria-label="Voice language"><option value="en-US">English</option><option value="zh-CN">中文</option><option value="ms-MY">Melayu</option></select>
+                <label class="speak-label"><input id="speak-toggle" type="checkbox"> Read aloud</label>
+                <button id="mic-button" type="button" aria-label="Voice input" title="Voice input">🎤</button>
+                <div class="send-controls"><span id="char-count">0 / 420</span><button class="send-button" id="send-button" type="submit" aria-label="Send message"><span>Send</span><span class="send-arrow" aria-hidden="true">↗</span></button></div>
+              </div>
+            </form>
+          </div>
+          <p class="privacy-note">Online questions go to Google Gemini (if set up), Wikipedia or a dictionary service. Your browser’s speech service may process voice input.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer"><span>Made for exploring language</span><span>Local Python · HTML · CSS · a little wonder</span></footer>
+  </div>
+</body>
+</html>
