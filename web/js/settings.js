@@ -49,10 +49,12 @@ export async function drawSettings(page) {
     type: "button",
     async onclick() {
       listen.textContent = "Getting the voice ready…";
-      const trouble = await speak("Hello! This is how I sound when I read to you.", state.settings, () => { listen.textContent = "Listen to the voice"; });
+      await speak("Hello! This is how I sound when I read to you.", state.settings, (trouble = "") => {
+        listen.textContent = "Listen to the voice";
+        problem.textContent = trouble;
+        problem.hidden = !trouble;
+      });
       listen.textContent = "Listen to the voice";
-      problem.textContent = trouble;
-      problem.hidden = !trouble;
     },
   }, "Listen to the voice");
 

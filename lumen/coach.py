@@ -7,6 +7,7 @@ import asyncio
 import difflib
 import random
 import re
+from collections import Counter
 
 from . import llm, lookup, prompts
 
@@ -95,6 +96,28 @@ def _real_change(wrong, right, before, after):
     return None
 
 
+PREPOSITIONS = set("in on at to for from with by about of into onto over under during since until between among through against".split())
+
+
+def _kind(wrong, right, named):
+    """The kind of a mistake. The AI often names the wrong one, but in many cases the words show it. The Quiz page uses this."""
+    before, after = wrong.split(), right.split()
+    gone, came = list((Counter(before) - Counter(after)).elements()), list((Counter(after) - Counter(before)).elements())
+    changed = {*gone, *came}
+    if not changed:
+        return "word order"
+    if changed <= {"a", "an", "the"}:
+        return "a / an / the"
+    if changed <= PREPOSITIONS:
+        return "preposition"
+    if len(gone) == len(came) == 1 and named not in ("verb form", "verb tense"):
+        short, long = sorted((*gone, *came), key=len)
+        if long in (f"{short}s", f"{short}es", f"{short[:-1]}ies"):
+            return "singular / plural"
+    moved = [word for word in before if word in after] != [word for word in after if word in before]
+    return "other" if named == "word order" and not moved else named
+
+
 # Words that a real correction often takes away: "He told to me", "I very like it", "We must to go", "do a party"
 LIGHT = set("""a an the i me my you your he him his she her it its we us our they them their this that these those to of in on at for from with by about
     into as than and or but so if because although though since until while during according be am is are was were been being have has had having
@@ -141,7 +164,7 @@ def _verified(message, reply, formal=False, rules=""):
         if change and item["why"].strip():
             same = change == (wrong, right)
             mistakes.append({"wrong": item["wrong"].strip(), "right": item["right"].strip() if same else change[1],
-                             "why": item["why"].strip(), "kind": item["kind"]})
+                             "why": item["why"].strip(), "kind": _kind(*change, item["kind"])})
     return {"translation": False, "corrected": corrected, "parts": changes(message, corrected), "mistakes": mistakes}
 
 

@@ -1,5 +1,6 @@
 // Microphone recording and reading aloud.
 import { Problem, sound } from "./api.js";
+import { tell } from "./state.js";
 
 const RATE = 16000;            // what the speech recognition expects
 const PAUSE = 2.2;             // seconds of silence that mean "I have finished"
@@ -90,7 +91,7 @@ export class Recorder {
 export const UK_VOICE = "cori";        // speaks on this PC, through the Lumen server. All other voices belong to the browser
 const synth = window.speechSynthesis;
 const sentences = new Intl.Segmenter("en-GB", { granularity: "sentence" });
-let reading = null;                    // stops the UK voice
+let reading = null;                    // stops what is being read now
 
 export function englishVoices() {
   return (synth?.getVoices() || []).filter((voice) => voice.lang.toLowerCase().startsWith("en"))
@@ -114,31 +115,38 @@ function toSay(text) {
     .filter((part) => /\w/.test(part));
 }
 
-function speakInBrowser(parts, name, speed) {
+let saying = null;                     // without this, Chrome can forget to tell us that a sentence is finished
+
+function sayInBrowser(text, name, speed, signal) {
   const voices = englishVoices();
   // Without a choice, use a voice that works on this PC, so the text is not sent anywhere
   const chosen = voices.find((item) => item.name === name) || voices.find((item) => item.localService) || null;
-  for (const part of synth ? parts : []) {
-    const words = new SpeechSynthesisUtterance(part);
-    if (chosen) words.voice = chosen;
-    words.lang = chosen?.lang || "en-US";
-    words.rate = speed;
-    synth.speak(words);
-  }
+  return new Promise((resolve) => {
+    if (!synth || signal.aborted) return resolve();
+    saying = new SpeechSynthesisUtterance(text);
+    if (chosen) saying.voice = chosen;
+    saying.lang = chosen?.lang || "en-US";
+    saying.rate = speed;
+    saying.onend = saying.onerror = resolve;
+    signal.addEventListener("abort", resolve);
+    synth.speak(saying);
+  });
 }
 
-// Removes each part when it has been spoken, so the browser can take over in the middle if there is a problem
-async function speakOnThisPC(parts, speed, signal, onStart) {
+// `sentence(number)` waits for the next sentence. `spoken` is told how many are done, so the browser can take over in the middle if there is a problem
+async function sayOnThisPC(sentence, speed, signal, onStart, spoken) {
   const player = new AudioContext();
   const close = () => player.close().catch(() => {});      // closing twice is fine
   signal.addEventListener("abort", close);
-  const load = async (text) => player.decodeAudioData(await sound("/api/voice", { text, speed }, signal));
+  const load = async (number) => {
+    const text = await sentence(number);
+    return text && player.decodeAudioData(await sound("/api/voice", { text, speed }, signal));
+  };
   try {
-    let next = parts.length && load(parts[0]);
-    while (parts.length) {
-      const buffer = await next;
-      next = parts.length > 1 && load(parts[1]);         // made while this one is playing
-      if (next) next.catch(() => {});                    // a problem is reported when it is its turn
+    let number = 0, buffer = await load(0);
+    while (buffer) {
+      const next = load(++number);                       // made while this one is playing
+      next.catch(() => {});                              // a problem is reported when it is its turn
       onStart();
       await new Promise((resolve) => {
         const source = new AudioBufferSourceNode(player, { buffer });
@@ -148,35 +156,64 @@ async function speakOnThisPC(parts, speed, signal, onStart) {
         source.start(player.currentTime + 0.15);         // a short pause between sentences
       });
       if (signal.aborted) return;
-      parts.shift();
+      spoken(number);
+      buffer = await next;
     }
   } finally {
     close();
   }
 }
 
-// Reads a text aloud. Returns what went wrong if the UK voice did not work and the browser's voice was used instead.
-export async function speak(text, { voice = "", voice_speed: speed = 1 } = {}, onStart = () => {}) {
+// Reads a text aloud, also while the AI is still writing it:
+//   const voice = startReading(settings); voice.add("Hello! How are"); voice.end("Hello! How are you?");
+// `voice.over` waits until everything is read. onStart gets the problem if the UK voice did not work and a voice of the browser is used.
+export function startReading({ voice = "", voice_speed: speed = 1 } = {}, onStart = () => {}) {
   stopSpeaking();
-  const parts = toSay(text);
-  if (voice === UK_VOICE) {
-    const now = reading = new AbortController();
-    try {
-      await speakOnThisPC(parts, speed, now.signal, onStart);
-      return "";
-    } catch (error) {
-      if (now.signal.aborted) return "";
-      onStart();
-      speakInBrowser(parts, "", speed);
-      return error instanceof Problem ? error.message : "The UK voice did not work. This is a voice from your browser.";
+  const now = reading = new AbortController(), parts = [], waiting = [];
+  let complete = false;
+  const wake = () => waiting.splice(0).forEach((go) => go());
+  now.signal.addEventListener("abort", wake);
+  const sentence = async (number) => {
+    while (number >= parts.length && !complete && !now.signal.aborted) await new Promise((go) => waiting.push(go));
+    return now.signal.aborted ? undefined : parts[number];
+  };
+  const hear = (text, whole) => {
+    const found = toSay(text);
+    parts.push(...found.slice(parts.length, whole ? found.length : -1));       // the last sentence may still go on
+    complete = whole;
+    wake();
+  };
+  const readAll = async () => {
+    let number = 0, trouble = "";
+    if (voice === UK_VOICE) {
+      try {
+        return await sayOnThisPC(sentence, speed, now.signal, onStart, (done) => { number = done; });
+      } catch (error) {
+        if (now.signal.aborted) return;
+        trouble = error instanceof Problem ? error.message : "The UK voice did not work. This is a voice from your browser.";
+      }
     }
-  }
-  speakInBrowser(parts, voice, speed);
-  return "";
+    for (let text; (text = await sentence(number)); number++) {
+      onStart(trouble);
+      await sayInBrowser(text, trouble ? "" : voice, speed, now.signal);
+    }
+  };
+  tell("reading", true);
+  const over = readAll().finally(() => { if (reading === now) stopSpeaking(); });
+  return { add: (text) => hear(text, false), end: (text) => hear(text, true), over };
+}
+
+// Reads a complete text aloud
+export function speak(text, settings, onStart) {
+  const voice = startReading(settings, onStart);
+  voice.end(text);
+  return voice.over;
 }
 
 export function stopSpeaking() {
-  reading?.abort();
+  if (!reading) return;
+  reading.abort();
   reading = null;
   synth?.cancel();
+  tell("reading", false);
 }

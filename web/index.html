@@ -71,11 +71,14 @@
             <label class="hidden-label" for="message">Message</label>
             <textarea id="message" rows="1" maxlength="2000" placeholder="Ask anything, or “open YouTube”"></textarea>
             <button type="submit" id="send" class="send" aria-label="Send"><svg><use href="#i-send"/></svg></button>
-            <div id="length" class="length" role="radiogroup" aria-labelledby="length-name">
-              <span id="length-name">Answers</span>
-              <label title="A few sentences"><input type="radio" name="length" value="short"><span>Short</span></label>
-              <label title="Lumen decides what your question needs"><input type="radio" name="length" value="auto"><span>Auto</span></label>
-              <label title="A long explanation with examples"><input type="radio" name="length" value="detailed"><span>Detailed</span></label>
+            <div class="below">
+              <div id="length" class="length" role="radiogroup" aria-labelledby="length-name">
+                <span id="length-name">Answers</span>
+                <label title="A few sentences"><input type="radio" name="length" value="short"><span>Short</span></label>
+                <label title="Lumen decides what your message needs"><input type="radio" name="length" value="auto"><span>Auto</span></label>
+                <label title="A long answer with reasons and examples"><input type="radio" name="length" value="detailed"><span>Detailed</span></label>
+              </div>
+              <button type="button" id="stop-reading" class="small" hidden><svg><use href="#i-stop"/></svg>Stop reading</button>
             </div>
           </form>
         </section>

@@ -1,5 +1,5 @@
 // Starts the page and switches between its parts.
-import { get } from "./api.js";
+import { get, OLD, VERSION } from "./api.js";
 import { drawCards } from "./cards.js";
 import { drawList, show as showTalk, startNew } from "./chat.js";
 import { drawCoach } from "./coach.js";
@@ -50,6 +50,7 @@ async function watchStatus() {
   for (;;) {
     const status = await get("/api/status").catch(() => null);
     const text = !status ? "Lumen is not running. Start it again, then reload this page."
+      : status.version !== VERSION ? OLD
       : !status.running ? "The local AI is not running. Open Ollama from the Start menu. I'll notice when it's ready."
       : !status.model_ready ? `The AI model is not on this PC yet. In a terminal, run: ollama pull ${status.model}`
       : !status.awake ? "Waking up the AI. The first answer can take a moment."

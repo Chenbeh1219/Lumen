@@ -106,6 +106,13 @@ class Store:
         self._write("UPDATE chats SET updated = ? WHERE id = ?", now, chat_id)
         return message_id
 
+    def message(self, message_id):
+        found = self._read("SELECT id, chat_id, role, text, extra FROM messages WHERE id = ?", message_id)
+        return found[0] | {"extra": json.loads(found[0]["extra"])} if found else None
+
+    def replace_message(self, message_id, text, **extra):
+        self._write("UPDATE messages SET text = ?, extra = ? WHERE id = ?", text, json.dumps(extra, ensure_ascii=False), message_id)
+
     def update_extra(self, message_id, **changes):
         found = self._read("SELECT extra FROM messages WHERE id = ?", message_id)
         if found:
@@ -206,8 +213,8 @@ class Store:
         found = self._quizzes("kind = ? AND step = ? AND day = ?", kind, step, day)
         return found[-1] if found else None
 
-    def quizzes(self, since):
-        return self._quizzes("day >= ?", since)
+    def quizzes(self):
+        return self._quizzes("1 = 1")
 
     def save_quiz(self, round_id, items, score=0, summary=None):
         """With a summary, the round is finished."""
@@ -217,11 +224,6 @@ class Store:
     def quiz_days(self):
         """The days on which the user finished something on the Quiz page."""
         return [row["day"] for row in self._read("SELECT DISTINCT day FROM quiz_rounds WHERE finished = 1 ORDER BY day")]
-
-    def quiz_scores(self):
-        """The best result for each step of the level map."""
-        return {row["step"]: row["best"] for row in self._read(
-            "SELECT step, MAX(score) AS best FROM quiz_rounds WHERE kind = 'step' AND finished = 1 GROUP BY step")}
 
     def quiz_level(self):
         found = self._read("SELECT value FROM settings WHERE name = 'quiz_level'")

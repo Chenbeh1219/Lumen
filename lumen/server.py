@@ -145,6 +145,11 @@ def _line(event):
     return json.dumps(event, ensure_ascii=False) + "\n"
 
 
+def _kept(answer):
+    """What the page needs to know when it shows an old answer again."""
+    return {name: answer[name] for name in ("opened", "choices", "options", "sources", "word", "asked", "checked", "page", "more") if answer.get(name)}
+
+
 def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionary=None, speaker=None):
     store = store or Store(config.DATA_FILE)
     launcher = launcher or Launcher(shortcuts=lambda: store.settings()["shortcuts"])
@@ -247,7 +252,7 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
         now = await llm.status()
         if wake_ai and now["model_ready"] and not awake["ready"]:
             later(load_model())                   # Ollama may have been started after Lumen
-        return {"app": "lumen", "speech": listener.ready, "voice": speaker.ready, "awake": awake["ready"], **now}
+        return {"app": "lumen", "version": config.VERSION, "speech": listener.ready, "voice": speaker.ready, "awake": awake["ready"], **now}
 
     @app.get("/api/settings")
     def settings():
@@ -311,9 +316,7 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
                     if event["type"] == "token":
                         partial += event["text"]
                     elif event["type"] == "answer":
-                        extra = {name: event[name] for name in ("opened", "choices", "options", "sources", "word", "asked", "checked", "page")
-                                 if event.get(name)}
-                        event["id"] = store.add_message(chat["id"], "assistant", event["text"], **extra)
+                        event["id"] = store.add_message(chat["id"], "assistant", event["text"], **_kept(event))
                         answered = True
                     elif event["type"] == "correction" and event["correction"]:
                         store.update_extra(message_id, correction=event["correction"])
@@ -329,6 +332,32 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
             finally:
                 if partial.strip() and not answered:      # the user pressed Stop
                     store.add_message(chat["id"], "assistant", partial.strip(), stopped=True)
+
+        return StreamingResponse(events(), media_type="application/x-ndjson")
+
+    @app.post("/api/messages/{message_id}/detail")
+    async def more_detail(message_id: int):
+        """Write an answer again, long and complete. The new text takes the place of the old one."""
+        answer = store.message(message_id)
+        chat = answer and store.chat(answer["chat_id"])
+        earlier = [message for message in store.messages(chat["id"]) if message["id"] < message_id and message["role"] == "user"] if chat else []
+        if not earlier or not answer["extra"].get("more"):
+            raise HTTPException(404, "I can't write a longer version of this answer.")
+        question = earlier[-1]
+
+        async def events():
+            try:
+                async for event in brain.in_detail(chat, question["id"], question["text"], TOPICS.get(chat["topic"], {}).get("rules", "")):
+                    if event["type"] == "answer":
+                        event["id"] = message_id
+                        store.replace_message(message_id, event["text"], **_kept(event))
+                    yield _line(event)
+                yield _line({"type": "done"})
+            except llm.AIError as problem:
+                yield _line({"type": "error", "text": str(problem)})
+            except Exception:
+                log.exception("Could not write a longer answer")
+                yield _line({"type": "error", "text": "Something went wrong in Lumen. Please try again."})
 
         return StreamingResponse(events(), media_type="application/x-ndjson")
 

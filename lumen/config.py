@@ -8,6 +8,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+VERSION = 3          # the same number is in web/js/api.js. So the page notices if an older Lumen is still running after an update
 ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 

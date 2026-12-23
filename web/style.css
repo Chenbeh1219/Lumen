@@ -147,7 +147,8 @@ del + ins { margin-left: 3px; }
 .mic[aria-pressed=true] { background: var(--wrong); border-color: var(--wrong); color: var(--card); }
 .listening { position: absolute; left: 28px; right: 28px; bottom: calc(100% - 4px); display: flex; align-items: center; gap: 12px; padding: 9px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--round); box-shadow: var(--shadow); }
 .listening i { width: 90px; height: 8px; border-radius: 4px; background: linear-gradient(var(--right), var(--right)) no-repeat var(--tint); background-size: calc(var(--loud, 0) * 100%) 100%; flex: none; }
-.length { flex-basis: 100%; display: flex; align-items: center; gap: 2px; font-size: .85rem; color: var(--soft); padding-left: 52px; }
+.below { flex-basis: 100%; min-height: 30px; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-left: 52px; }
+.length { display: flex; align-items: center; gap: 2px; font-size: .85rem; color: var(--soft); }
 .length > span { margin-right: 6px; }
 .length label { cursor: pointer; border-radius: 6px; }
 .length input { position: absolute; opacity: 0; pointer-events: none; }
@@ -155,8 +156,9 @@ del + ins { margin-left: 3px; }
 .length label:hover span { background: var(--tint); }
 .length input:checked + span { background: var(--tint); border-color: var(--main); color: var(--ink); font-weight: 600; }
 .length input:focus-visible + span { outline: 3px solid var(--note); outline-offset: 1px; }
-.speaking .length { display: none; }
+#stop-reading { border-color: var(--main); color: var(--main); font-weight: 600; white-space: nowrap; }
 .speaking .composer { align-items: center; }
+.speaking .below { padding-left: 68px; }
 .speaking .mic { width: 60px; height: 60px; background: var(--main); border-color: var(--main); color: var(--main-text); }
 .speaking .mic svg { width: 26px; height: 26px; }
 .speaking .mic[aria-pressed=true] { background: var(--wrong); border-color: var(--wrong); color: var(--card); }
@@ -308,10 +310,13 @@ progress { width: 160px; height: 8px; accent-color: var(--main); }
   .page, .scroll { padding-inline: 16px; }
   .talk { padding: 0; }
   .talk .page-head, .composer { padding-inline: 16px; }
-  .length { padding-left: 0; }
+  .below, .speaking .below { padding-left: 0; }
   .listening { left: 16px; right: 16px; }
   .message { max-width: 95%; }
   .new-shortcut { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .length > span { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation-duration: 0s !important; }

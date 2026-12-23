@@ -856,6 +856,21 @@ class WithFakeAI(unittest.TestCase):
         self.assertIn("Milo", str(self.asked[0]))
         self.assertNotIn("message 3'", str(self.asked[0]))
 
+    def test_nothing_is_forgotten_between_long_answers(self):
+        """A message is either read again, or it is in the notes."""
+        self.words, mind = ["Notes."], brain.Brain(self.store, None, None)
+        for size, most in ((5, 1), (1300, 4), (2800, 10), (7000, 20)):
+            chat, notes = self.store.new_chat("speak", "Long"), set()
+            for number in range(40):
+                self.store.add_message(chat["id"], "user" if number % 2 == 0 else "assistant", f"<{number}>" + "x" * (size if number % 2 else 30))
+                if number % 2:                                                 # after every answer
+                    asyncio.run(mind.tidy_memory(chat["id"]))
+                    now = self.store.chat(chat["id"])
+                    notes.add(now["summary_upto"])
+                    left = self.store.messages(chat["id"], after=now["summary_upto"])
+                    self.assertEqual("".join(turn["content"] for turn in mind._history(now, 10 ** 6)[0]), "".join(message["text"] for message in left), (size, number))
+            self.assertLessEqual(len(notes) - 1, most, size)                       # and the AI does not write notes all the time
+
     def test_facts_that_cannot_be_checked(self):
         self.plan = plan(topic="Zorblax Quentin", goal="know who Zorblax Quentin is")
         self.client.put("/api/settings", json={"online_facts": False, "corrections": False})
@@ -905,6 +920,121 @@ class WithFakeAI(unittest.TestCase):
         self.send("i want a coffee please", talk["id"])
         self.assertIn("Role play", self.asked[0][0]["content"])
 
+    def test_the_kind_of_a_mistake_follows_from_the_words(self):
+        """The Quiz page brings topics that the user often gets wrong, so the kind has to be right."""
+        for wrong, right, named, kind in (
+                ("noodle", "noodles", "word order", "singular / plural"), ("two baby", "two babies", "spelling", "singular / plural"), ("like", "likes", "verb form", "verb form"),
+                ("should i", "i should", "verb form", "word order"), ("in monday", "on monday", "word choice", "preposition"), ("listen music", "listen to music", "missing word", "preposition"),
+                ("a apple", "an apple", "spelling", "a / an / the"), ("", "the", "missing word", "a / an / the"), ("go", "went", "verb tense", "verb tense"),
+                ("go", "went", "word order", "other"), ("very like it", "like it very much", "word order", "word order"), ("recieve", "receive", "spelling", "spelling")):
+            self.assertEqual(coach._kind(wrong, right, named), kind, (wrong, right, named))
+        self.fix = correction("My favourite food is noodles.", ("noodle", "noodles", "Use the plural for food.", "word order"))
+        self.assertEqual(self.send("My favourite food is noodle.")["correction"]["correction"]["mistakes"][0]["kind"], "singular / plural")
+
+    def talk(self, topic="free", **settings):
+        self.client.put("/api/settings", json={"corrections": False} | settings)
+        return self.client.post("/api/talks", json={"topic": topic}).json()["id"]
+
+    def detail(self, message_id, status=200):
+        reply = self.client.post(f"/api/messages/{message_id}/detail")
+        self.assertEqual(reply.status_code, status, reply.text)
+        return {event["type"]: event for event in map(json.loads, reply.text.splitlines())} if status == 200 else reply.json()
+
+    def test_how_long_lumen_talks(self):
+        """The user asked for full answers in a free talk. "Auto" gives a long answer to a real question."""
+        self.words = ["That is nice. ", "Do you like it?"]
+        for topic, length, message, kind in (
+                ("free", "short", "I like football.", "short"), ("free", "short", "How can I speak better English?", "short"), ("cafe", "short", "A tea, please.", "short"),
+                ("free", "auto", "I like football.", "auto"), ("free", "auto", "How are you?", "auto"), ("free", "auto", "How can I speak better English?", "question"),
+                ("free", "detailed", "I like football.", "detailed"), ("free", "detailed", "tell me about japan", "question"),
+                ("cafe", "auto", "What do you have for lunch?", "role"), ("cafe", "detailed", "A tea, please.", "long role")):
+            with self.subTest(topic=topic, length=length, message=message):
+                answer = self.send(message, self.talk(topic, answer_length=length))["answer"]
+                self.assertIn(prompts.TALK[kind], self.asked[-1][0]["content"])
+                self.assertEqual(self.longest, brain.TALK_SIZE[kind][0])
+                self.assertEqual(answer["more"], length != "detailed" and kind != "question")
+        self.assertEqual(set(brain.TALK_SIZE), set(prompts.TALK))
+        for kind, text in prompts.TALK.items():
+            example = text.partition("a good reply is:\n")[2].strip('"')
+            if example:                                       # a small AI copies the length of the example
+                self.assertEqual((example.count("?"), example[-1]), (1, "?"), kind)
+                self.assertGreater(len(example.split()), brain.TALK_SIZE[kind][1] + 20, kind)
+
+    def test_real_questions_and_small_talk(self):
+        for message in ("How can I improve my English?", "how can i improve my english", "What do you think about social media?", "Tell me about Japan.", "Why is the sky blue?",
+                        "I want to learn programming, but I don't know how to start.", "Hi Lumen, what is the best way to learn words?", "Can you explain the present perfect?",
+                        "Can you give me some tips for the exam?", "I went to the beach. What should I do when it is so hot?", "How do I say this in English?"):
+            self.assertTrue(brain._wants_to_know(message), message)
+        for message in ("How are you?", "What about you?", "and how are you today?", "What's your name?", "I like pop music.", "Yes, I did.", "What do you do in your free time?",
+                        "I was at school when it started to rain.", "I'm good, how about you?", "Do you like pizza?", "Can you hear me?", "What is your favourite food?",
+                        "Where are you from?", "What’s up?", "My teacher asked why I was late."):
+            self.assertFalse(brain._wants_to_know(message), message)
+
+    def test_a_reply_ends_with_one_question(self):
+        talk = self.talk()
+        long = "word " * brain.TALK_SIZE["auto"][1]
+        for words, text in ((["Really", "? ", long, "Do you", " like it", "?", " What", " else?"], f"Really? {long}Do you like it?"),       # an early question stays
+                            ([long, "Did you say “why?”", " Or not?"], f"{long}Did you say “why?”"),
+                            ([long, "Is it 5?", "5 or 6?\n\nOr more?"], f"{long}Is it 5?5 or 6?"),
+                            ([long, "That is all."], f"{long}That is all.")):
+            self.words = words
+            self.assertEqual(self.send("I like football.", talk)["answer"]["text"], text)
+        self.words = ["You are welcome. Bye!"]
+        self.assertFalse(self.send("thank you, bye", talk)["answer"]["more"])                      # nobody needs a longer goodbye
+        self.words = ["What is it? ", long, "Why? ", "Because."]                                   # an answer in the chat is never cut
+        self.assertEqual(self.send("explain it")["answer"]["text"], "".join(self.words))
+
+    def test_grammar_in_a_talk_is_checked(self):
+        """Long answers about grammar would have mistakes, so the checked note is used here too."""
+        note = lookup.whole_answer("what is the difference between borrow and lend")
+        answer = self.send("What is the difference between borrow and lend?", self.talk())["answer"]
+        self.assertEqual((answer["text"], answer["checked"], answer["more"]), (note.text, True, True))
+        self.assertIn(note.easy, self.detail(answer["id"])["answer"]["text"])
+
+    def test_more_detail(self):
+        """The long version takes the place of the short one."""
+        talk = self.talk(answer_length="short")
+        self.words = ["Nice. Where?"]
+        first, second = (self.send(message, talk)["answer"]["id"] for message in ("I like football.", "I play every day."))
+        self.words = ["A long ", "reply."]
+        answer = self.detail(first)["answer"]
+        self.assertEqual((answer["id"], answer["text"], answer["more"]), (first, "A long reply.", False))
+        self.assertIn(prompts.TALK["detailed"], self.asked[-1][0]["content"])
+        self.assertEqual([turn["content"] for turn in self.asked[-1][1:]], [prompts.TOPICS[0][-1], "I like football."])           # as it was at that moment
+        messages = self.store.messages(talk)
+        self.assertEqual([message["text"] for message in messages[1:]], ["I like football.", "A long reply.", "I play every day.", "Nice. Where?"])
+        self.assertEqual([message["extra"].get("more") for message in messages[1:]], [None, None, None, True])
+        self.assertEqual(self.store.settings()["answer_length"], "short")
+        for other in (first, messages[0]["id"], messages[1]["id"], 999):        # already long, the first line of the talk, the user's own message, nothing
+            self.assertIn("longer version", self.detail(other, 404)["error"])
+        self.assertEqual(self.client.post(f"/api/messages/{second}/detail", headers={"origin": "https://evil.example"}).status_code, 403)
+
+    def test_more_detail_for_every_kind_of_answer(self):
+        self.client.put("/api/settings", json={"corrections": False})
+        self.words = ["That is nice. ", "Do you like it?"]
+        for first, again, part in ((plan(kind="short"), plan(kind="short"), "about 250 to 400 words"), (plan(kind="write"), plan(kind="write"), "an email 120 to 220 words"),
+                                   (plan(action="chat"), plan(action="chat"), prompts.TALK["detailed"]), (plan(), plan(action="ask", question="Which one?"), "about 250 to 400 words")):
+            self.plan = first
+            answer = self.send("it is about my school")["answer"]
+            self.assertTrue(answer["more"], first)
+            self.plan = again
+            self.assertFalse(self.detail(answer["id"])["answer"]["more"])
+            self.assertIn(part, self.asked[-1][0]["content"])
+        self.client.put("/api/settings", json={"answer_length": "detailed"})
+        self.plan = plan()
+        self.assertFalse(self.send("it is about my school")["answer"]["more"])
+        self.plan = plan(action="ask", question="Which one?")
+        for message in ("what time is it", "open notepad", "open the dictionary", "which school is good"):          # there is nothing more to say
+            self.assertFalse(self.send(message)["answer"].get("more"), message)
+
+    def test_a_problem_keeps_the_short_answer(self):
+        self.client.put("/api/settings", json={"corrections": False})
+        answer = self.send("it is about my school")["answer"]
+        self.plan = llm.AIError("The local AI is not running.")
+        self.assertEqual(self.detail(answer["id"])["error"]["text"], "The local AI is not running.")
+        kept = self.store.message(answer["id"])
+        self.assertEqual((kept["text"], kept["extra"]), (answer["text"], {"more": True}))
+
     def test_other_websites_are_refused(self):
         body = {"message": "open calculator"}
         for headers in ({"origin": "https://evil.example"}, {"host": "evil.example"}, {"origin": "null"},
@@ -930,6 +1060,11 @@ class WithFakeAI(unittest.TestCase):
     def test_private_files_are_not_served(self):
         for path in ("/../.env", "/%2e%2e/.env", "/..%5c.env", "/data/lumen.db", "/lumen/config.py"):
             self.assertEqual(self.client.get(path).status_code, 404, path)
+
+    def test_the_page_notices_an_old_program(self):
+        """After an update, the page is new at once, but the program that is still running is not."""
+        self.assertEqual(self.client.get("/api/status").json()["version"], config.VERSION)
+        self.assertIn(f"export const VERSION = {config.VERSION};", self.client.get("/js/api.js").text)
 
     def test_page_and_its_files_load(self):
         page = self.client.get("/")

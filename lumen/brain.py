@@ -7,20 +7,23 @@
    For a calculation the AI only writes the steps, and Python calculates them, because a small AI is bad at numbers.
 4. Coach: check the English in the message and show corrections below the answer.
 
-reply() yields small events, so the page can show each step as soon as it happens.
+reply() yields small events, so the page can show each step as soon as it happens. in_detail() writes a long version of an answer.
 """
 import asyncio
 import json
 import re
+from contextlib import aclosing
 from datetime import datetime, timedelta
 
 from . import coach, llm, lookup, prompts, quicktools, quiz, steps
 
 HISTORY_BYTES = 10_000       # how much of the chat the AI rereads each time. About 4 bytes are one token, also in Chinese
-SUMMARISE_AFTER = 24         # messages before older ones are turned into short notes
+SUMMARISE_AFTER = 24         # messages before older ones are turned into short notes. Long messages are turned into notes earlier
 KEEP_RECENT = 10
 MOST_QUESTIONS = 2           # questions in a row before Lumen must help with what it knows
 LONGEST = {"short": 450, "language": 600, "explain": 900, "write": 1000, "calculate": 500}      # tokens. This only stops an answer that never ends
+# In a conversation: the longest reply, and how many words it needs before the first question that ends it
+TALK_SIZE = {"short": (150, 4), "role": (250, 4), "auto": (400, 35), "long role": (500, 40), "detailed": (800, 100), "question": (800, 100)}
 
 _TEXT = {"type": "string"}
 
@@ -84,6 +87,13 @@ PAGES = {"chat": "chat", "spea": "speak", "writ": "write", "dict": "dictionary",
 OWN_QUIZ = re.compile(
     r"^(?:(?:please|now|can you|could you|i want to|let me|let['’]?s)[, ]+)*(?:open|show(?: me)?|see|go(?: back)? to|take me to|start|play|do)\s+"
     r"(?:(?:the|my|your|lumen(?:['’]s)?|today['’]?s|daily|grammar)\s+)*quiz(?:\s+(?:page|please|now|today))*\s*[.!?]*$", re.I)
+# In a free talk, a real question gets a long answer: "How can I ...?", "Tell me about ...". But not small talk such as "How are you?"
+SMALL_TALK = re.compile(r"\b(?:how|what|where|who|when) (?:about|are|were|do|did|have|would|will|can) you\b(?! (?:think|know|recommend|suggest)\b)|\bwhat(?:['’]?s| is| are) (?:your|up)\b|\bcan you hear\b", re.I)
+WANTS_TO_KNOW = re.compile(
+    r"^(?:(?:and|but|so|ok|okay|well|hi|hello|lumen|yes|no|please|then)[, ]+)*(?:how|what|why|which|who|where|when)\b|\b(?:how|what|why|which|who|where|when)\b[^.!?]*\?|"
+    r"\b(?:tell|teach|give) me\b|\b(?:explain|describe|recommend|suggest)\b|\b(?:tips?|advice)\b|\bhelp me\b|"
+    r"\b(?:want|need|like) to (?:learn|know|understand|improve)\b|\bdo(?:n['’]?t| not) know (?:how|what|why|which|where)\b", re.I)
+QUESTION_END = re.compile(r"\?[\"”'’)]*(?=\s)")
 CHECKS_TEXT = re.compile(r"\b(?:check|correct|proofread|improve|feedback|review|score|grade|essay|ielts)", re.I)
 QUOTED = re.compile(r"“[^”]+”|\"[^\"]+\"|(?<!\w)['‘](?=\w)[^\n]+?['’](?!\w)")
 # "What does the second one mean?" is about something Lumen said. It is not a question about the words "second one".
@@ -111,6 +121,11 @@ def _own_page(message):
     found = OWN_PAGE.match(message.strip())
     name = (found["a"] or found["b"]).lower() if found else ""
     return "cards" if re.search(r"card|\bday|daily|today", name) else PAGES[name[:4]] if name else None
+
+
+def _wants_to_know(message):
+    """Is this a real question, and not only small talk?"""
+    return bool(WANTS_TO_KNOW.search(SMALL_TALK.sub("", message).strip()))
 
 
 def _is_lost(message, last_reply="", note=None):
@@ -158,6 +173,18 @@ async def _without_filler(pieces):
         yield _no_filler(start) or start.strip()
 
 
+async def _until_question(pieces, words):
+    """A reply in a conversation ends with a question. A small AI often asks two or three, so everything after the first one is left out."""
+    text = ""
+    async for piece in pieces:
+        before, text = len(text), text + piece
+        end = next((found.end() for found in QUESTION_END.finditer(text) if len(text[:found.end()].split()) >= words), None)
+        if end:
+            yield text[before:end]
+            return
+        yield piece
+
+
 class Brain:
     def __init__(self, store, launcher, remember_choices):
         self.store = store
@@ -194,9 +221,13 @@ class Brain:
         """Turn the oldest messages of a long chat into short notes, so nothing important is lost."""
         chat = self.store.chat(chat_id)
         messages = self.store.messages(chat_id, after=chat["summary_upto"]) if chat else []
-        if len(messages) <= SUMMARISE_AFTER:
+        sizes = [len(message["text"].encode()) for message in messages]
+        if len(messages) <= SUMMARISE_AFTER and sum(sizes) <= HISTORY_BYTES:
             return
-        old = messages[:-KEEP_RECENT]
+        keep = KEEP_RECENT
+        while keep > 2 and sum(sizes[-keep:]) > HISTORY_BYTES * 0.6:        # so there is room again for some more messages
+            keep -= 1
+        old = messages[:-keep]
         earlier = f"\nNotes from before this part (keep what still matters):\n{chat['summary']}" if chat["summary"] else ""
         text = "\n".join(f"{'User' if m['role'] == 'user' else 'Lumen'}: {m['text'][:600]}" for m in old)
         try:
@@ -262,17 +293,8 @@ class Brain:
             yield await self._save_word(word, settings)
             return
 
-        turns, summary, asked = self._history(chat, message_id)
-        if speaking:
-            system = prompts.SPEAK.format(today=_today(), topic=topic,
-                                          level=_kind_of_english(settings["level"]))
-            if summary:
-                system += f"\n\nNotes from earlier in this talk: {summary}"
-            async for event in self._write(system, turns, message, max_tokens=120):
-                yield event
-        else:
-            async for event in self._think_and_answer(message, turns, summary, asked, settings):
-                yield event
+        async for event in self._answer(chat, message_id, message, topic, settings):
+            yield event
 
         if settings["corrections"]:
             yield {"type": "checking"}
@@ -281,8 +303,34 @@ class Brain:
             checked, correction = await coach.check_quietly(own_words)
             yield {"type": "correction", "message_id": message_id, "checked": checked, "correction": correction}
 
-    async def _think_and_answer(self, message, turns, summary, asked, settings):
+    async def in_detail(self, chat, message_id, message, topic=""):
+        """The long version of an answer that the user has already got. "more" in an answer says that there is one."""
+        async for event in self._answer(chat, message_id, message, topic, self.store.settings() | {"answer_length": "detailed"}, again=True):
+            yield event
+
+    async def _answer(self, chat, message_id, message, topic, settings, again=False):
+        turns, summary, asked = self._history(chat, message_id)
+        if chat["mode"] != "speak":
+            async for event in self._think_and_answer(message, turns, summary, asked, settings, again):
+                yield event
+            return
         length = settings["answer_length"]
+        note = lookup.whole_answer(message)
+        if note:
+            yield {"type": "answer", "text": self._note(note, length), "checked": True, "more": length != "detailed"}
+            return
+        kind = length
+        if length != "short":
+            kind = {"auto": "role", "detailed": "long role"}[length] if topic else "question" if _wants_to_know(message) else length
+        system = prompts.SPEAK.format(topic=topic, how=prompts.TALK[kind], level=_kind_of_english(settings["level"]))
+        if summary:
+            system += f"\n\nNotes from earlier in this talk: {summary}"
+        async for event in self._chat(system, turns, message, kind, more=length != "detailed" and kind != "question"):
+            yield event
+
+    async def _think_and_answer(self, message, turns, summary, asked, settings, again=False):
+        length = settings["answer_length"]
+        more = length != "detailed"
         form = lookup.word_form(message)
         if form:
             yield {"type": "answer", **form}
@@ -290,7 +338,7 @@ class Brain:
         last_reply = turns[-1]["content"] if turns and turns[-1]["role"] == "assistant" else ""
         note = lookup.whole_answer(message)
         if note and note.text not in last_reply:
-            yield {"type": "answer", "text": self._note(note, length), "checked": True}
+            yield {"type": "answer", "text": self._note(note, length), "checked": True, "more": more}
             return
         note = lookup.note_in(last_reply)
         if note:                                          # first show everything about it that is checked
@@ -312,6 +360,8 @@ class Brain:
             plan = EMPTY_PLAN | {"goal": f"Understand what “{word}” means and how to use it.", "kind": "short"}
         else:
             plan = await self._plan(message, turns, summary, asked)
+        if again and plan["action"] not in ("answer", "chat"):          # this message got an answer before, so it gets one now too
+            plan.update(action="answer", kind="explain")
         lost = bool(last_reply) and _is_lost(message, last_reply, note)
         if lost:
             plan["kind"] = "short"                        # a long text would only be more to understand
@@ -342,7 +392,7 @@ class Brain:
         about = {"today": _today(), "goal": plan["goal"], "level": _kind_of_english(settings["level"])}
         earlier = f"\nNotes from earlier in this chat: {summary}" if summary else ""
         if plan["action"] == "chat":
-            async for event in self._write(prompts.CHAT.format(**about) + earlier, turns, message, max_tokens=150):
+            async for event in self._chat(prompts.CHAT.format(how=prompts.TALK[length], **about) + earlier, turns, message, length, more):
                 yield event
             return
         question = plan["goal"] if len(message) > 200 else f"{message} {plan['goal']}"
@@ -364,7 +414,7 @@ class Brain:
         # A low temperature keeps the AI close to the facts
         careful = notes or worked or plan["kind"] == "language"
         async for event in self._write(system + earlier, turns, message, max_tokens=LONGEST[plan["kind"]] * (2 if length == "detailed" else 1),
-                                       temperature=0 if careful else 0.3):
+                                       temperature=0 if careful else 0.3, more=more and not lost):
             if event["type"] == "answer":
                 event |= {"sources": sources, "word": word or ""}
                 if worked:
@@ -456,7 +506,7 @@ class Brain:
             start = f"The right one is “{right}”.\n\n" if choice else f"Yes, “{right}” is right.\n\n"
         else:
             start = f"No, say “{right}”.\n\n"
-        return {"type": "answer", "text": start + self._note(rule, length), "checked": True}
+        return {"type": "answer", "text": start + self._note(rule, length), "checked": True, "more": length != "detailed"}
 
     @staticmethod
     async def _checked_facts(message, question, plan, word, online):
@@ -480,16 +530,24 @@ class Brain:
             return prompts.NO_NOTES if found is None else prompts.NOT_FOUND.format(topic=plan["topic"]), []
         return "", []
 
-    async def _write(self, system, turns, message, max_tokens, temperature=0.6):
-        """Stream the AI's text."""
+    def _chat(self, system, turns, message, kind, more):
+        longest, words = TALK_SIZE[kind]
+        return self._write(system, turns, message, max_tokens=longest, more=more, question_after=words)
+
+    async def _write(self, system, turns, message, max_tokens, temperature=0.6, more=False, question_after=0):
+        """Stream the AI's text. `more` says that a longer version is possible."""
         text = ""
         messages = [{"role": "system", "content": system}, *turns, {"role": "user", "content": message}]
-        async for piece in _without_filler(llm.stream_text(messages, max_tokens=max_tokens, temperature=temperature)):
-            text += piece
-            yield {"type": "token", "text": piece}
+        async with aclosing(llm.stream_text(messages, max_tokens=max_tokens, temperature=temperature)) as stream:      # it can end early
+            pieces = _without_filler(stream)
+            async for piece in _until_question(pieces, question_after) if question_after else pieces:
+                text += piece
+                yield {"type": "token", "text": piece}
         if not text.strip():
             raise llm.AIError("The AI gave an empty answer. Please try again.")
-        yield {"type": "answer", "text": text.strip()}
+        if question_after and "?" not in text and len(text.split()) < 30:
+            more = False                                  # "Goodbye!" has no longer version
+        yield {"type": "answer", "text": text.strip(), "more": more}
 
     def _opened(self, result):
         return {"type": "answer", "text": result.text, "opened": [_show(target) for target in result.opened],

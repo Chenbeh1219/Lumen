@@ -1,9 +1,11 @@
 // Talks to the Lumen server on this PC.
 
+export const VERSION = 3;            // the same number is in lumen/config.py
+
 export class Problem extends Error {}
 
 const OFFLINE = "Lumen is not running. Start it again, then reload this page.";
-const OLD = "Lumen has an update. Close the black Lumen window, start Lumen again, then reload this page.";      // the page is newer than the server
+export const OLD = "Lumen has an update. Close the black Lumen window, start Lumen again, then reload this page.";      // the page is newer than the server
 
 async function call(method, path, body, options = {}) {
   let response;

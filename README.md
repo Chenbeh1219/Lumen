@@ -14,29 +14,33 @@ You do not need an API key.
 | Page | What it does | Try this |
 |---|---|---|
 | Chat | Answers your questions. Then it shows a short correction of your English below the answer. | "How can I make friends at university? I am shy" |
-| Speak | A conversation with your voice. Choose a topic, click the microphone and talk. | "At a café" |
+| Speak | A conversation with your voice. Choose a topic, click the microphone and talk. Lumen reads its answers aloud. | "Free talk" |
 | Write | Checks essays, emails and IELTS answers. | Paste your text |
-| Quiz | A short grammar quiz for every day, and a map with 49 grammar steps. The questions follow your English level. | Click "Find my level" |
+| Quiz | A short quiz for every day, and 15 grammar topics to practise. Nothing is locked. The questions follow your English level. | Click "Find my level" |
 | Dictionary | Gives the Chinese translation, the English meaning and example sentences for a word. It suggests words while you type. | Type "beau" |
 | Cards | Ten new words every day: five for your level and five for the IELTS exam. A click turns the card to the meaning in easy English. The Chinese only appears when you ask for it. | Say what the word means, then turn the card |
 | Words | Saves new words and tests you on them. A word comes back after 1, 3, 7, 14, 30 and 60 days. | Select a word in any answer |
 
 If your question is not clear, Lumen asks you first. It does not guess.
-Choose how long the answers are, below the message box: **Short**, **Auto** or **Detailed**. With Auto, Lumen decides what your question needs.
+Choose how long the answers are, below the message box: **Short**, **Auto** or **Detailed**. With Auto, Lumen decides what your message needs.
+This works on the Chat page and on the Speak page. If one answer is too short, click **More detail** below it.
+On the Speak page, Lumen reads all of the answer aloud. Click **Stop reading** or the microphone when you have heard enough.
 If you don't understand an answer, write "I still don't understand". Lumen then explains it in an easier way.
 For the forms of a word, ask for example "past tense of teach", "plural of child" or "comparative of good". Lumen looks them up on your PC.
 For questions with prices, times or dates, the AI only plans the steps. Lumen calculates them exactly and shows you how, because a small AI is bad at numbers. The AI has to find the same result twice. If it does not, the answer asks you to check the steps yourself.
 
 ### The quiz
 
-There are two games: "Fill the gap" and "Find the mistake".
+There are six games: fill the gap, type the word, choose the right sentence, right or wrong, find the mistake, and put the words in order.
 
 - The first time, 12 questions find your level, from A2 to C1. Then your level moves a little with every answer, and the next questions
-  follow it. You can also click "Too easy" or "Too hard".
-- The daily quiz has 10 questions. The ones you get wrong come back after 1, 3 and 7 days. Topics that you often get wrong in your chats
+  follow it. Click your level at the top to make the questions easier or harder.
+- **Today's quiz** has 10 questions. The ones you get wrong come back after 1, 3 and 7 days. Topics that you often get wrong in your chats
   come more often.
-- On the map, one star opens the next step. You can play as many steps as you like.
-- One finished quiz or step is enough to keep your days in a row.
+- **Practise a topic**: choose one of 15 topics, such as past tenses or prepositions. You see the rules first, if you want, and then 8 questions.
+  The percent shows how many questions of this topic you know, up to your level.
+- **My mistakes** has the questions you got wrong. **Put words in order** gives you 8 sentences to build.
+- One finished round is enough to keep your days in a row.
 
 The questions and the reasons are not written by the AI. They are in `lumen/quiz_questions.txt`. You can add your own: the first lines
 of that file show you how. Then start Lumen again.
@@ -82,6 +86,7 @@ It is not the Oxford dictionary, because Oxford's text is protected by copyright
 
 | You see | Do this |
 |---|---|
+| "Lumen has an update" | Close the black window, double-click **Start Lumen.bat** again, then reload the page. |
 | "The local AI is not running" | Open **Ollama** from the Start menu. |
 | You don't want Ollama to start with Windows | Turn it off in Task Manager > Startup apps. Lumen starts it when it needs it. |
 | Slow answers, or "not enough free memory" | Close games and other big apps. The AI needs about 3.5 GB of free graphics memory. |
@@ -105,14 +110,14 @@ It is not the Oxford dictionary, because Oxford's text is protected by copyright
 |---|---|
 | `run.py` | Starts Lumen |
 | `lumen/brain.py` | Decides what you want, then asks, opens or answers |
-| `lumen/prompts.py` | The instructions for the AI. Change the wording here to change how Lumen talks |
+| `lumen/prompts.py` | The instructions for the AI. Change the wording here to change how Lumen talks, for example how long (`TALK`) |
 | `lumen/coach.py` | Corrections, writing feedback, word meanings and quizzes |
 | `lumen/launcher.py`, `lumen/places.py` | Finds and opens websites, apps, files and settings. Add websites in `places.py` |
 | `lumen/lookup.py` | Finds checked facts for the answers |
 | `lumen/quicktools.py`, `lumen/steps.py` | The time, the date and exact calculations. In a longer question, the AI writes the steps and `steps.py` calculates them |
 | `lumen/daily.py`, `lumen/daily_words.txt` | The words of the day, with about 700 words. You can add your own to the text file |
 | `lumen/english_notes.txt` | Checked notes about common English questions and typical mistakes, such as "borrow or lend", with easier explanations. You can add your own |
-| `lumen/quiz.py` | The daily quiz, the level map and your level |
+| `lumen/quiz.py` | The daily quiz, the topics, the games and your level |
 | `lumen/quiz_questions.txt` | The questions of the quiz, with the rules and the reasons. You can add your own |
 | `lumen/dictionary.py`, `build_dictionary.py` | Searches the dictionary, and makes its file |
 | `lumen/forms.py` | Plurals, past tenses and comparatives. It also corrects mistakes in the dictionary, such as "sheeps" |

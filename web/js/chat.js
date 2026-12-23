@@ -2,7 +2,7 @@
 import { get, post, put, remove, stream, Problem } from "./api.js";
 import { $, el, fill, icon, marked, richText } from "./dom.js";
 import { state, on, tell } from "./state.js";
-import { Recorder, speak, stopSpeaking } from "./voice.js";
+import { Recorder, speak, startReading, stopSpeaking } from "./voice.js";
 
 const messages = $("#messages"), scroll = $("#scroll"), welcome = $("#welcome");
 const form = $("#composer"), box = $("#message"), sendButton = $("#send"), mic = $("#mic");
@@ -84,6 +84,8 @@ function lumenMessage(text, extra = {}) {
   if (options.length) node.append(el("div", { class: "choices options" }, options));
   if (choices.length) node.append(el("div", { class: "choices" }, choices));
   node.append(el("div", { class: "extras" },
+    extra.more && extra.id ? el("button", { type: "button", class: "small more", title: "Write a longer answer with reasons and examples",
+      onclick: () => moreDetail(node, extra.id) }, icon("plus"), "More detail") : null,
     (extra.opened || []).length ? el("span", { class: "opened" }, icon("open"), "Opened on your PC") : null,
     sourceLinks(extra.sources),
     extra.checked ? el("span", { class: "soft" }, "Checked grammar note") : null,
@@ -130,6 +132,69 @@ function setBusy(controller) {
   mic.disabled = Boolean(busy);
 }
 
+// Shows an answer while the AI writes it. In a talk, the voice starts with the first sentence
+function incoming(waiting, place) {
+  const now = { written: "", answer: null };
+  let goal = "", drawing = false, voice = null;
+  const here = () => state.page === place && (now.answer || waiting).isConnected;
+  const reader = () => (voice ||= startReading(state.settings));
+  const draw = () => {
+    drawing = false;
+    if (now.answer) return;
+    follow(() => {
+      waiting.firstChild.className = "bubble";
+      waiting.firstChild.replaceChildren(...richText(now.written));
+    });
+  };
+  now.take = (event) => {
+    if (event.type === "goal") {
+      goal = event.text;
+      waiting.firstChild.textContent = event.next || "Writing";
+    } else if (event.type === "token") {
+      now.written += event.text;
+      if (!drawing) { drawing = true; requestAnimationFrame(draw); }
+      if (place === "speak" && here()) reader().add(now.written);
+    } else if (event.type === "answer") {
+      now.answer = lumenMessage(event.text, { ...event, goal: event.opened?.length ? "" : goal });
+      follow(() => waiting.replaceWith(now.answer));
+      if (here() && (place === "speak" || state.settings.speak_replies)) reader().end(event.text);
+    } else if (event.type === "error") {
+      throw new Problem(event.text);
+    }
+  };
+  return now;
+}
+
+// Writes an answer again, long and complete, in the place of the short one
+async function moreDetail(old, id) {
+  if (busy) return;
+  stopSpeaking();
+  const waiting = el("div", { class: "message lumen" }, el("div", { class: "bubble waiting" }, "Writing"));
+  const now = incoming(waiting, mode()), controller = new AbortController(), button = $(".more", old), before = [...button.childNodes];
+  if (old.nextElementSibling?.matches(".problem")) old.nextElementSibling.remove();
+  button.disabled = true;
+  button.replaceChildren("Writing a longer answer…");
+  setBusy(controller);
+  try {
+    await stream(`/api/messages/${id}/detail`, {}, (event) => {
+      if (["token", "answer"].includes(event.type) && old.isConnected) old.replaceWith(waiting);       // the short answer stays until there is something new
+      now.take(event);
+    }, controller.signal);
+  } catch (error) {
+    if (now.answer) return;
+    stopSpeaking();
+    button.disabled = false;
+    button.replaceChildren(...before);
+    waiting.replaceWith(old);
+    if (error.name !== "AbortError") {
+      old.after(el("div", { class: "problem" }, error.message));
+      tell("status");
+    }
+  } finally {
+    if (busy === controller) setBusy(null);
+  }
+}
+
 // `again` is the message on the page when the user presses "Try again"
 export async function send(text, again = null) {
   text = text.trim();
@@ -149,54 +214,36 @@ export async function send(text, again = null) {
 
   const controller = new AbortController();
   setBusy(controller);
-  const here = () => state.page === place && mine.isConnected;
-  let written = "", goal = "", answer = null, drawing = false, checking = null;
-
-  const draw = () => {
-    drawing = false;
-    if (answer) return;
-    follow(() => {
-      waiting.firstChild.className = "bubble";
-      waiting.firstChild.replaceChildren(...richText(written));
-    });
-  };
+  const now = incoming(waiting, place);
+  let checking = null;
 
   try {
     await lengthSaved;
     await stream("/api/chat", { message: text, chat_id: open[place]?.id }, (event) => {
+      now.take(event);
       if (event.type === "start") {
         if (!open[place]) open[place] = { id: event.chat_id, title: event.title };
         tell("chats");
-      } else if (event.type === "goal") {
-        goal = event.text;
-        waiting.firstChild.textContent = event.next || "Writing";
-      } else if (event.type === "token") {
-        written += event.text;
-        if (!drawing) { drawing = true; requestAnimationFrame(draw); }
       } else if (event.type === "answer") {
-        answer = lumenMessage(event.text, { ...event, goal: event.opened?.length ? "" : goal });
-        follow(() => waiting.replaceWith(answer));
         if (event.saved_word) tell("coach");
-        if (event.go && here()) location.hash = event.page;
-        if (here() && (place === "speak" || state.settings.speak_replies)) speak(event.text, state.settings);
+        if (event.go && state.page === place && mine.isConnected) location.hash = event.page;
       } else if (event.type === "checking") {
         checking = el("p", { class: "checked" }, "Checking your English…");
-        follow(() => answer.after(checking));
+        follow(() => now.answer.after(checking));
         setBusy(null);                       // the answer is there, so the user can go on
       } else if (event.type === "correction") {
         const result = fixCard(event.message_id, event.correction) || (event.checked ? el("p", { class: "checked" }, "No mistakes found") : "");
         follow(() => checking.replaceWith(result));
         if (event.correction) tell("coach");
-      } else if (event.type === "error") {
-        throw new Problem(event.text);
       }
     }, controller.signal);
   } catch (error) {
     checking?.remove();
+    if (!now.answer) stopSpeaking();           // the rest of this text will never come
     if (error.name === "AbortError") {
-      if (!answer && written) waiting.replaceWith(lumenMessage(written, { stopped: true }));
-      else if (!answer) waiting.remove();
-    } else if (!answer) {
+      if (!now.answer && now.written) waiting.replaceWith(lumenMessage(now.written, { stopped: true }));
+      else if (!now.answer) waiting.remove();
+    } else if (!now.answer) {
       const box = el("div", { class: "problem" }, error.message,
         el("button", { type: "button", class: "small", onclick: () => { box.remove(); send(text, mine); } }, "Try again"));
       waiting.replaceWith(box);
@@ -238,6 +285,10 @@ for (const input of lengths) {
 }
 
 // ---- speaking to Lumen ----
+
+const stopReading = $("#stop-reading");
+stopReading.addEventListener("click", stopSpeaking);
+on("reading", (now) => { stopReading.hidden = !now; });
 
 const recorder = new Recorder((level) => $("#level").style.setProperty("--loud", level));
 
@@ -324,7 +375,7 @@ function draw(chat) {
       nodes.push(fix, userMessage(message.text));
       fix = fixCard(message.id, message.extra.correction);
     } else {
-      nodes.push(lumenMessage(message.text, message === last ? message.extra : { ...message.extra, options: [] }), fix);
+      nodes.push(lumenMessage(message.text, { ...message.extra, id: message.id, ...(message === last ? {} : { options: [] }) }), fix);
       fix = null;
     }
   }

@@ -1,21 +1,53 @@
 # Questions for the Quiz page. They are written and checked by hand, so the AI cannot make mistakes in them.
 # You can add your own.
 #
-#   == A2                                     the level of the steps below it
-#   = be | am, is, are | missing word         one step of the level map: a short name, the title, and the kinds of
+#   @@ Verbs                                  a group of topics on the page
+#   @ past | Past tenses | I went, I have gone | -ed | verb tense | past-simple, used-to
+#                                             one topic: a short name, the title, examples, the sign on its card, the kind of
+#                                             mistakes from your chats that it helps with (or -), and its parts
+#
+#   == A2                                     the level of the parts below it
+#   = be | am, is, are | She is a nurse. | missing word
+#                                             one part of a topic: a short name, the title, an example, and the kinds of
 #                                             mistakes from your chats that it helps with
-#   > With "I", use "am".                     the rule of this step
+#   > With "I", use "am".                     the rule of this part
 #   My sister [is] a nurse. | *are | am       a question. [ ] is the gap with the right answer. The wrong answers follow
 #   : "My sister" = she, so use "is".         the reason. It belongs to the question above it
 #
-#   *are                 this wrong answer is also used in "Find the mistake"
+#   *are                 this wrong answer is also used in "Right or wrong?" and "Find the mistake"
+#   +drink always        the same, but not in "Find the mistake", because the words are right and only their order is wrong
 #   [went] (go)          a hint. This question can also be played by typing the answer
 #   [isn't/is not]       "/" separates answers that are all right
 #   [-]                  no word is needed here
+#
+#   ~ I drink tea at_home. / at_home, I drink tea.
+#                                             a sentence for "Put the words in order". " / " separates orders that are all right.
+#                                             Write the first word with a small letter if it is not a name
+#   at_home              these words stay together
+#   {Never} have I...    this beginning is already in its place
+
+@@ Verbs
+@ present | Present and future | I work, I'm working, I'll go | will | missing word | be, present-simple, present-continuous, future, future-2
+@ past | Past tenses | I went, I have gone | -ed | verb tense | past-simple, past-continuous, perfect-past, past-perfect, used-to
+@ if | If sentences | If it rains, I'll stay at home | if | - | if-1, if-2, if-3, wish, had-i-known
+@ modals | can, must, should | I can swim, you must stop | can | - | can-must, must-have
+@ verbs | to do or doing | I want to go, I enjoy reading | -ing | verb form | to-ing, suggest-doing, insist-on, walking-home
+@ passive | Passive | It was made in Japan | by | - | passive-1, passive-2
+@@ Words
+@ articles | a, an, the | an apple, the sun, by bus | the | a / an / the | a-an, articles, the-rich
+@ prepositions | Prepositions | in July, good at, wait for | in | preposition | time, place, for-since, good-at, listen-to, capable-of
+@ amounts | How much, how many | two children, a little milk | 1, 2 | singular / plural | plurals, some-any, few-little
+@ who | he, him, who, which | his bag, the girl who called | he | - | pronouns, who-which
+@ adjectives | Adjectives | bigger than, too hot, bored | -er | - | comparing, too-enough, bored-boring
+@ words | Words people mix up | say or tell, make or do | or | word choice | say-tell, affect-effect
+@@ Sentences
+@ order | Word order | I always drink tea at home | a b c | word order | order-1, order-2, never-have-i, what-i-need
+@ joining | Joining sentences | although, however, because of | but | - | although, nevertheless
+@ reported | Reported speech | She said that she was tired | “ ” | - | reported
 
 == A2
 
-= be | am, is, are | missing word, verb form
+= be | am, is, are | I am tired. She is a nurse. | missing word, verb form
 > I am, you are, he / she / it is, we / they are: "I am tired." "She is a nurse."
 > Every English sentence needs a verb: "She is a nurse", not "She a nurse".
 > Words like hungry, ready and cold go with "be", not with "do": "I am not hungry."
@@ -43,8 +75,12 @@ Ben [isn't/is not] at school today. He is ill. | *aren't | doesn't
 : "Your father" = he, so use "is". With a job, you need "be", not "does".
 These shoes [are] too small for me. | *is | -
 : "These shoes" is plural, so use "are".
+~ where are my new shoes?
+: In a question, "are" goes before the thing: "Where are my shoes?"
+~ I am not very hungry.
+: "Not" goes after "am", and "very" goes before the adjective.
 
-= present-simple | She works, she doesn't work | verb form
+= present-simple | Present simple | She works. She doesn't work. | verb form
 > Use it for habits and facts: "I work in a bank." With he, she and it, add -s: "She works in a bank."
 > Questions and "not" take do / does + the basic verb: "Does she work here?" "She doesn't work here."
 Tom [plays] football every weekend. | *play | playing
@@ -73,8 +109,12 @@ Do you [want] (want) a cup of tea? | *wants | wanting
 : After "do", use the basic verb: "want".
 How often [do] you play tennis? | *does | are
 : With "you", the question takes "do".
+~ what time does the shop open?
+: The order is: what time + does + thing + basic verb.
+~ my brother doesn't eat meat.
+: The order is: person + doesn't + basic verb + thing.
 
-= a-an | a, an or nothing? | a / an / the, missing word
+= a-an | a or an | a book, an apple, an hour | a / an / the, missing word
 > "a" goes before a consonant sound: a book, a university. "an" goes before a vowel sound: an apple, an hour.
 > One person or thing that you can count needs a word like a, an, the or my: "She is a doctor", not "She is doctor".
 > Things that you can't count have no "a": "I love music." Also: by bus, go to bed.
@@ -96,7 +136,7 @@ This is [an] interesting book. | *a | -
 : The next word is "interesting". It starts with a vowel sound, so use "an".
 I love [-] music. | *a | an
 : You can't count music, so there is no "a".
-She wants to study at [a] university in London. | *an | -
+There is [a] university in my city. | *an | -
 : "University" starts with the sound "you", so use "a".
 He bought [an] umbrella because it was raining. | *a | -
 : "Umbrella" starts with a vowel sound, so use "an".
@@ -104,8 +144,12 @@ I'm hungry. I want [a] sandwich. | *an | -
 : It is one sandwich, and "sandwich" starts with a consonant sound.
 What time do you go to [-] bed? | *the | a
 : "Go to bed" means go to sleep. It has no "the" and no "a".
+~ I have a very old computer.
+: The order is: a + very + adjective + noun.
+~ he is reading an interesting book.
+: The adjective goes between "an" and the noun: "an interesting book".
 
-= plurals | One child, two children | singular / plural, spelling
+= plurals | One or more | one child, two children | singular / plural, spelling
 > Most nouns take -s: one book, two books. After s, x, ch and sh, add -es: two boxes. A consonant + y becomes -ies: two babies.
 > Some nouns change: child, children; man, men; woman, women; foot, feet; tooth, teeth; person, people.
 > this / that + one thing, these / those + more than one: "this shoe", "these shoes".
@@ -133,8 +177,12 @@ There are three [boxes] (box) on the floor. | *boxs | box
 : After x, add -es: "boxes".
 All the [men] (man) in this photo are actors. | *mans | man
 : One man, two men.
+~ how many eggs do you need?
+: "How many" and the noun stay together: "How many eggs".
+~ we need five eggs for this cake. / for this cake, we need five eggs.
+: First the verb, then the thing: "We need five eggs."
 
-= present-continuous | I am reading now | verb tense, verb form, missing word
+= present-continuous | Present continuous | I am reading now. | verb tense, verb form, missing word
 > For now, use am / is / are + verb + -ing: "I am reading." "She isn't working today."
 > For habits, use the present simple: "I read every day."
 > Verbs like know, like, want and need normally do not take -ing: "I know him."
@@ -164,8 +212,12 @@ I'm [writing] (write) an email to my teacher. | *writeing | write
 : "Write" loses its -e before -ing: "writing".
 The children [are swimming] in the lake right now. | *are swiming | swimming
 : You need "are", and "swim" doubles the m: "are swimming".
+~ why are you wearing a coat?
+: The order is: why + are + person + verb with -ing.
+~ she isn't listening to the teacher.
+: The order is: person + isn't + verb with -ing.
 
-= past-simple | Yesterday I went | verb tense
+= past-simple | Past simple | Yesterday I went home. | verb tense
 > For a finished time in the past, add -ed: "I worked." Many common verbs change: go, went; buy, bought; see, saw.
 > Questions and "not" take did + the basic verb: "Did you go?" "I didn't go."
 > The past of "be" is was (I, he, she, it) or were (you, we, they).
@@ -195,8 +247,12 @@ How did you [get] (get) to school this morning? | *got | getting
 : After "did", use the basic verb: "get".
 The film [started] (start) an hour ago. | *starts | start
 : "Ago" shows a finished time, so use the past form: "started".
+~ where did you buy this jacket?
+: The order is: where + did + person + basic verb.
+~ we didn't go to school yesterday. / yesterday, we didn't go to school.
+: First the place, then the time: "to school yesterday". The time can also go first.
 
-= time | in, on, at: time | preposition, missing word
+= time | Time: in, on, at | in July, on Monday, at six | preposition, missing word
 > at + a clock time: at six o'clock. Also: at night.
 > on + a day or a date: on Monday, on 5 May, on Saturday evening.
 > in + a month, a year, a season or a part of the day: in July, in 2020, in summer, in the morning.
@@ -229,8 +285,12 @@ I do my homework [in] the evening. | *at | on
 : Say "in the morning", "in the afternoon" and "in the evening".
 We go to the beach [-] every weekend. | *in | at
 : Before "every", there is no small word: "every weekend".
+~ my father goes to work at seven. / at seven, my father goes to work.
+: First the place, then the time: "to work at seven". The time can also go first.
+~ what do you do on Saturdays? / on Saturdays, what do you do?
+: The order is: what + do + person + basic verb. The first "do" helps to make the question.
 
-= place | in, on, at: place | preposition
+= place | Place: in, on, at | in the bag, on the wall, at home | preposition
 > in = inside something, or in an area: in the bag, in the kitchen, in Malaysia.
 > on = on the top or on a side of something: on the table, on the wall, on the second floor.
 > at = at a point, or where you do something: at the bus stop, at a party, at home, at work.
@@ -260,8 +320,12 @@ There are many fish [in] this river. | *on | at
 : The fish are inside the water, so use "in".
 I met her [at] a party. | *in | on
 : Use "at" for events: at a party, at a concert, at a meeting.
+~ did you leave your book at home?
+: The order is: did + person + basic verb + thing + place.
+~ I met her in a small café. / in a small café, I met her.
+: The place goes at the end or at the beginning, but not between the verb and the person.
 
-= some-any | some, any, much, many | word choice, singular / plural
+= some-any | some, any, much, many | How much water? How many books? | word choice, singular / plural
 > many + things that you can count: many books. much + things that you can't count: much water.
 > some goes in positive sentences. any goes in most questions and with "not": "I have some milk, but I don't have any bread."
 > a lot of works with both: "a lot of books", "a lot of water".
@@ -291,8 +355,12 @@ I need [some] information about the course. | *an | many
 : You can't count information, so it has no "an" and no "many".
 She doesn't have [many] friends at her new school. | *much | some
 : You can count friends, so use "many".
+~ how much water do you drink?
+: "How much" and the noun stay together: "How much water".
+~ there isn't any milk in the fridge. / in the fridge, there isn't any milk.
+: The order is: there isn't + any + thing + place.
 
-= comparing | bigger, better, the best | word choice, spelling
+= comparing | Comparing | bigger than, the best | word choice, spelling
 > Short words take -er and -est: tall, taller, the tallest. Long words take more and most: more expensive, the most expensive.
 > Some words change: good, better, the best; bad, worse, the worst.
 > Compare with "than": "She is taller than me."
@@ -302,7 +370,7 @@ This exercise is [more difficult] than the last one. | *difficulter | most diffi
 : "Difficult" is a long word, so use "more": "more difficult than".
 Today is [hotter] (hot) than yesterday. | *more hot | hottest
 : "Hot" is a short word. Double the t and add -er: "hotter".
-She is the [best] (good) player in our team. | *goodest | better
+She is the [best] (good) singer in our school. | *goodest | better
 : Good, better, the best. After "the", use "best".
 My English is [better] (good) than my French. | *more good | best
 : Good, better, the best. With "than", use "better".
@@ -322,8 +390,12 @@ Lily is the [youngest] (young) of the three sisters. | *most young | younger
 : "Young" is a short word. For one of three, use "the youngest".
 My new room is [bigger] (big) than my old one. | *more big | biggest
 : "Big" is a short word. Double the g and add -er: "bigger".
+~ my sister is taller than me.
+: The order is: person + is + taller + than.
+~ he is the oldest boy in_our_class. / in_our_class, he is the oldest boy.
+: The order is: the + oldest + noun.
 
-= can-must | can, must, should, have to | verb form
+= can-must | can, must, should | She can swim. You should rest. | verb form
 > After can, could, must, should and will, use the basic verb without "to": "She can swim." "You should rest."
 > "Have to" changes with he, she and it: "I have to go." "She has to go."
 > "Don't have to" = it is not necessary. "Mustn't" = it is not allowed.
@@ -353,8 +425,12 @@ Can your sister [drive] (drive)? | *drives | driving
 : After "can", use the basic verb, also in questions: "drive".
 [Can] I use your pen, please? | *Do | Am
 : Ask politely with "can" or "could": "Can I use your pen?"
+~ what time do we have to leave?
+: The order is: what time + do + person + have to + basic verb.
+~ he can't find his car keys.
+: The order is: person + can't + basic verb + thing.
 
-= future | will, going to | verb tense, missing word
+= future | will and going to | I'm going to visit my aunt. | verb tense, missing word
 > A plan that you already have: am / is / are going to + verb: "I'm going to visit my aunt on Sunday."
 > A decision at this moment, an offer or a promise: will + verb: "I'll help you."
 > You can also use will for what you think about the future: "I think it will rain."
@@ -382,8 +458,12 @@ The phone is ringing. I [will/'ll] answer it. | *going to | am
 : You decide it at this moment, so use "will": "I'll answer it."
 My parents will [be] (be) home at six. | *are | being
 : After "will", use the basic verb. The basic verb of "are" is "be".
+~ where are you going to stay in London? / in London, where are you going to stay? / where in London are you going to stay?
+: The order is: where + are + person + going to + basic verb.
+~ we aren't going to buy a car.
+: "Aren't" goes before "going to": "aren't going to buy".
 
-= pronouns | he, him, his | word choice
+= pronouns | he, him, his | I saw him. It's his bag. | word choice
 > Before the verb: I, you, he, she, it, we, they. After the verb, and after words like for, with and to: me, you, him, her, it, us, them.
 > Before a thing: my, your, his, her, its, our, their: "her bag". Alone: mine, yours, his, hers, ours, theirs: "It's hers."
 I saw [him] at the station yesterday. | *he | his
@@ -412,43 +492,67 @@ This book is [mine], and that one is yours. | *my | me
 : There is no thing after it, so use "mine".
 My uncle is very kind. I like [him] very much. | *her | he
 : An uncle is a man, so say "him" after the verb.
+~ he gave me his phone number.
+: First the person, then the thing: "gave me his phone number".
+~ I saw them at the station. / at the station, I saw them.
+: "Them" goes right after the verb: "I saw them".
 
-= order-1 | I always drink tea: word order | word order
+= order-1 | Simple sentences and questions | I always drink tea. Where are you from? | word order
 > First the person, then the verb, then the thing: "I like music very much", not "I very like music".
 > always, usually, often and never go before the main verb, but after "be": "I always walk." "I am never late."
 > In questions, do, does, is or are goes before the person: "What does he do?" "Where is she?"
-I [always drink] tea in the morning. | *drink always | am always drink
+I [always drink] tea in the morning. | +drink always | am always drink
 : "Always" goes before the main verb: "I always drink".
-Lily [is always] happy. | *always | does always
+Lily [is always] happy. | +always | does always
 : The sentence needs "is", and "always" goes after it: "is always".
-I [like music very much]. | *very like music | like very much music
+I [like music very much]. | +very like music | like very much music
 : "Very much" goes at the end: "I like music very much."
-We [usually go] to bed at ten. | *go usually | are usually go
+We [usually go] to bed at ten. | +go usually | are usually go
 : "Usually" goes before the main verb: "We usually go".
-What [does your father do]? | *your father does | does do your father
+What [does your father do]? | +your father does | does do your father
 : The order is: what + does + person + verb.
-Where [are you] from? | *do you | you are
+Where [are you] from? | +do you | you are
 : The question is "Where are you from?" It needs "are", and "are" goes before "you".
-He plays [the guitar very well]. | *very well the guitar | very the guitar well
+He plays [the guitar very well]. | +very well the guitar | very the guitar well
 : First the thing, then how: "plays the guitar very well".
-My friend gave [me a present]. | *a present me | me to a present
+My friend gave [me a present]. | +a present me | me to a present
 : First the person, then the thing: "gave me a present".
-It was [a very interesting film]. | *a film very interesting | very interesting a film
+It was [a very interesting film]. | +a film very interesting | very interesting a film
 : The adjective goes before the noun: "a very interesting film".
-There [are many people] in the park. | *have many people | many people are
+There [are many people] in the park. | +have many people | many people are
 : Say "there is" or "there are", not "there have".
-My mother [can cook very well]. | *cook can very well | can cooks very well
+My mother [can cook very well]. | +cook can very well | can cooks very well
 : The order is: can + verb + how: "can cook very well".
-She has [long black hair]. | *hair long black | black hair long
+She has [long black hair]. | +hair long black | black hair long
 : Adjectives go before the noun: "long black hair".
-[What time do you] get up? | *What time you | You what time
+[What time do you] get up? | +What time you | You what time
 : The question needs "do" before the person: "What time do you get up?"
-How old [is your brother]? | *your brother is | has your brother
+How old [is your brother]? | +your brother is | has your brother
 : In a question, "is" goes before the person. Age goes with "be", not "have".
+~ he always forgets my name.
+: "Always" goes before the main verb: "always forgets".
+~ my mother speaks English very well.
+: First the thing, then how: "speaks English very well".
+~ where do your grandparents live?
+: The order is: where + do + person + basic verb.
+~ she is never late for school. / never is she late for school.
+: "Never" goes after "is": "is never late".
+~ how do you go to school?
+: The order is: how + do + person + basic verb.
+~ I like this song very_much. / I very_much like this song. / this song I like very_much.
+: "Very much" goes at the end: "I like this song very much."
+~ he has short brown hair.
+: Adjectives go before the noun, and the colour is next to it: "short brown hair".
+~ my brother never eats vegetables.
+: "Never" goes before the main verb: "never eats".
+~ what music does your sister like?
+: "What" and the noun stay together: "What music does she like?"
+~ it was a very good film.
+: The order is: a + very + adjective + noun.
 
 == B1
 
-= perfect-past | I have seen or I saw? | verb tense
+= perfect-past | Present perfect or past simple | I have seen it. I saw it yesterday. | verb tense
 > With a finished time (yesterday, last year, in 2019, two days ago), use the past simple: "I went to Japan last year."
 > Without a finished time, use have / has + the third form: "I have been to Japan." "She has lost her keys."
 > The words ever, never, just, already, yet and since often go with have / has.
@@ -480,8 +584,12 @@ Shakespeare [wrote] (write) more than thirty plays. | *has written | writes
 : Shakespeare is dead, so this time is finished: "wrote".
 She has [gone] to the shop. She'll be back soon. | *went | go
 : After "has", use the third form: go, went, gone.
+~ have you ever been to Japan?
+: "Ever" goes before the third form: "Have you ever been?"
+~ I have never seen this film before. / I have never before seen this film. / never have I seen this film before. / never before have I seen this film.
+: "Never" goes between "have" and the third form: "have never seen".
 
-= for-since | for, since, ago, while, by | preposition, word choice
+= for-since | for, since, ago, by | for two hours, since Monday | preposition, word choice
 > for + how long: for two hours. since + the start: since 2020, since Monday. ago = back from now: two days ago.
 > during + noun: during the lesson. while + person + verb: while I was cooking.
 > by = not later than. until = all the time up to that moment. in ten minutes = ten minutes from now.
@@ -511,8 +619,12 @@ I've had this bike [since] my birthday. | *for | ago
 : "My birthday" is the start, so use "since".
 My train leaves [in] ten minutes. | *after | since
 : Ten minutes from now = in ten minutes.
+~ how long have you lived here?
+: The order is: how long + have + person + third form.
+~ I have known her since we were children. / since we were children, I have known her.
+: "Since" goes before the start: "since we were children".
 
-= past-continuous | I was cooking when... | verb tense, verb form
+= past-continuous | Past continuous | I was cooking when you called. | verb tense, verb form
 > was / were + -ing = you are in the middle of it: "At eight I was cooking."
 > It often goes with a short action in the past simple: "I was cooking when the phone rang."
 I was [cooking] (cook) when the phone rang. | *cook | cooks
@@ -539,8 +651,12 @@ The sun [was shining] when we woke up. | *was shine | shining
 : Use "was" + -ing: "The sun was shining."
 Tom and I [were] having dinner at seven yesterday. | *was | did
 : "Tom and I" = we, so use "were".
+~ I was cooking dinner when the phone rang. / when the phone rang, I was cooking dinner. / the phone rang when I was cooking dinner. / when I was cooking dinner, the phone rang.
+: After "when", use normal order: "when the phone rang".
+~ what were you doing at_eight_o'clock? / at_eight_o'clock, what were you doing?
+: The order is: what + were + person + verb with -ing.
 
-= if-1 | If it rains, I will... | verb tense
+= if-1 | If it rains, I will... | for something that can really happen | verb tense
 > For a real possibility: if + present, will + verb: "If it rains, I will stay at home."
 > No "will" after if, when, before, after and until: "when I arrive", not "when I will arrive".
 > For things that are always true, use the present twice: "If you heat ice, it melts."
@@ -550,8 +666,8 @@ If you study every day, you will [pass] (pass) the exam. | *passing | to pass
 : After "will", use the basic verb: "pass".
 I'll call you when I [arrive/have arrived/'ve arrived] (arrive). | *will arrive | arriving
 : After "when", use the present, not "will": "when I arrive".
-If she [doesn't/does not] come soon, we'll start without her. | *won't | don't
-: After "if", use the present, not "will". With she, say "doesn't".
+If the bus [doesn't/does not] come soon, we will walk. | *won't | don't
+: After "if", use the present, not "will". "The bus" = it, so say "doesn't".
 If you mix blue and yellow, you [get] green. | *getting | got
 : This is always true, so use the present: "you get green".
 What will you do if you [lose] (lose) your passport? | *will lose | losing
@@ -570,8 +686,12 @@ I'll tell her the news before she [leaves] (leave). | *will leave | leaving
 : After "before", use the present, not "will": "before she leaves".
 If Omar [calls] (call), tell him that I'm busy. | *will call | calling
 : After "if", use the present, not "will": "If Omar calls".
+~ we will stay at_home if it rains. / if it rains, we will stay at_home.
+: "Will" goes in the other part, not after "if": "if it rains".
+~ what will we do if he doesn't come? / if he doesn't come, what will we do?
+: Only the first part is a question: "What will we do?" After "if", use normal order.
 
-= if-2 | If I had more time... | verb tense
+= if-2 | If I had time, I would... | for something that is not real now | verb tense
 > Not real now, or not likely: if + past form, would + verb: "If I had more money, I would travel."
 > With "be", "were" is right for every person: "If I were you, I would ask."
 > No "would" after "if": "If I had", not "If I would have".
@@ -601,8 +721,12 @@ Ben would sleep better if he [drank] (drink) less coffee. | *would drink | drink
 : After "if", use the past form, not "would": "if he drank".
 I [wouldn't/would not] do that if I were you. | *won't | didn't
 : "If I were you" goes with "would" or "wouldn't".
+~ I would travel more if I had more money. / if I had more money, I would travel more.
+: "Would" goes in the other part, not after "if": "if I had more money".
+~ what would you say if he asked you? / if he asked you, what would you say?
+: Only the first part is a question: "What would you say?" After "if", use normal order.
 
-= articles | the, a or nothing? | a / an / the, missing word
+= articles | the, a or nothing | I love nature. The moon is bright. | a / an / the, missing word
 > the = there is only one, or we both know which one: "the moon", "Pass me the salt." Also: the best, the first.
 > Nothing for things in general: "I love nature." "Life is short." Also: at work, at home.
 > a / an = one of many: "He works as an engineer." Also: twice a week, half an hour, "What a day!"
@@ -636,8 +760,12 @@ He is [an] honest man. | *a | -
 : The earth has only one moon, so use "the".
 We study [-] history on Mondays. | *the | a
 : School subjects have no "the" and no "a".
+~ she goes to the gym twice a week. / twice a week, she goes to the gym. / she goes twice a week to the gym.
+: "Twice a week" stays together, and it usually goes at the end.
+~ could you pass me the salt?
+: First the person, then the thing: "pass me the salt".
 
-= to-ing | to do or doing? | verb form
+= to-ing | want to do, enjoy doing | I want to learn. I enjoy reading. | verb form
 > -ing goes after enjoy, finish, avoid, mind and practise, and after small words like in, for and without: "I enjoy reading."
 > to + verb goes after want, decide, hope, plan, agree and would like: "I want to learn."
 > To say why, use to + verb: "I went to the shop to buy milk." After "let", use the basic verb: "Let me go."
@@ -669,8 +797,12 @@ My parents let me [stay] (stay) up late on Fridays. | *to stay | staying
 : After "let" + a person, use the basic verb: "let me stay".
 They agreed [to help] (help) us. | *helping | help
 : After "agree", use "to" + verb.
+~ she left the room without saying a_word. / without saying a_word, she left the room.
+: The order is: without + verb with -ing.
+~ my parents don't let me stay up late.
+: The order is: let + person + basic verb.
 
-= good-at | good at, afraid of | preposition
+= good-at | After adjectives | good at, afraid of, proud of | preposition
 > Learn these adjectives together with their small word: good at, interested in, afraid of, famous for, proud of, married to,
 > different from, full of, tired of, worried about, angry with, ready for, bad for, kind to.
 > A verb after the small word takes -ing: "good at drawing".
@@ -704,10 +836,14 @@ Who is responsible [for] this mess? | *of | to
 : Say "responsible for" something.
 He is very kind [to] animals. | *for | at
 : Say "kind to" people or animals.
+~ what are you so afraid of? / of what are you so afraid?
+: In a question with "what", the small word goes to the end: "What are you afraid of?"
+~ she is very good at drawing animals. / at drawing animals, she is very good.
+: The order is: good at + verb with -ing + thing.
 
-= listen-to | listen to, wait for | preposition, missing word
+= listen-to | After verbs | listen to, wait for, look at | preposition, missing word
 > These verbs need a small word: listen to, wait for, look at, look for, depend on, belong to, agree with, ask for, arrive at, spend money on.
-> These verbs don't need one: discuss, answer, marry, call: "We discussed the plan."
+> These verbs don't need one: discuss, answer, marry, phone: "We discussed the plan."
 I often listen [to] music on the bus. | *at | -
 : Say "listen to" something.
 Who are you waiting [for]? | *to | -
@@ -732,16 +868,20 @@ I'm looking [for] my glasses. I can't find them. | *to | after
 : "Look for" = try to find.
 Please answer [-] my question. | *to | on
 : "Answer" has no small word: "answer the question".
-She spends a lot of money [on] clothes. | *for | in
+She spends a lot of money [on] clothes. | *in | at
 : Say "spend money on" something.
 Welcome [to] our school! | *in | at
 : Say "welcome to" a place.
 Can you explain this word [to] me? | - | at
 : Say "explain something to someone", not "explain me".
-I called [-] my mother last night. | *to | at
-: "Call" has no small word: "I called my mother."
+I phoned [-] my mother last night. | *to | at
+: "Phone" has no small word: "I phoned my mother."
+~ what are you looking at? / at what are you looking?
+: In a question with "what", the small word goes to the end: "What are you looking at?"
+~ does this bag belong to you?
+: The order is: does + thing + belong to + person.
 
-= passive-1 | It was made in... | verb form, missing word
+= passive-1 | Present and past | The house was built in 1990. | verb form, missing word
 > be + the third form. Use it when the thing is more important than the person: "English is spoken here." "The bridge was built in 1932."
 > Use "by" for the person who did it: "The cake was made by my sister."
 English [is spoken] in many countries. | *is speak | speaks
@@ -772,8 +912,12 @@ Paper is made [from] wood. | *by | to
 : Say what it was before with "made from".
 How is this word [pronounced] (pronounce)? | *pronounce | pronouncing
 : After "is", use the third form: "How is it pronounced?"
+~ this house was built a_hundred_years_ago. / a_hundred_years_ago, this house was built.
+: The order is: thing + was + third form + time.
+~ where were these photos taken?
+: The order is: where + were + thing + third form.
 
-= who-which | who, which, where, whose | word choice
+= who-which | who, which, where, whose | the girl who lives next door | word choice
 > who = people. which = things. that = people or things. where = places. whose = his, her or their.
 > Don't say the person or thing twice: "the film that we saw", not "the film that we saw it".
 The girl [who] lives next door is from Korea. | *which | where
@@ -802,27 +946,31 @@ Everything [that] he said was true. | *what | who
 : After "everything", use "that", not "what".
 The woman [whose] car was stolen called the police. | *who | which
 : "Whose car" = her car.
+~ the man who lives next_door has two dogs. / the man who has two dogs lives next_door.
+: "Who" goes right after the person: "the man who lives next door".
+~ she has a friend who speaks five languages.
+: "Who" goes right after the person: "a friend who speaks".
 
-= too-enough | too, enough, so, such | word choice, word order
+= too-enough | too, enough, so, such | too hot to eat, old enough | word choice, word order
 > too = more than is good: "too hot to drink". enough goes after an adjective, but before a noun: "old enough", "enough money".
 > so + adjective: "so cold that I stayed in bed". such + (a) + adjective + noun: "such a cold day".
 The soup is [too] hot to eat. | *so | enough
 : "Too hot to eat" = so hot that you can't eat it.
-He isn't [old enough] to drive. | *enough old | old too
+He isn't [old enough] to drive. | +enough old | old too
 : "Enough" goes after an adjective: "old enough".
 It was [such] a good film! | *so | very
 : Before "a" + adjective + noun, use "such".
 I was [so] tired that I fell asleep on the bus. | *very | such
 : "So" + adjective + "that": "so tired that I fell asleep".
-We don't have [enough money] for a taxi. | *money enough | enough of money
-: "Enough" goes before a noun: "enough money".
+We don't have [enough] money for a taxi. | *enough of | too
+: Before a noun, say "enough" without "of": "enough money".
 This box is too heavy [to carry]. | *for carry | carrying
 : After "too" + adjective, use "to" + verb: "too heavy to carry".
 She speaks [so] fast that I can't understand her. | *too | such
 : Before "that", use "so", not "too": "so fast that".
 They are [such] nice people. | *so | such a
 : "Nice people" has a noun, so use "such". "People" is plural, so there is no "a".
-Is your coffee [hot enough]? | *enough hot | too much hot
+Is your coffee [hot enough]? | +enough hot | too much hot
 : "Enough" goes after an adjective: "hot enough".
 There is too [much] noise in here. | *many | -
 : Before a noun that you can't count, say "too much".
@@ -832,8 +980,12 @@ I'm [too] young to vote. | *enough | much
 : "Too young to vote" = you must be older.
 Do we have [enough] chairs for everyone? | *too | so
 : "Enough chairs" = as many chairs as we need.
+~ this soup is too hot to eat.
+: The order is: too + adjective + to + verb.
+~ he isn't old enough to drive a car.
+: "Enough" goes after the adjective: "old enough".
 
-= say-tell | say or tell, make or do | word choice
+= say-tell | say or tell, make or do | tell me a story, make a mistake | word choice
 > tell + person: "She told me a story." say without a person: "She said hello."
 > do your homework, do the shopping, do someone a favour. make a mistake, make a cake, make a decision.
 > borrow = take for a short time. lend = give for a short time.
@@ -847,7 +999,7 @@ He [made] a big mistake. | *did | took
 : Say "make a mistake".
 Ben [said] that he was tired. | *told | talked
 : There is no person after the verb, so use "said".
-Can I [borrow] your dictionary? | *lend | give
+My dictionary is at home. Can I [borrow] yours? | *lend | give
 : You take it for a short time, so the word is "borrow".
 My father [taught] me to swim. | *learned | studied
 : The teacher teaches, and the student learns.
@@ -861,12 +1013,16 @@ Did you [hear] that noise? | *listen | look
 : A sound comes to your ears = you hear it. "Listen" needs "to".
 I [spent] two hours on my homework. | *passed | paid
 : Say "spend time": "I spent two hours".
-We need to [make] a decision today. | *do | give
+We need to [make] a decision today. | *do | say
 : Say "make a decision".
 Could you [do] me a favour? | *make | give
 : Say "do someone a favour".
+~ she told us a funny story.
+: After "tell", first the person, then the thing: "told us a story".
+~ can you do me a favour?
+: First the person, then the thing: "do me a favour".
 
-= bored-boring | bored or boring? | word choice
+= bored-boring | bored or boring | I'm bored. The film is boring. | word choice
 > -ed = how a person feels: "I'm bored."
 > -ing = what makes you feel like that: "The film is boring."
 This film is [boring] (bore). Let's watch something else. | *bored | bore
@@ -895,43 +1051,67 @@ I was [shocked] (shock) when I heard the news. | *shocking | shock
 : This is how you feel, so use -ed.
 That was the most [exciting] (excite) match of the year. | *excited | excite
 : The match makes you feel like that, so use -ing.
+~ why are you so excited about the trip?
+: "So" goes before the adjective: "so excited".
+~ I was very surprised by the news. / by the news, I was very surprised.
+: The order is: very + adjective + by + thing.
 
-= order-2 | Do you know where he lives? | word order
+= order-2 | Longer sentences | Do you know where he lives? | word order
 > Inside a longer sentence, use normal word order: "Do you know where he lives?", not "where does he live".
 > never, just and already go after the first helping verb: "I have never seen it."
 > it, them and me go in the middle of verbs like turn off and pick up: "Turn it off."
-Can you tell me where [the station is]? | *is the station | the station
+Can you tell me where [the station is]? | +is the station | the station
 : Inside a longer sentence, use normal order: person or thing + verb.
-Do you know what time [it is]? | *is it | it has
+Do you know what time [it is]? | +is it | it has
 : Inside a longer sentence, use normal order: "what time it is".
-I don't know what [I should do]. | *should I do | I do should
+I don't know what [I should do]. | +should I do | I do should
 : Inside a longer sentence, use normal order: "what I should do".
-Do you know where [he lives]? | *does he live | he live
+Do you know where [he lives]? | +does he live | he live
 : Inside a longer sentence, there is no "does": "where he lives".
-She asked me how old [I was]. | *was I | I had
+She asked me how old [I was]. | +was I | I had
 : Inside a longer sentence, use normal order: "how old I was".
-I have [never been] to London. | *been never | never be
+I have [never been] to London. | +been never | never be
 : "Never" goes between "have" and the third form.
-I'm not sure if [she will come]. | *will she come | she come will
+I'm not sure if [she will come]. | +will she come | she come will
 : After "if", use normal order: "if she will come".
-I wonder why [he is] angry. | *is he | does he
+I wonder why [he is] angry. | +is he | does he
 : Inside a longer sentence, use normal order: "why he is angry".
-I [really like] this song. | *very like | like really
+I [really like] this song. | +very like | like really
 : "Really" goes before the verb. "Very" can't go before a verb.
-Could you tell me how much [this costs]? | *does this cost | costs this
+Could you tell me how much [this costs]? | +does this cost | costs this
 : Inside a longer sentence, there is no "does": "how much this costs".
-We [have just finished] dinner. | *just have finished | have finished just
+We [have just finished] dinner. | +just have finished | have finished just
 : "Just" goes between "have" and the third form.
-The TV is still on. Please [turn it off]. | *turn off it | it turn off
+The TV is still on. Please [turn it off]. | +turn off it | it turn off
 : "It" goes in the middle: "turn it off".
-I don't remember where [I put] my keys. | *did I put | put I
+I don't remember where [I put] my keys. | +did I put | put I
 : Inside a longer sentence, there is no "did": "where I put my keys".
-He speaks [English very well]. | *very well English | very English well
+He speaks [English very well]. | +very well English | very English well
 : First the thing, then how: "speaks English very well".
+~ I don't know why she left. / why she left, I don't know.
+: Inside a longer sentence, there is no "did": "why she left".
+~ can you tell me what this word means?
+: Inside a longer sentence, there is no "does": "what this word means".
+~ I have no idea where my keys are. / where my keys are, I have no idea.
+: Inside a longer sentence, the verb goes after the thing: "where my keys are".
+~ he asked me why I was crying. / why I was crying, he asked me.
+: Inside a longer sentence, use normal order: "why I was crying".
+~ don't forget to turn it off.
+: "It" goes in the middle: "turn it off".
+~ could you pick me up at the station?
+: "Me" goes in the middle: "pick me up".
+~ we have just finished our homework.
+: "Just" goes between "have" and the third form: "have just finished".
+~ I have already told you the answer. / I have told you the answer already. / I already have told you the answer.
+: "Already" goes between "have" and the third form: "have already told".
+~ she plays the piano really well. / she really plays the piano well.
+: First the thing, then how: "plays the piano really well".
+~ do you know what time the train leaves?
+: Inside a longer sentence, there is no "does": "what time the train leaves".
 
 == B2
 
-= past-perfect | The train had already left | verb tense
+= past-perfect | Past perfect | The train had already left. | verb tense
 > had + the third form = it happened before another moment in the past: "When I arrived, the train had left."
 > had been + -ing = it went on for some time before that: "The ground was wet. It had been raining."
 When we got to the station, the train [had] already left. | *has | was
@@ -948,8 +1128,8 @@ I had never [flown] (fly) before that trip. | *flew | fly
 : After "had", use the third form: fly, flew, flown.
 After she [had finished] her work, she went for a run. | *has finished | had finish
 : First she finished, then she ran. The first action takes "had" + the third form.
-We couldn't get in because we had [forgotten] (forget) the key. | *forgot | forget
-: After "had", use the third form: forget, forgot, forgotten.
+We couldn't play because Ben had [broken] (break) his guitar. | *broke | break
+: After "had", use the third form: break, broke, broken.
 The garden was wet because it [had been raining]. | *has been raining | had been rain
 : It went on for some time before that moment: "had been" + -ing.
 How long [had] you been waiting when the bus finally came? | *have | were
@@ -958,8 +1138,12 @@ It was the first time I [had] seen the sea. | *have | was
 : After "It was the first time", use "had" + the third form.
 I went back to the shop, but it had already [closed/been closed] (close). | *close | closing
 : After "had", use the third form: "had closed".
+~ the film had already started when we arrived. / when we arrived, the film had already started. / the film had started already when we arrived. / when we arrived, the film had started already. / we arrived when the film had already started. / we arrived when the film had started already.
+: "Already" goes between "had" and the third form: "had already started".
+~ I had never eaten sushi before that day. / before that day, I had never eaten sushi. / never had I eaten sushi before that day. / before that day, never had I eaten sushi. / I had never before that day eaten sushi. / never before that day had I eaten sushi.
+: "Never" goes between "had" and the third form: "had never eaten".
 
-= if-3 | If I had known... | verb tense
+= if-3 | If I had known, I would have... | for the past that can't change | verb tense
 > The past can't change, but you can imagine it: if + had + third form, would have + third form: "If I had known, I would have helped."
 > There is no "would" after "if". If the result is about now, use would + verb: "If I had slept more, I wouldn't be tired now."
 If I [had known/'d known] about the party, I would have come. | *would have known | have known
@@ -986,8 +1170,12 @@ If they had left earlier, they [wouldn't have/would not have] missed the flight.
 : The result in the past is "wouldn't have" + the third form.
 It would have [been] (be) better if you had told me. | *be | being
 : After "would have", use the third form. The third form of "be" is "been".
+~ we would have gone out if it hadn't rained. / if it hadn't rained, we would have gone out. / it would have rained if we hadn't gone out. / if we hadn't gone out, it would have rained.
+: "Would have" goes in the other part, not after "if": "if it hadn't rained".
+~ where would you have gone without me? / without me, where would you have gone?
+: The order is: where + would + person + have + third form.
 
-= wish | I wish I had... | verb tense
+= wish | wish and if only | I wish I had more time. | verb tense
 > wish + past form = you want now to be different: "I wish I had a car." "I wish I were taller."
 > wish + had + third form = you are sorry about the past: "I wish I had listened."
 > wish + would = you want someone or something to change: "I wish it would stop raining."
@@ -1016,13 +1204,17 @@ It's time we [went] home. It's very late. | *will go | going
 : After "It's time" + a person, use the past form.
 I wish we [lived/could live/had lived] (live) closer to the sea. | *live | will live
 : You want now to be different, so use the past form after "wish".
+~ I wish I could speak French.
+: After "I wish", use normal order: person + could + basic verb.
+~ I'd rather drink tea than coffee. / I'd rather drink coffee than tea.
+: The order is: I'd rather + basic verb.
 
-= reported | She said that... | verb tense, word order
+= reported | He said that... She asked me if... | She said that she was tired. | verb tense, word order
 > The verb often goes one step into the past: "I am tired." → He said he was tired. "I will call." → She said she would call.
 > Questions take normal word order, without do or did: "Where do you live?" → He asked me where I lived.
 > Orders take to or not to: "Don't run!" → She told us not to run.
-He asked me where I [lived/live] (live). | *did live | do live
-: In a reported question, there is no "do" and no "did".
+He asked me [where I lived/where I live]. | +where did I live | where do I live
+: A reported question has normal word order, without "do" or "did": "where I lived".
 My teacher told us [to be] quiet. | *be | being
 : A reported order takes "to": "told us to be quiet".
 He asked me [if] I liked my job. | *that | do
@@ -1031,11 +1223,11 @@ The doctor told him [not to smoke]. | *to don't smoke | don't smoke
 : A reported order with "don't" becomes "not to" + verb.
 She [said] that she had seen the film before. | *told | asked
 : There is no person after the verb, so use "said".
-Ben asked [where the bank was]. | *where was the bank | where did the bank
+Ben asked me [where the bank was]. | +where was the bank | where did the bank
 : A reported question takes normal word order.
 They said they [had] never been to Asia. | *has | were
 : "We have never been" goes one step into the past: "they had never been".
-She asked me what I [wanted] for dinner. | *did want | wanting
+She asked me [what I wanted] for dinner. | +what did I want | what do I want
 : In a reported question, there is no "did": "what I wanted".
 He told me that he [couldn't/could not] come because he was ill. | *couldn't to | not could
 : "I can't come" becomes "he couldn't come".
@@ -1043,12 +1235,16 @@ My mother asked me [not to be] late. | *don't be | to don't be
 : "Don't be late" becomes "asked me not to be late".
 She promised that she would [call] (call) me the next day. | *called | to call
 : "I will call" becomes "she would call". After "would", use the basic verb.
-I asked him [why he was] so angry. | *why was he | why did he
+I asked him [why he was] so angry. | +why was he | why did he
 : A reported question takes normal word order: "why he was".
 She [told] me that the museum was closed. | *said | explained
 : Before a person, use "told": "told me".
+~ he asked me what my name was. / what my name was, he asked me. / my name was what he asked me. / what he asked me was my name.
+: A reported question has normal order: "what my name was".
+~ the doctor told me not to smoke. / the doctor told me to not smoke.
+: "Not" goes before "to": "told me not to smoke".
 
-= passive-2 | It has been done | verb form
+= passive-2 | All other forms | The road has been closed. | verb form
 > Perfect: has / have been + third form: "The road has been closed." After can, must, will and should: be + third form: "It must be done today."
 > Happening now: is / are being + third form: "My car is being repaired."
 > have + thing + third form = someone else does it for you: "I had my hair cut."
@@ -1078,8 +1274,12 @@ A new hospital is [being] built near the river. | *been | be
 : It is happening now: "is being" + the third form.
 The meeting has been [cancelled/canceled] (cancel). | *cancel | cancelling
 : After "has been", the passive takes the third form: "cancelled".
+~ this work must be finished today. / today, this work must be finished. / this work must today be finished.
+: The order is: must + be + third form.
+~ my phone is being repaired.
+: The order is: is + being + third form.
 
-= future-2 | This time tomorrow... | verb tense
+= future-2 | will be doing, will have done | This time tomorrow I'll be flying. | verb tense
 > will be + -ing = in the middle of it at a future time: "At ten I'll be flying to Rome."
 > will have + third form = finished before a future time: "By June I'll have finished school."
 > Timetables take the present simple, and fixed plans take the present continuous: "The train leaves at six." "I'm meeting Ana at noon."
@@ -1107,8 +1307,12 @@ He will have left by the time we [get] (get) there. | *will get | getting
 : After "by the time", use the present, not "will".
 They [will have] finished the bridge by 2030. | *will has | will be
 : Finished before a future time: "will have" + the third form. "Will" never takes "has".
+~ this_time_tomorrow, we will be flying to Rome. / we will be flying to Rome this_time_tomorrow. / we will this_time_tomorrow be flying to Rome.
+: The order is: will + be + verb with -ing.
+~ they will have finished the work by Friday. / by Friday, they will have finished the work. / they will have the work finished by Friday. / by Friday, they will have the work finished. / they will by Friday have finished the work.
+: The order is: will + have + third form.
 
-= must-have | She must have forgotten | verb form
+= must-have | must have, should have | She must have forgotten. | verb form
 > must = I'm sure it is true. can't = I'm sure it isn't. might, may and could = it is possible.
 > For the past, add have + the third form: "She must have forgotten."
 > should have = it was a good idea, but it didn't happen: "You should have told me."
@@ -1136,8 +1340,12 @@ Ben [may not] know about the change. Please tell him. | *doesn't may | not may
 : The negative of "may" is "may not". It never takes "doesn't".
 That [can't/cannot/can not] be Anna. She is in Canada this week. | *doesn't | isn't
 : "I'm sure that it is not Anna" = it can't be Anna.
+~ she must have forgotten our meeting.
+: The order is: must + have + third form.
+~ you should have told me earlier. / earlier, you should have told me.
+: The order is: should + have + third form.
 
-= suggest-doing | suggest doing, make me laugh | verb form
+= suggest-doing | suggest doing, make me laugh | He suggested going by train. | verb form
 > suggest, deny, can't help and look forward to + -ing: "I look forward to meeting you."
 > make and let + person + basic verb: "She made me laugh." want, allow and would like + person + to: "I want you to help."
 > remember to do = don't forget it. never forget doing = still think of it. stop to do = stop because you want to do something.
@@ -1167,22 +1375,26 @@ My mother wants me [to become] a doctor. | *become | that I become
 : After "want" + a person, use "to" + verb. "Want that" is wrong.
 It's no use [complaining] (complain). Nobody is listening. | *complain | complained
 : After "it's no use", use -ing.
+~ I am looking forward to seeing you.
+: The order is: look forward to + verb with -ing.
+~ my parents want me to study medicine.
+: The order is: want + person + to + basic verb.
 
-= used-to | used to or be used to? | verb form
+= used-to | used to, be used to | I used to live in Rome. | verb form
 > used to + verb = it was true in the past, but not now: "I used to live in Rome." Question: "Did you use to live here?"
 > be used to and get used to + -ing or a noun = it is (or becomes) normal for you: "I'm used to getting up early."
 I used to [live] (live) in Rome, but now I live in Milan. | *living | lived
 : A past habit: "used to" + the basic verb.
 She is a nurse, so she is used to [working] (work) at night. | *work | worked
 : "Be used to" = it is normal for you. The verb takes -ing.
-Did you [use to] play chess when you were a child? | *used to | using to
-: After "did", use the basic form "use", without -d.
+Did you [use to] play chess when you were a child? | *use | using to
+: After "did", say "use to" + the basic verb: "Did you use to play?"
 I can't get used to [driving] (drive) on the left. | *drive | drove
 : After "get used to", the verb takes -ing.
 There [used to be] a cinema here, but it closed. | *used to | was used to be
 : "Used to" needs a verb after it: "used to be".
-He didn't [use to] like vegetables, but now he loves them. | *used to | uses to
-: After "didn't", use the basic form "use", without -d.
+He didn't [use to] like vegetables, but now he loves them. | *used | uses to
+: After "didn't", say "use to" + the basic verb: "didn't use to like".
 I [am/'m] used to cold weather, because I grew up in Norway. | *have | -
 : It is normal for you, so say "I am used to it".
 Don't worry. You will soon [get] used to your new school. | *make | go
@@ -1193,8 +1405,12 @@ My grandmother isn't used to [using] (use) a computer. | *use | used
 : After "be used to", the verb takes -ing.
 People [used to] think that the earth was flat. | *were used to | use to
 : It was true in the past, but not now: "used to" + the basic verb.
+~ there used to be a cinema here. / here, there used to be a cinema.
+: The order is: there + used to be + thing + place.
+~ I'm not used to getting up early. / I'm used to not getting up early.
+: "Not" goes after "I'm", and "used to" takes a verb with -ing here.
 
-= although | although, despite, however | word choice
+= although | although, despite, because of | We went out despite the rain. | word choice
 > although + person or thing + verb: "Although it was cold, we went out." despite / in spite of + noun or -ing: "Despite the cold, we went out."
 > However starts a new sentence and has a comma: "It was cold. However, we went out."
 > because + person or thing + verb: "because it rained". because of + noun: "because of the rain".
@@ -1212,7 +1428,7 @@ We stayed at home [because] the weather was bad. | *because of | despite
 : "The weather was bad" has a verb, so use "because".
 [In spite of] the noise, the baby slept well. | *In spite | Although
 : The phrase has three words: "in spite of".
-Take an umbrella [in case] it rains. | *in the case | so
+Take an umbrella [in case] it rains. | *in the case | in case of
 : "In case it rains" = because it is possible that it will rain.
 My sister loves sport, [whereas] I prefer reading. | *despite | unless
 : "Whereas" shows a difference between two people or things.
@@ -1222,8 +1438,12 @@ He studied hard [so that] he could get a good job. | *for that | so as
 : To say why, use "so that" + person + verb.
 [Unless] you hurry, you will miss the train. | *Without | Except
 : "Unless you hurry" = if you do not hurry.
+~ we went out although it was raining. / although it was raining, we went out. / it was raining although we went out. / although we went out, it was raining.
+: "Although" goes before a person or thing + verb: "although it was raining".
+~ she studied hard so_that she could pass the exam. / so_that she could pass the exam, she studied hard.
+: The order is: so that + person + could + basic verb.
 
-= few-little | few, little, each, neither | singular / plural, word choice
+= few-little | few, little, each, neither | a few friends, a little milk | singular / plural, word choice
 > few / a few + things that you count, little / a little + things that you can't count. "A few friends" is good news, "few friends" is not.
 > each and every + one thing: "Every student has a book." both + plural: "Both answers are right." neither = not one and not the other.
 > "One of my friends" takes a verb with -s: "One of my friends lives here."
@@ -1233,12 +1453,12 @@ There is [little] hope of finding it now. | *few | many
 : You can't count hope, so use "little". "Little hope" = almost none.
 [Each] student has a locker. | *All | Both
 : "Student has" is singular, so use "each".
-[Both] of my brothers are tall. | *Every | Each
-: "Both of" + plural + "are".
+[Both] my brothers are tall. | *Every | Each
+: "Both" goes with more than one: "both my brothers". "Every" and "each" go with one: "each brother".
 [Neither] of the two answers is right. Both are wrong. | *None | Both
 : For two things, "not one and not the other" = neither.
-There were [fewer] people than last year. | *less | few
-: You can count people, so use "fewer".
+I have [less] free time than last year. | *fewer | little
+: You can't count time, so use "less". "Fewer" goes with things that you can count: "fewer lessons".
 Could I have [a little] more milk, please? | *a few | few
 : You can't count milk, so use "a little".
 Every child [needs] (need) love. | *need | needing
@@ -1253,8 +1473,12 @@ One of my friends [lives] (live) in Berlin. | *live | living
 : "One of my friends" is one person, so the verb takes -s.
 A large [amount] of money was stolen. | *number | many
 : You can't count money, so use "amount".
+~ neither of my brothers can drive.
+: The order is: neither of + my + plural.
+~ one of my friends speaks Japanese.
+: The order is: one of + my + plural + verb with -s.
 
-= affect-effect | affect or effect, rise or raise | word choice, spelling
+= affect-effect | Words that look alike | affect or effect, lose or loose | word choice, spelling
 > rise, rose, risen = something goes up: "Prices rise." raise, raised + thing = someone lifts it: "Raise your hand."
 > affect is a verb, effect is a noun. advise is a verb, advice is a noun.
 > hard = with a lot of work. hardly = almost not: "I can hardly hear you."
@@ -1268,8 +1492,8 @@ Please [raise] your hand if you know the answer. | *rise | arise
 : You lift something (your hand), so use "raise".
 She gave me some good [advice]. | *advise | advices
 : You need the noun, and "advice" is the noun. It has no plural.
-I was [lying] (lie) in bed when you called. | *laying | lay
-: To be in a flat position = lie, lay, lain. The -ing form is "lying".
+Come and sit [beside] me. | *besides | aside
+: "Beside" = next to. "Besides" = also, or except.
 A small car is more [economical] than a big one. | *economic | economy
 : "Economical" = it saves money. "Economic" = about the economy.
 Be careful what you say. He is very [sensitive] and cries easily. | *sensible | sensing
@@ -1282,42 +1506,62 @@ Have you seen Anna [lately]? | *late | later
 : "Lately" = in the last days or weeks. "Late" = not on time.
 Don't [lose] your ticket. | *loose | lost
 : "Lose" is the verb. "Loose" = not tight.
-She [accepted] the job offer. | *excepted | agreed
+She [accepted] the job offer. | *excepted | acceptable
 : "Accept" = say yes to an offer. "Except" = but not.
 He [advised] me to see a doctor. | *adviced | advice
 : You need the verb: "advise", with an s.
+~ I could hardly hear the teacher. / hardly could I hear the teacher. / I hardly could hear the teacher.
+: "Hardly" goes between "could" and the basic verb: "could hardly hear".
+~ the weather has a strong effect on me.
+: The order is: have + a strong effect + on + person.
 
 == C1
 
-= never-have-i | Never have I seen... | word order
+= never-have-i | A negative word first | Never have I seen such a mess. | word order
 > In formal or strong sentences, a negative word can go first. Then use question order: "Never have I seen such a mess."
 > This also happens after rarely, hardly, no sooner, not only, only when, not until, under no circumstances and little.
-Never [have I] seen such a beautiful place. | *I have | did I
+Never [have I] seen such a beautiful place. | +I have | did I
 : After "never" at the start, use question order: "have I seen".
-Not only [did he] lie to us, but he also stole money. | *he did | has he
+Not only [did he] lie to us, but he also stole money. | +he did | has he
 : After "not only" at the start, use question order: "did he lie".
-Rarely [do we] eat out these days. | *we do | are we
+Rarely [do we] eat out these days. | +we do | are we
 : After "rarely" at the start, use question order: "do we eat".
 Hardly had we sat down [when] the phone rang. | *that | then
 : The pair is "hardly... when".
 No sooner had I left the house [than] it started to rain. | *then | that
 : The pair is "no sooner... than".
-Only when I got home [did I] realise my mistake. | *I did | was I
+Only when I got home [did I] realise my mistake. | +I did | was I
 : After "only when..." at the start, use question order in the second part.
-Under no circumstances [should you] open this door. | *you should | you
+Under no circumstances [should you] open this door. | +you should | you
 : After "under no circumstances", use question order: "should you open".
-Little [did she] know that we were planning a party. | *she did | was she
+Little [did she] know that we were planning a party. | +she did | was she
 : "Little did she know" = she didn't know at all.
-Not until the next day [did they] find the key. | *they did | were they
+Not until the next day [did they] find the key. | +they did | were they
 : After "not until..." at the start, use question order: "did they find".
-So loud [was the music] that we couldn't talk. | *the music was | did the music
+So loud [was the music] that we couldn't talk. | +the music was | did the music
 : When "so" + adjective goes first, the verb goes before the noun.
-At no time [was I] in danger. | *I was | did I
+At no time [was I] in danger. | +I was | did I
 : After "at no time", use question order: "was I".
-Seldom [does he] make mistakes. | *he does | is he
+Seldom [does he] make mistakes. | +he does | is he
 : After "seldom" at the start, use question order: "does he make".
+~ {Never} have I seen such a mess.
+: After "never" at the start, use question order: "have I seen".
+~ {Not only} did he lie, but_he_also stole money.
+: After "not only" at the start, use question order: "did he lie".
+~ {Rarely} does she talk about her family.
+: After "rarely" at the start, use question order: "does she talk".
+~ {No sooner} had I sat down than the phone rang.
+: After "no sooner", use question order: "had I sat down". The second part starts with "than".
+~ {Only after the exam} did I understand the question.
+: After "only after...", the second part has question order: "did I understand".
+~ {Under no circumstances} must you tell him the truth.
+: After "under no circumstances", use question order: "must you tell".
+~ {Little} did he know what was waiting for him.
+: "Little did he know" = he didn't know at all. It has question order.
+~ {Not until midnight} did the loud music stop.
+: After "not until...", use question order: "did the music stop".
 
-= had-i-known | Had I known... | word order, verb tense
+= had-i-known | Conditions without “if” | Had I known, I would have helped. | word order, verb tense
 > In formal English, you can leave out "if" and put had, should or were first: "Had I known, I would have helped." "Should you need help, please call us."
 > but for = without: "But for your help, I would have failed." provided that = only if.
 [Had] I known about the meeting, I would have come. | *Have | If
@@ -1344,8 +1588,12 @@ If you [should] see Tom, please tell him to call me. | *would | had
 : "If you should see him" = if you see him by chance.
 [Were] the company to close, hundreds of people would lose their jobs. | *Would | If
 : "Were the company to close" = if the company closed.
+~ {Had} I known about it, I would have come. / {Had} I come, I would have known about it.
+: "Had I known" = if I had known. There is no "if" here.
+~ {Should} you need any help, please call me. / {Should} you need any help, call me please.
+: "Should you need" = if you need. There is no "if" here.
 
-= insist-on | insist on, object to, had better | verb form
+= insist-on | insist on doing, had better do | He insisted on paying. | verb form
 > object to, insist on, accuse someone of and there's no point in + -ing: "There's no point in arguing."
 > had better + basic verb: "You had better leave." I'd rather you + past form: "I'd rather you didn't smoke."
 > After suggest that and essential that, formal English uses the basic verb for every person: "I suggest that he see a doctor."
@@ -1359,7 +1607,7 @@ He is said [to have won] a fortune. | *having won | that he won
 : "He is said to have won" = people say that he won.
 You had better [leave] (leave) now, or you'll miss your train. | *to leave | leaving
 : After "had better", use the basic verb without "to".
-I'd rather you [didn't/did not] smoke in here. | *don't | won't
+I'd rather you [didn't/did not] smoke in here. | *won't | not to
 : After "I'd rather" + a person, use the past form.
 There's no point in [arguing] (argue) with him. | *to argue | argue
 : After "in", the verb takes -ing.
@@ -1373,8 +1621,12 @@ These windows need [cleaning/to be cleaned] (clean). | *clean | to clean
 : "They need cleaning" = someone must clean them.
 I really appreciate you [taking] the time to help me. | *to take | take
 : After "appreciate" + a person, the verb takes -ing.
+~ she was made to apologise to him.
+: In the passive, "make" takes "to": "was made to apologise".
+~ there's no point in waiting any_longer. / there's no point any_longer in waiting.
+: The order is: there's no point in + verb with -ing.
 
-= walking-home | Walking home, I saw... | verb form
+= walking-home | Short forms with -ing | Walking home, I saw a fox. | verb form
 > -ing = the person does it: "Walking home, I saw a fox." Third form = it was done to the person or thing: "Built in 1900, the house needs repairs."
 > having + third form = this was finished first: "Having finished his work, he went home."
 [Walking] (walk) home last night, I saw a fox. | *Walked | Walk
@@ -1401,8 +1653,12 @@ With the exams [finished], we can finally relax. | *finish | finishes
 : "With" + thing + the third form = now that they are finished.
 [Surprised] (surprise) by the noise, the cat ran away. | *Surprising | Surprise
 : The noise surprised the cat, so use the third form.
+~ {Having} read the letter, she started to cry. / {Having} started to cry, she read the letter.
+: "Having" + the third form goes first. Then the person follows: "she started".
+~ the girl sitting next_to me is my cousin. / my cousin is the girl sitting next_to me. / the girl sitting next_to my cousin is me.
+: "Sitting next to me" goes right after the person.
 
-= what-i-need | What I need is... | word order
+= what-i-need | Make one part stronger | What I need is a holiday. | word order
 > To make one part stronger, start with what, all or it: "What I need is a holiday." "It was Anna who called."
 > do, does and did make the verb stronger: "I do like your haircut!"
 [What] I need is a long holiday. | *That | Which
@@ -1425,12 +1681,28 @@ She [did] warn you, so don't blame her. | *was | has
 : "Did" makes the past stronger: "She did warn you."
 It's not what you say [but] how you say it. | *than | and
 : The pair is "not... but".
-What [he did] was leave without a word. | *did he | he done
+What [he did] was leave without a word. | +did he | he done
 : "What he did" is not a question, so use normal order.
 The person [who] really deserves the prize is Mei. | *which | what
 : A person takes "who".
+~ {What} she wants is a new job.
+: "What she wants" goes first, and "is" follows.
+~ {It was} Tom who broke the window.
+: The order is: it was + person + who + verb.
+~ {All} you have to do is press this button.
+: "All you have to do" goes first, and "is" follows.
+~ I do like your new haircut.
+: "Do" goes before the verb and makes it stronger: "I do like it."
+~ {What} we did was call the police.
+: "What we did" is not a question, so use normal order. Then "was" follows.
+~ {It was} in 1969 that they landed on the moon. / {It was} on the moon that they landed in 1969.
+: The order is: it was + time or place + that + person + verb.
+~ {The reason why} I'm late is that I missed the bus. / {The reason why} I missed the bus is that I'm late.
+: "The reason why I'm late" goes first, and "is that" follows.
+~ {It wasn't until midnight} that the noise in the street stopped. / {It wasn't until midnight} that the noise stopped in the street.
+: The pair is "it wasn't until... that".
 
-= nevertheless | nevertheless, whereas, otherwise | word choice
+= nevertheless | nevertheless, whereas, otherwise | It was late. Nevertheless, we stayed. | word choice
 > nevertheless = but still. whereas = but, to compare two things. otherwise = if not. consequently = so.
 > due to + noun = because of. regardless of = it doesn't matter. so as not to + verb = because you don't want to.
 The plan was expensive. [Nevertheless], it was approved. | *Although | Whereas
@@ -1457,8 +1729,12 @@ I'll support you, [whatever] you decide. | *no matter | that what
 : "Whatever you decide" = it doesn't matter what you decide.
 He speaks Spanish [as well as] French. | *as good as | as well
 : "As well as" = and also.
+~ take a map, otherwise you will get lost. / take a map, you will get lost otherwise.
+: "Otherwise" = if you don't do it. It goes before the result.
+~ we spoke quietly so_as_not_to wake the baby. / so_as_not_to wake the baby, we spoke quietly. / we quietly spoke so_as_not_to wake the baby.
+: The order is: so as not to + basic verb.
 
-= capable-of | capable of, in accordance with | preposition
+= capable-of | Formal words with of, to, in | capable of, relevant to | preposition
 > Many formal words have a fixed small word: capable of, on behalf of, deprived of, accuse someone of, in accordance with, accustomed to,
 > relevant to, apply to, an increase in, take pride in, result from, take into account.
 We acted in accordance [with] the rules. | *to | of
@@ -1487,8 +1763,12 @@ They accused him [of] cheating. | *for | with
 : Say "accuse someone of" something.
 Her answer was not relevant [to] the question. | *for | at
 : Say "relevant to" something.
+~ this rule applies to all visitors. / to all visitors, this rule applies.
+: The order is: apply to + person.
+~ she is not capable of telling a lie. / she is capable of not telling a lie.
+: The order is: capable of + verb with -ing.
 
-= the-rich | the rich, a number of, an honour | a / an / the, singular / plural
+= the-rich | the rich, the news, an honour | The news is good. | a / an / the, singular / plural
 > the + adjective = all people like that: "the rich", "the elderly". They take a plural verb.
 > news, economics and a distance take "is": "The news is good." police and "a number of" take a plural verb: "The police are here."
 > such + adjective + a noun that you can't count has no "a": "such bad weather".
@@ -1518,3 +1798,7 @@ The elderly often [need] (need) more help. | *needs | needing
 : "The elderly" = all old people, so the verb is plural.
 Half of the work [has] been done. | *have | is
 : "Work" is singular here, so use "has".
+~ a_number_of people have complained about the noise. / about the noise, a_number_of people have complained.
+: The order is: a number of + plural + have.
+~ what a shame that we missed the show! / that we missed the show, what a shame!
+: "What a shame" goes first: "What a shame that..."

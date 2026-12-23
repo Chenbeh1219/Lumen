@@ -1,6 +1,6 @@
-// The Quiz page: the quiz of the day, the level map and the two games.
-import { get, post, put } from "./api.js";
-import { $, el, fill, icon } from "./dom.js";
+// The Quiz page: the quiz of the day, the user's own mistakes, sentences to build, and grammar topics to practise.
+import { get, OLD, post, Problem, put } from "./api.js";
+import { $, el, fill, icon, marked } from "./dom.js";
 import { state } from "./state.js";
 import { speak, stopSpeaking } from "./voice.js";
 
@@ -11,55 +11,49 @@ const LEVELS = {
   C1: ["Advanced", "You can use English easily for study and work."],
 };
 // How the kinds of mistakes from the chats are called in a sentence
-const FOCUS = {
+const OFTEN_WRONG = {
   "verb tense": "verb tenses", "verb form": "verb forms", "a / an / the": "a, an and the", preposition: "prepositions",
-  "word choice": "choosing the right word", spelling: "spelling", "word order": "word order", "missing word": "missing words",
-  "singular / plural": "singular and plural",
+  "word choice": "similar words", "word order": "the word order", "missing word": "small words that are missing", "singular / plural": "singular and plural",
 };
 const PRAISE = ["Right!", "Well done!", "Yes!", "Exactly!"];
-const TICK = "M4 13c2 1.500 3.500 3.500 5 6c2.500-6 5.500-10.500 11-14.500";
-const STAR = "M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.900-5.200 2.900 1-5.900L3.500 9.700l5.900-.8z";
-const LOCK = "M7 11V8a5 5 0 0 1 10 0v3M5.500 11h13v9h-13z";
 
-const shown = (word) => (word === "-" ? "no word" : word);
-const days = (count) => (count === 1 ? "1 day" : `${count} days`);
-const inDay = (iso, options) => new Intl.DateTimeFormat("en-GB", options).format(new Date(`${iso}T12:00`));
-
-function shape(path, name) {
-  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  const line = document.createElementNS("http://www.w3.org/2000/svg", "path");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("aria-hidden", "true");
-  svg.setAttribute("class", name);
-  line.setAttribute("d", path);
-  line.setAttribute("pathLength", "1");
-  svg.append(line);
-  return svg;
-}
-const stars = (count, name = "") => el("span", { class: `play-stars ${name}`, role: "img", "aria-label": `${count} of 3 stars` },
-  [1, 2, 3].map((number) => shape(STAR, number <= count ? "star won" : "star")));
+const capital = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+const button = (name, onclick, ...inside) => el("button", { type: "button", class: name, onclick }, ...inside);
+const listen = (sentence, label = "") => el("button", { type: "button", class: "small", "aria-label": label ? null : "Listen to the right sentence", title: "Listen",
+  onclick: () => speak(sentence, state.settings) }, icon("sound"), label || null);
 
 // The examples in a rule stand out from the explanation
-const rule = (lines) => lines.map((line) => el("p", {},
-  line.split(/(“[^”]*”)/).filter(Boolean).map((part) => (part.startsWith("“") ? el("q", {}, part.slice(1, -1)) : part))));
+const rule = (lines) => el("div", { class: "play-rule" }, lines.map((line) => el("p", {},
+  line.split(/(“[^”]*”)/).filter(Boolean).map((part) => (part.startsWith("“") ? el("q", {}, part.slice(1, -1)) : part)))));
 
-let keys = null;                 // what the number keys do at the moment
+function bar(percent, before = percent) {
+  const inside = el("i", {});
+  inside.style.width = `${before}%`;
+  if (before !== percent) requestAnimationFrame(() => requestAnimationFrame(() => { inside.style.width = `${percent}%`; }));      // it grows
+  return el("span", { class: "play-bar", "aria-hidden": "true" }, inside);
+}
+
+// One small line for each question: right, wrong, or still to come
+const steps = (results, total = results.length, playing = false) => el("div", {
+  class: "play-steps", role: "img", "aria-label": playing ? `Question ${results.length + 1} of ${total}` : `${results.filter(Boolean).length} of ${results.length} right`,
+}, Array.from({ length: total }, (_, i) => el("i", { class: i < results.length ? (results[i] ? "right" : "wrong") : playing && i === results.length ? "now" : "" })));
+
+let keys = null;                 // what the keys do at the moment
 document.addEventListener("keydown", (event) => {
   if (state.page === "quiz" && !event.ctrlKey && !event.altKey && !event.metaKey && !event.target.closest("input, textarea, select")) keys?.(event);
 });
 
-// Every view of this page has a title, and most of them have a button that leads back
-function view(page, title, back, ...content) {
+// Every view of this page has a title. On the right, there is a button that leads back, or something else
+function view(page, title, side, ...content) {
   keys = null;
   dayOnPage = "";
   fill(page, el("header", { class: "page-head" }, el("h1", {}, title),
-    back ? el("button", { type: "button", class: "small", onclick: () => drawQuiz(page) }, back) : null), ...content);
+    typeof side === "string" ? button("small", () => drawQuiz(page), side) : side), ...content);
   page.scrollTop = 0;
 }
 
 function showProblem(page, error) {
-  view(page, "Quiz", "", el("div", { class: "problem" }, error.message,
-    el("button", { type: "button", class: "small", onclick: () => drawQuiz(page) }, "Try again")));
+  view(page, "Quiz", null, el("div", { class: "problem" }, error.message, button("small", () => drawQuiz(page), "Try again")));
 }
 
 // ---- the first page ----
@@ -70,6 +64,7 @@ export async function drawQuiz(page) {
   stopSpeaking();
   const data = await get("/api/play").catch((error) => error);
   if (data instanceof Error) showProblem(page, data);
+  else if (!data.groups) showProblem(page, new Problem(OLD));       // the program that is still running is from before this page
   else showHome(page, data);
 }
 
@@ -83,74 +78,43 @@ export async function drawQuizBadge() {
 document.addEventListener("visibilitychange", () => { if (!document.hidden) drawQuizBadge(); });
 
 function showHome(page, data, message = "") {
-  $("#quiz-badge").hidden = data.today.finished;
-  view(page, "Quiz", "", data.level.checked ? [today(page, data), level(page, data, message), map(page, data)] : firstTime(page));
-  dayOnPage = data.today.date;
+  const { level: mine, today, streak } = data;
+  $("#quiz-badge").hidden = today.finished;
+  if (!mine.checked) firstTime(page);
+  else {
+    const panel = levelPanel(page, mine, message);
+    const toggle = el("button", {
+      type: "button", class: "small", "aria-expanded": String(!panel.hidden), "aria-controls": "play-level",
+      onclick() {
+        panel.hidden = !panel.hidden;
+        toggle.setAttribute("aria-expanded", String(!panel.hidden));
+      },
+    }, "Level ", el("strong", {}, mine.name));
+    view(page, "Quiz", el("div", { class: "play-facts" }, toggle,
+      streak ? el("span", {}, el("b", {}, String(streak)), streak === 1 ? " day in a row" : " days in a row") : null),
+    panel, todayCard(page, today), twoCards(page, data.mistakes), topicCards(page, data));
+  }
+  dayOnPage = today.date;
 }
 
 function firstTime(page) {
-  return el("section", { class: "play-board" },
-    el("div", {},
-      el("h2", {}, "First, let's find your level"),
-      el("p", {}, "Answer 12 short questions. They get easier or harder until they fit you. It takes about 5 minutes."),
-      el("p", {}, "Mistakes are fine. They show Lumen where to start."),
-      el("button", { type: "button", class: "play-start", onclick: () => play(page, "check") }, "Find my level"),
-      el("p", { class: "play-choose" }, "Do you know your level already?"),
-      el("div", { class: "row" }, Object.entries(LEVELS).map(([name, [title]]) => el("button", {
-        type: "button", class: "play-pick", onclick: () => setLevel(page, { level: name }),
-      }, el("strong", {}, name), ` ${title}`)))));
+  view(page, "Quiz", null, el("section", { class: "play-today first" },
+    el("h2", {}, "First, let's find your level"),
+    el("p", {}, "Answer 12 short questions. They get easier or harder until they fit you. It takes about 5 minutes."),
+    button("play-start", () => play(page, "check"), "Find my level"),
+    el("p", {}, "Do you know your level already?"),
+    el("div", { class: "row" }, Object.entries(LEVELS).map(([name, [title]]) => button("", () => setLevel(page, { level: name }), el("strong", {}, name), ` ${title}`)))));
 }
 
-function today(page, { today: quiz, streak, days: played, focus }) {
-  const topics = focus.slice(0, 2).map((kind) => FOCUS[kind] || kind).join(" and ");
-  const text = quiz.finished ? [
-    el("p", {}, `Done for today: ${quiz.score} of ${quiz.total} right. The next quiz comes tomorrow.`),
-    el("p", {}, "Do you want to play more? Choose a step on your map."),
-  ] : [
-    el("p", {}, `${quiz.total} questions for your level, about 5 minutes.`),
-    topics ? el("p", {}, `Some are about ${topics}, because you often get this wrong in your chats.`) : null,
-    el("button", { type: "button", class: "play-start", onclick: () => play(page, "daily") },
-      quiz.answered ? `Continue: question ${quiz.answered + 1} of ${quiz.total}` : "Start"),
-  ];
-  return el("section", { class: "play-board", "aria-label": "Today's quiz" },
-    el("div", { class: "play-today" },
-      el("p", { class: "play-date", "aria-hidden": "true" }, el("span", {}, inDay(quiz.date, { weekday: "long" })),
-        el("strong", {}, inDay(quiz.date, { day: "numeric" })), el("span", {}, inDay(quiz.date, { month: "long" }))),
-      el("div", {}, el("h2", {}, "Today's quiz"), text)),
-    calendar(quiz.date, played, streak),
-    quiz.finished && quiz.missed.length ? el("details", { class: "play-again" },
-      el("summary", {}, quiz.missed.length === 1 ? "Look at your mistake again" : "Look at your mistakes again"), missed(quiz.missed)) : null);
-}
-
-// The month, with a teacher's tick on every day you played
-function calendar(date, played, streak, isNew = false) {
-  const [year, month, now] = date.split("-").map(Number);
-  const before = (new Date(year, month - 1, 1).getDay() + 6) % 7;             // the week starts on Monday
-  const cells = [..."MTWTFSS"].map((letter) => el("span", { class: "weekday" }, letter));
-  for (let day = 1; day <= new Date(year, month, 0).getDate(); day++) {
-    const done = played.includes(`${date.slice(0, 8)}${String(day).padStart(2, "0")}`);
-    const cell = el("span", { class: ["day", done && "done", day === now && "now", day === now && isNew && "new"].filter(Boolean).join(" ") }, String(day),
-      done ? shape(TICK, "tick") : null);
-    if (day === 1) cell.style.gridColumnStart = before + 1;
-    cells.push(cell);
-  }
-  return el("div", { class: "play-streak" },
-    el("p", {}, streak ? [el("strong", {}, String(streak)), streak === 1 ? " day in a row" : " days in a row"] : "Play today to start a streak"),
-    el("div", { class: "play-month", role: "img", "aria-label": `${inDay(date, { month: "long" })}: you played on ${days(played.length)}` }, cells));
-}
-
-function level(page, { level: mine }, message) {
-  const marker = el("i", {});
-  marker.style.left = `${mine.place * 100}%`;
-  return el("section", { class: "play-level" },
-    el("h2", {}, `Your level: ${mine.name}`, el("span", {}, LEVELS[mine.name][0])),
-    el("div", { class: "play-ruler", role: "img", "aria-label": `A line from A2 to C1. You are at ${mine.name}` },
-      marker, Object.keys(LEVELS).map((name) => el("span", { class: name === mine.name ? "now" : "" }, name))),
-    el("p", { class: "soft", role: "status" }, message || "It moves with your answers, and the next questions follow it."),
+// The questions follow the user's answers. This is only for the user who wants something else
+function levelPanel(page, mine, message) {
+  return el("section", { id: "play-level", class: "play-level", hidden: !message },
+    el("p", {}, el("strong", {}, `${mine.name}, ${LEVELS[mine.name][0].toLowerCase()}. `), LEVELS[mine.name][1], " Your level moves with your answers, and the questions follow it."),
+    message ? el("p", { role: "status" }, el("strong", {}, message)) : null,
     el("div", { class: "row" },
-      el("button", { type: "button", class: "small", onclick: () => setLevel(page, { change: "harder" }) }, "Too easy"),
-      el("button", { type: "button", class: "small", onclick: () => setLevel(page, { change: "easier" }) }, "Too hard"),
-      el("button", { type: "button", class: "small", onclick: () => play(page, "check") }, "Check my level again")));
+      button("small", () => setLevel(page, { change: "harder" }), "Too easy for me"),
+      button("small", () => setLevel(page, { change: "easier" }), "Too hard for me"),
+      button("small", () => play(page, "check"), "Check my level again")));
 }
 
 async function setLevel(page, change) {
@@ -159,247 +123,320 @@ async function setLevel(page, change) {
   showHome(page, data, change.change ? `OK. The next questions will be a little ${change.change}.` : "");
 }
 
-// ---- the level map ----
-
-function map(page, { path, now, level: mine }) {
-  const place = Object.keys(LEVELS).indexOf(mine.name);
-  return el("section", { class: "play-map" },
-    el("h2", {}, "Your map"),
-    el("p", { class: "soft" }, "Each step is one grammar topic. One star opens the next step."),
-    path.map(({ level: name, steps }, number) => {
-      const done = steps.filter((step) => step.stars).length;
-      return el("details", { open: number === place || steps.some((step) => step.id === now) },
-        el("summary", {}, el("strong", {}, name), ` ${LEVELS[name][0]}`,
-          el("span", {}, `${done} of ${steps.length} steps done${number < place ? ", below your level" : number > place ? ", above your level" : ""}`)),
-        el("ol", { class: "play-steps" }, steps.map((step, i) => {
-          const kind = step.id === now ? "next" : step.stars ? "done" : step.open ? "open" : "locked";
-          const inside = [
-            el("span", { class: "play-stone" }, kind === "locked" ? shape(LOCK, "lock") : kind === "done" ? shape(TICK, "tick") : String(i + 1)),
-            el("span", { class: "play-name" }, step.title, step.stars ? stars(step.stars) : kind === "next" ? el("b", {}, "Play") : null),
-          ];
-          return el("li", { class: kind }, step.open
-            ? el("button", { type: "button", onclick: () => showRule(page, step) }, inside)
-            : el("div", { title: "Finish the step before it first" }, inside, el("span", { class: "hidden-label" }, "locked")));
-        })));
-    }));
+function todayCard(page, { results, total, finished }) {
+  const done = results.length;
+  return el("section", { class: "play-today", "aria-label": "Today's quiz" },
+    el("div", {},
+      el("h2", {}, "Today's quiz"),
+      el("p", {}, finished ? `Done! ${results.filter(Boolean).length} of ${total} right. The next quiz comes tomorrow.`
+        : done ? `Go on with question ${done + 1} of ${total}.` : `${total} questions for your level, about 5 minutes`),
+      done ? steps(results, total) : null),
+    finished ? null : button("play-start", () => play(page, "daily"), done ? "Continue" : "Start"));
 }
 
-function showRule(page, step) {
-  const start = el("button", { type: "button", class: "primary", onclick: () => play(page, "step", step.id) }, "Start: 8 questions");
-  view(page, step.title, "Back", el("div", { class: "play-card" },
-    el("p", { class: "play-task" }, el("strong", {}, "The rule"), step.stars ? stars(step.stars) : null),
-    el("div", { class: "play-rule" }, rule(step.rule)),
-    el("div", { class: "row" }, start, el("span", { class: "soft" }, "8 right = 3 stars, 6 = 2 stars, 5 = 1 star"))));
-  start.focus();
+function twoCards(page, mistakes) {
+  const card = (kind, sign, title, text, play) => el("button", { type: "button", class: "play-wide", disabled: !play, onclick: play },
+    el("span", { class: `play-sign ${kind}` }, sign), el("span", {}, el("strong", {}, title), el("span", {}, text)));
+  return el("div", { class: "play-two" },
+    card(mistakes ? "mistakes" : "", String(mistakes), "My mistakes", mistakes ? "Try them again" : "Nothing to practise at the moment",
+      mistakes ? () => play(page, "mistakes") : null),
+    card("order", "a b c", "Put words in order", "Build 8 sentences", () => play(page, "order")));
+}
+
+function topicCards(page, { groups, tip }) {
+  const helps = tip && groups.flatMap((group) => group.topics).find((topic) => topic.id === tip.topic);
+  return el("section", { class: "play-topics" },
+    el("h2", {}, "Practise a topic"),
+    helps ? el("p", { class: "soft" }, `In your chats, you often make mistakes with ${OFTEN_WRONG[tip.kind] || tip.kind}. This topic helps: `,
+      button("plain", () => showTopic(page, helps), helps.title)) : null,
+    groups.flatMap((group, number) => [
+      el("h3", {}, group.title),
+      el("ul", { class: `play-grid kind-${number + 1}` }, group.topics.map((topic) => el("li", {}, button("", () => showTopic(page, topic),
+        el("span", { class: "play-sign" }, topic.sign), el("span", { class: "play-part" }, topic.new ? "New" : `${topic.percent}%`),
+        el("strong", {}, topic.title), el("span", { class: "soft" }, topic.about), topic.new ? null : bar(topic.percent))))),
+    ]));
+}
+
+// ---- one topic ----
+
+function showTopic(page, topic) {
+  const start = button("primary", () => play(page, "topic", topic.id), "Start: 8 questions");
+  const one = topic.parts.length === 1;
+  view(page, topic.title, "All topics",
+    el("section", { class: "play-topic" },
+      el("p", {}, topic.new ? "This topic is new for you." : topic.percent ? `You know ${topic.percent}% of the questions up to your level.` : "You have started this topic. The rules below can help you."), bar(topic.percent),
+      el("div", { class: "row" }, start, el("span", { class: "soft" }, one ? "They fit your level." : "They come from all parts and fit your level."))),
+    el("section", { class: "play-parts" },
+      el("h2", {}, one ? "The rule" : "Read a rule, or practise one part"),
+      topic.parts.map((part) => el("details", { open: one },
+        el("summary", {}, el("span", { class: "play-name" }, el("strong", {}, part.title), el("span", { class: "soft" }, part.example)),
+          el("span", { class: "play-part" }, part.new ? "New" : `${part.known} of ${part.total}`), el("span", { class: "play-mark", title: `Level ${part.level}` }, part.level)),
+        rule(part.rule),
+        one ? null : button("", () => play(page, "step", part.id), "Practise only this part")))));
+  start.focus({ preventScroll: true });
 }
 
 // ---- playing ----
 
-async function play(page, kind, step = "") {
-  const round = await post("/api/play/start", { kind, step }).catch((error) => error);
+async function play(page, kind, name = "") {
+  const round = await post("/api/play/start", { kind, name }).catch((error) => error);
   if (round instanceof Error) showProblem(page, round);
   else ask(page, round);
 }
 
-const titleOf = (kind, step) => (kind === "daily" ? "Today's quiz" : kind === "check" ? "What is your level?" : step.title);
-
 function ask(page, round) {
   const { item, results } = round, number = results.length;
-  const name = item.game === "mistake" ? "Find the mistake" : "Fill the gap";
-  const sentence = el("p", { class: "play-sentence" });
   const task = el("p", { class: "play-task", role: "status" });
-  const choices = el("div", { class: "play-options" });
+  const body = el("div", { class: "play-body" });
   const feedback = el("div", { class: "play-feedback", role: "status" });
-  const card = el("div", { class: "play-card", tabindex: "-1" }, task, sentence, choices, feedback);
-  const dots = el("div", { class: "play-dots", role: "img", "aria-label": `Question ${number + 1} of ${round.total}` },
-    Array.from({ length: round.total }, (_, i) => el("i", { class: i === number ? "now" : i > number ? "" : results[i] ? "right" : "wrong" })));
-  view(page, titleOf(round.kind, round.step), "Stop for now", dots, card);
+  const card = el("div", { class: "play-card", tabindex: "-1" }, task, body, feedback);
+  const line = steps(results, round.total, true);
+  view(page, round.title, "Stop for now", el("div", { class: "play-where" }, line, el("span", { "aria-hidden": "true" }, `${number + 1} of ${round.total}`)), card);
   card.focus({ preventScroll: true });
 
-  const say = (text = "") => task.replaceChildren(el("strong", {}, name), text);
-  let sent = false, reveal;                       // reveal shows the right answer in the sentence
+  let sent = false, reveal;                       // reveal shows the right answer in the question
+  const say = (title, text = "") => task.replaceChildren(el("strong", {}, title), text && ` ${text}`);
   // Sends the answer, and then shows what is right and why
-  const answer = async (given, show = reveal) => {
+  const answer = async (given) => {
     if (sent) return;
     sent = true;
     keys = null;
     const result = await post("/api/play/answer", { round: round.round, number, given }).catch((error) => error);
     if (result instanceof Error) return showProblem(page, result);
-    dots.children[number].className = result.right ? "right" : "wrong";
-    giveUp?.remove();
-    show(result, given);
-    say();
-    explain(page, item, given, result, feedback);
+    line.children[number].className = result.right ? "right" : "wrong";
+    body.querySelector(".give-up")?.remove();
+    reveal(result, given);
+    explain(page, item, result, feedback, given);
   };
-  const giveUp = round.kind === "check" || item.game === "type"
-    ? el("button", { type: "button", class: "plain", onclick: () => answer("") }, "I don't know") : null;
-
-  // Buttons for the possible answers. The number keys work too
-  const offer = () => {
-    const buttons = item.options.map((option, i) => el("button", {
-      type: "button",
-      onclick: () => answer(option, (result, given) => {
-        buttons.forEach((button, j) => {
-          button.disabled = true;
-          if (item.options[j] === result.answer) button.classList.add("is-right");
-          else if (j === i) button.classList.add("is-wrong");
-        });
-        reveal(result, given);
-      }),
-    }, el("small", { "aria-hidden": "true" }, String(i + 1)), option === "-" ? el("em", {}, shown(option)) : option));
-    fill(choices, buttons, giveUp);
-    keys = (event) => buttons[Number(event.key) - 1]?.click();
-  };
-
-  if (item.game === "mistake") {
-    reveal = findTheMistake({ item, sentence, choices, giveUp, say, answer, offer });
-    return;
-  }
-  const gap = el("span", { class: "play-gap" }, el("span", { class: "hidden-label" }, "gap"));
-  fill(sentence, item.before, gap, item.after);
-  reveal = (result, given = "") => {
-    const right = el("ins", {}, shown(result.answer));
-    gap.classList.add("filled");
-    fill(gap, result.right || !given ? right : [el("del", {}, shown(given)), " ", right]);
-    if (item.game === "type") choices.replaceChildren();
-  };
-  if (item.game === "gap") {
-    say(item.options.includes("-") ? " Choose the right word, or “no word”." : " Choose the right answer.");
-    return offer();
-  }
-  const input = el("input", { type: "text", class: "play-input", maxlength: 60, autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": "The missing word" });
-  const check = () => (input.value.trim() ? answer(input.value.trim()) : input.focus());
-  input.addEventListener("keydown", (event) => { if (event.key === "Enter" && !event.isComposing) check(); });
-  gap.classList.add("filled");
-  gap.replaceChildren(input);
-  say(` Write the right form of “${item.hint}”.`);
-  fill(choices, el("button", { type: "button", class: "primary", onclick: check }, "Check"), giveUp);
-  input.focus();
+  reveal = GAMES[item.game]({ item, body, say, answer });
 }
 
-// First click on the mistake, then choose what is right there
-function findTheMistake({ item, sentence, choices, giveUp, say, answer, offer }) {
-  let tries = 2, found = false;
-  const mistake = el("span", { class: "play-mistake" });
-  const words = (text, isMistake) => text.split(/(\s+)/).map((part) => (!part.trim() ? part : el("button", {
-    type: "button", class: "play-word",
-    onclick(event) {
-      if (isMistake) {
-        found = true;
-        mistake.replaceChildren(el("del", {}, item.trap));
-        for (const button of sentence.querySelectorAll("button")) button.disabled = true;
-        say(" You found it! What is right here?");
-        return offer();
+const giveUp = (answer) => button("plain give-up", () => answer(""), "I don't know");
+const right = (word) => el("ins", {}, word), wrong = (word) => el("del", {}, word);
+
+// Buttons for the possible answers. The number keys work too
+function offer(options, answer, names = options) {
+  const buttons = options.map((option, i) => button("", () => answer(option), el("small", { "aria-hidden": "true" }, String(i + 1)), names[i]));
+  keys = (event) => buttons[Number(event.key) - 1]?.click();
+  return [buttons, (solution, given) => buttons.forEach((one, i) => {
+    one.disabled = true;
+    if (options[i] === solution) one.classList.add("is-right");
+    else if (options[i] === given) one.classList.add("is-wrong");
+  })];
+}
+
+// Every game draws its question and returns a function that shows the right answer in it
+const GAMES = {
+  gap({ item, body, say, answer }) {
+    const gap = el("span", { class: "play-gap" }, el("span", { class: "hidden-label" }, "gap"));
+    const [buttons, mark] = offer(item.options, answer);
+    say("Fill the gap.", "Choose the right answer.");
+    fill(body, el("p", { class: "play-sentence" }, item.before, gap, item.after), el("div", { class: "play-options" }, buttons));
+    return (result, given) => {
+      mark(result.answer, given);
+      gap.classList.add("filled");
+      fill(gap, result.right ? right(result.answer) : [wrong(given), " ", right(result.answer)]);
+    };
+  },
+
+  type({ item, body, say, answer }) {
+    const input = el("input", { type: "text", class: "play-input", maxlength: 60, autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": "The missing word" });
+    const gap = el("span", {}, input), check = () => (input.value.trim() ? answer(input.value.trim()) : input.focus());
+    const checkButton = button("primary", check, "Check");
+    input.addEventListener("keydown", (event) => { if (event.key === "Enter" && !event.isComposing) check(); });
+    say("Write the word.", `Use the right form of “${item.hint}”.`);
+    fill(body, el("p", { class: "play-sentence" }, item.before, gap, item.after), el("div", { class: "row" }, checkButton, giveUp(answer)));
+    input.focus({ preventScroll: true });
+    return (result, given) => {
+      checkButton.remove();
+      fill(gap, result.right || !given ? right(result.answer) : [wrong(given), " ", right(result.answer)]);
+    };
+  },
+
+  pick({ item, body, say, answer }) {
+    const [buttons, mark] = offer(item.options, answer);
+    say("Which sentence is right?");
+    fill(body, el("div", { class: "play-options sentences" }, buttons));
+    return (result, given) => mark(result.answer, given);
+  },
+
+  judge({ item, body, say, answer }) {
+    const sentence = el("p", { class: "play-sentence" }, item.text);
+    const [buttons, mark] = offer(["right", "wrong"], answer, ["It is right", "It has a mistake"]);
+    say("Right or wrong?", "Read the sentence slowly.");
+    fill(body, sentence, el("div", { class: "play-options" }, buttons));
+    return (result, given) => {
+      mark(result.right ? given : given === "right" ? "wrong" : "right", given);
+      fill(sentence, marked(result.marked));
+    };
+  },
+
+  // First click on the mistake, then choose what is right there
+  mistake({ item, body, say, answer }) {
+    let tries = 2;
+    const mistake = el("span", { class: "play-mistake" }), sentence = el("p", { class: "play-sentence tiles" }), choices = el("div", { class: "play-options" });
+    let mark = () => {};
+    const words = (text, isMistake) => text.split(/(\s+)/).map((part) => (!part.trim() ? part : el("button", {
+      type: "button", class: "play-word",
+      onclick(event) {
+        if (isMistake) {
+          mistake.replaceChildren(wrong(item.trap));
+          for (const word of sentence.querySelectorAll("button")) word.disabled = true;
+          say("You found it!", "What is right here?");
+          const [buttons, show] = offer(item.options, answer);
+          mark = show;
+          return fill(choices, buttons);
+        }
+        tries -= 1;
+        event.currentTarget.classList.add("is-fine");
+        event.currentTarget.disabled = true;
+        if (!tries) return answer("");
+        say("Find the mistake.", `“${part.replace(/[.,!?]+$/, "")}” is right. Try one more time.`);
+      },
+    }, part)));
+
+    const [, joined, rest] = item.after.match(/^(\S*)([^]*)$/);           // a full stop right after the mistake is not part of it
+    mistake.replaceChildren(...words(item.trap, true));
+    fill(sentence, words(item.before, false), mistake, joined, words(rest, false));
+    say("Find the mistake.", "Click on the wrong word.");
+    fill(choices, giveUp(answer));
+    fill(body, sentence, choices);
+    return (result, given) => {
+      fill(mistake, wrong(item.trap), " ", result.answer === "-" ? null : right(result.answer));
+      for (const word of sentence.querySelectorAll("button")) word.replaceWith(word.textContent);
+      if (given) mark(result.answer, given);
+    };
+  },
+
+  // The words move from below into the line, and back with another click
+  order({ item, body, say, answer }) {
+    const placed = [], start = item.start ? el("span", { class: "play-start-words" }, item.start) : null;
+    const line = el("div", { class: "play-line", role: "group", "aria-label": "Your sentence" }), mark = el("span", { class: "play-end" }, item.mark);
+    const check = el("button", { type: "button", class: "primary", disabled: true, onclick: () => answer(placed.map((tile) => tile.word).join(" ")) }, "Check");
+    const tiles = item.options.map((word) => {
+      const tile = { word, place: el("span", { class: "play-place" }) };
+      tile.button = button("play-word", (event) => move(tile, event.detail === 0), word);
+      tile.place.append(tile.button);
+      return tile;
+    });
+    const draw = () => {
+      placed.forEach((tile, i) => { tile.button.textContent = i || start ? tile.word : capital(tile.word); });
+      fill(line, start, placed.map((tile) => tile.button), start || placed.length ? mark : null);
+      check.disabled = placed.length < tiles.length;
+    };
+    const move = (tile, withKeys = false) => {
+      const at = placed.indexOf(tile);
+      if (at < 0) {
+        tile.place.style.minWidth = `${tile.button.offsetWidth}px`;           // the other words stay where they are
+        placed.push(tile);
+      } else {
+        placed.splice(at, 1);
+        tile.button.textContent = tile.word;
+        tile.place.append(tile.button);
       }
-      tries -= 1;
-      event.currentTarget.classList.add("is-fine");
-      event.currentTarget.disabled = true;
-      if (!tries) return answer("");
-      say(` “${part.replace(/[.,!?]+$/, "")}” is right. Try one more time.`);
-    },
-  }, part)));
+      draw();
+      if (withKeys) (tiles.find((one) => !placed.includes(one))?.button || check).focus();
+    };
+    keys = (event) => {
+      if (event.key === "Backspace" && placed.length) move(placed.at(-1));
+      if (event.key === "Enter" && event.target.localName !== "button" && !check.disabled) check.click();
+    };
+    say("Put the words in order.", item.mark === "?" ? "Build a question." : "Build a sentence.");
+    const buttons = el("div", { class: "row" }, check, giveUp(answer));
+    fill(body, line, el("div", { class: "play-words", role: "group", "aria-label": "Words" }, tiles.map((tile) => tile.place)), buttons);
+    draw();
+    return (result, given) => {
+      buttons.remove();
+      body.lastChild.remove();
+      for (const { button: one } of tiles) one.disabled = true;
+      line.classList.add(result.right ? "is-right" : "is-wrong");
+      if (!given) line.remove();
+      if (!result.right) body.append(el("p", { class: "play-sentence" }, right(result.answer)));
+    };
+  },
+};
 
-  const [, joined, rest] = item.after.match(/^(\S*)([^]*)$/);           // a full stop right after the mistake is not part of it
-  mistake.replaceChildren(...words(item.trap, true));
-  sentence.classList.add("tiles");
-  fill(sentence, words(item.before, false), mistake, joined, words(rest, false));
-  say(" Something is wrong here. Click on it.");
-  fill(choices, giveUp);
-  return (result) => {
-    fill(mistake, el("del", {}, item.trap), " ", el("ins", {}, shown(result.answer)));
-    for (const button of sentence.querySelectorAll("button")) button.replaceWith(button.textContent);
-    if (!found) choices.replaceChildren();
-  };
-}
-
-function explain(page, item, given, result, feedback) {
-  const last = !result.item;
-  const wrong = item.game === "mistake" ? item.trap : given;
-  const next = el("button", {
-    type: "button", class: "primary",
-    onclick() {
-      stopSpeaking();
-      if (last) showResult(page, result.summary);
-      else ask(page, result);
-    },
+function explain(page, item, result, feedback, given) {
+  const last = !result.item, isFine = item.game === "judge" && !result.right && result.marked.length === 1;
+  const next = button("primary", () => {
+    stopSpeaking();
+    if (last) showResult(page, result.summary);
+    else ask(page, result);
   }, last ? "See my result" : "Next");
   feedback.classList.add(result.right ? "right" : "wrong");
   fill(feedback,
-    el("p", {}, el("strong", {}, result.right ? PRAISE[Math.floor(Math.random() * PRAISE.length)] : "Not quite."), " ", result.why),
-    el("div", { class: "row" }, next,
-      el("button", { type: "button", class: "small", onclick: () => speak(result.sentence, state.settings) }, icon("sound"), "Listen"),
-      wrong && wrong !== result.answer ? el("button", { type: "button", class: "small", onclick: () => askLumen(result, wrong) }, icon("chat"), "Ask Lumen why") : null),
-    el("details", {}, el("summary", {}, `The rule: ${result.topic}`), el("div", { class: "play-rule" }, rule(result.rule))));
+    el("p", {}, el("strong", {}, result.right ? PRAISE[Math.floor(Math.random() * PRAISE.length)] : isFine ? "This sentence is right." : given ? "Not quite." : "No problem."), " ", result.why),
+    el("div", { class: "row" }, next, listen(result.sentence, "Listen"),
+      result.right ? null : button("small", () => askLumen(item, result), icon("chat"), "Ask Lumen why")),
+    el("details", {}, el("summary", {}, `The rule: ${result.topic}`), rule(result.rule)));
   next.focus({ preventScroll: true });
   feedback.scrollIntoView({ block: "nearest" });
 }
 
 // Puts a question in the message box of the chat. The user sends it, or changes it first
-function askLumen({ sentence, answer, why }, wrong) {
-  const box = $("#message"), say = (word) => (word === "-" ? "nothing" : `“${word}”`);
-  box.value = `Why is it ${say(answer)} and not ${say(wrong)} in this sentence? ${sentence}\nThe quiz says: ${why}\nPlease explain it in other words, and give me two more examples.`;
+function askLumen(item, { marked: parts, sentence, why }) {
+  const box = $("#message"), [bad, good] = ["removed", "added"].map((name) => parts.find(([kind]) => kind === name)?.[1]);
+  const question = item.game === "order" ? (bad ? `Why is this the right word order: “${sentence}” and not “${bad}”?` : `Can you explain the word order in this sentence? ${sentence}`)
+    : good && bad ? `Why is it “${good}” and not “${bad}” in this sentence? ${sentence}`
+      : good ? `Why do I need “${good}” in this sentence? ${sentence}`
+        : bad ? `Why is there no “${bad}” in this sentence? ${sentence}` : `Why is this sentence right? ${sentence}`;
+  box.value = `${question}\nThe quiz says: ${why}\nPlease explain it in other words, and give me two more examples.`;
   addEventListener("hashchange", () => box.dispatchEvent(new Event("input")), { once: true });      // now the box can grow
   location.hash = "chat";
 }
 
 // ---- the end of a round ----
 
-const missed = (items) => el("ul", { class: "play-missed" }, items.map((item) => el("li", {},
-  el("p", {}, item.before, item.given ? [el("del", {}, shown(item.given)), " "] : null, el("ins", {}, shown(item.answer)), item.after,
-    " ", el("button", { type: "button", class: "small", "aria-label": "Listen to the right sentence", onclick: () => speak(item.sentence, state.settings) }, icon("sound"))),
-  el("p", { class: "soft" }, item.why))));
-
 async function showResult(page, summary) {
   const data = await get("/api/play").catch((error) => error);
   if (data instanceof Error) return showProblem(page, data);
   $("#quiz-badge").hidden = data.today.finished;
-  const { kind, score, total, level: mine } = summary;
-  const steps = data.path.flatMap((one) => one.steps);
-  const nextStep = steps.find((step) => step.id === data.now), thisStep = steps.find((step) => step.id === summary.step);
-  const share = score / total, one = summary.missed.length === 1;
+  const { kind, name, score, results, missed, level: mine, progress } = summary;
+  const total = results.length, share = score / total;
   const names = Object.keys(LEVELS), above = names.indexOf(mine.name) - names.indexOf(mine.chat);     // is the quiz level above the level of the chat?
-  let title, text, buttons;
+  const again = () => play(page, kind, name), text = [];
+  let title = share === 1 ? "Perfect!" : share >= 0.8 ? "Very good!" : share >= 0.6 ? "Well done!" : share >= 0.4 ? "Good work!" : "That was hard.";
+  let main = null;
 
   if (kind === "check") {
     title = `Your level is ${mine.name}`;
-    text = [LEVELS[mine.name][1], "The questions start here. They get harder when you are ready."];
-    buttons = [el("button", { type: "button", class: "play-start", onclick: () => drawQuiz(page) }, "Go to today's quiz")];
-  } else if (kind === "step") {
-    title = ["Not yet", "You did it!", "Very good!", "Perfect!"][summary.stars];
-    text = [`${score} of ${total} right.`, summary.stars ? null : "Read the rule once more, and try again. You need 5 right answers for a star."];
-    const again = el("button", { type: "button", class: summary.stars && nextStep ? "" : "play-start", onclick: () => showRule(page, thisStep) }, "Play it again");
-    buttons = [summary.stars && nextStep ? el("button", { type: "button", class: "play-start", onclick: () => showRule(page, nextStep) }, `Next step: ${nextStep.title}`) : null, again];
+    text.push(LEVELS[mine.name][1], "The questions start here. They get harder when you are ready.");
+    main = data.today.finished ? null : button("play-start", () => play(page, "daily"), "Start today's quiz");
   } else {
-    title = `${score} of ${total} right`;
-    text = [share >= 0.9 ? "Excellent!" : share >= 0.7 ? "Well done!" : share >= 0.5 ? "Good work. You learn from every mistake."
-      : "That was hard today. The next questions will be a little easier."];
-    buttons = [nextStep ? el("button", { type: "button", class: "play-start", onclick: () => showRule(page, nextStep) }, `Play on: ${nextStep.title}`) : null];
+    if (kind === "mistakes") {
+      text.push(data.mistakes ? `${data.mistakes === 1 ? "1 mistake is" : `${data.mistakes} mistakes are`} left.` : "You have no mistakes left.");
+    } else if (share < 0.6) text.push("You learn from every mistake. Read the reasons below, and then try them again.");
+    if (summary.first_today) text.push(summary.streak > 1 ? `That is ${summary.streak} days in a row!` : "Come back tomorrow for 2 days in a row.");
+    if (kind === "topic" || kind === "step") main = button("play-start", again, "8 more questions");
+    if (kind === "order") main = button("play-start", again, "8 more sentences");
+    if (data.mistakes && (missed.length || kind === "mistakes")) {
+      const practise = button(main ? "" : "play-start", () => play(page, "mistakes"), kind === "mistakes" ? "Try them again" : "Practise my mistakes");
+      main = main ? [main, practise] : practise;
+    }
   }
   if (summary.change > 0) text.push(`Your level went up. You are now at ${mine.name}!`);
   if (summary.change < 0) text.push(`You get questions for ${mine.name} now, so you can build up again.`);
 
-  view(page, titleOf(kind, thisStep), "",
-    el("section", { class: "play-board" },
-      el("div", {}, kind === "step" ? stars(summary.stars, "big") : null, el("h2", { tabindex: "-1" }, title), text.filter(Boolean).map((line) => el("p", {}, line)),
-        el("div", { class: "row" }, buttons)),
-      calendar(data.today.date, data.days, summary.streak, summary.first_today)),
+  view(page, summary.title, null,
+    el("section", { class: "play-today result" },
+      kind === "check" ? null : el("p", { class: "play-score" }, el("strong", {}, String(score)), ` of ${total} right`),
+      steps(results), el("h2", { tabindex: "-1" }, title), text.map((line) => el("p", {}, line)),
+      progress?.after ? el("div", { class: "play-grows" }, el("p", {}, progress.title, el("strong", {}, progress.after > progress.before ? `${progress.before}% → ${progress.after}%` : `${progress.after}%`)),
+        bar(progress.after, progress.before)) : null,
+      el("div", { class: "row" }, main, button("", () => drawQuiz(page), "Back to the quiz page"))),
     (kind === "check" ? above : summary.change * above > 0) ? chatLevel(mine) : null,
-    summary.missed.length ? el("section", { class: "play-list" }, el("h2", {}, one ? "Your mistake" : "Your mistakes"), missed(summary.missed),
-      kind === "daily" ? el("p", { class: "soft" }, one ? "This question comes back on another day." : "These questions come back on another day.") : null) : null,
-    el("p", {}, el("button", { type: "button", onclick: () => drawQuiz(page) }, "Back to the quiz page")));
+    missed.length ? el("section", { class: "play-list" }, el("h2", {}, missed.length === 1 ? "Look at this again" : "Look at these again"),
+      el("ul", {}, missed.map((item) => el("li", {}, el("p", {}, marked(item.marked), " ", listen(item.sentence)), el("p", { class: "soft" }, item.why))))) : null);
   $("h2", page).focus({ preventScroll: true });
 }
 
 // The level of the chat is its own setting. Lumen only changes it when the user says so
 function chatLevel(mine) {
   const box = el("div", { class: "play-note" }, el("p", {}, `In the chat, Lumen speaks English for ${mine.chat}.`),
-    el("button", {
-      type: "button", class: "small",
-      async onclick() {
-        const saved = await put("/api/settings", { level: mine.name }).catch((error) => error);
-        if (!(saved instanceof Error)) state.settings = saved;
-        fill(box, el("p", {}, saved instanceof Error ? saved.message : `Done. Lumen speaks English for ${mine.name} in the chat now.`));
-      },
+    button("small", async () => {
+      const saved = await put("/api/settings", { level: mine.name }).catch((error) => error);
+      if (!(saved instanceof Error)) state.settings = saved;
+      fill(box, el("p", {}, saved instanceof Error ? saved.message : `Done. Lumen speaks English for ${mine.name} in the chat now.`));
     }, `Use ${mine.name} in the chat too`));
   return box;
 }
