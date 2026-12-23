@@ -83,11 +83,11 @@ async def stream_text(messages, *, temperature=0.6, max_tokens=500):
         yield piece
 
 
-async def ask_json(messages, schema, *, max_tokens=400):
+async def ask_json(messages, schema, *, max_tokens=400, temperature=0):
     """Ask for an answer that follows a JSON schema. Tries again once if it was cut off."""
     for limit in (max_tokens, max_tokens * 2):
         text = "".join([piece async for piece in _chat(
-            messages, temperature=0, max_tokens=limit, schema=schema)])
+            messages, temperature=temperature, max_tokens=limit, schema=schema)])
         try:
             return json.loads(text)
         except json.JSONDecodeError:

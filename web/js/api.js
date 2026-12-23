@@ -3,6 +3,7 @@
 export class Problem extends Error {}
 
 const OFFLINE = "Lumen is not running. Start it again, then reload this page.";
+const OLD = "Lumen has an update. Close the black Lumen window, start Lumen again, then reload this page.";      // the page is newer than the server
 
 async function call(method, path, body, options = {}) {
   let response;
@@ -19,7 +20,7 @@ async function call(method, path, body, options = {}) {
   }
   if (response.ok) return response;
   const reply = await response.json().catch(() => ({}));
-  throw new Problem(reply.error || "Something went wrong. Please try again.");
+  throw new Problem(reply.error || ([404, 405].includes(response.status) ? OLD : "Something went wrong. Please try again."));
 }
 
 const json = async (...args) => (await call(...args)).json();

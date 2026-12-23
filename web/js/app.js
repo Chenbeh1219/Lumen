@@ -1,15 +1,17 @@
 // Starts the page and switches between its parts.
 import { get } from "./api.js";
+import { drawCards } from "./cards.js";
 import { drawList, show as showTalk, startNew } from "./chat.js";
 import { drawCoach } from "./coach.js";
 import { drawDictionary } from "./dictionary.js";
 import { $ } from "./dom.js";
+import { drawQuiz, drawQuizBadge } from "./quiz.js";
 import { drawSettings, loadSettings } from "./settings.js";
 import { on, state } from "./state.js";
 import { drawWords } from "./words.js";
 import { drawWriting } from "./writing.js";
 
-const PAGES = ["chat", "speak", "write", "dictionary", "words", "settings"];
+const PAGES = ["chat", "speak", "write", "quiz", "dictionary", "cards", "words", "settings"];
 let quizNext = false;
 
 function go() {
@@ -23,7 +25,9 @@ function go() {
   const page = $(`[data-view="${state.page}"]`);
   showTalk();                                  // also stops the voice when leaving a talk
   if (state.page === "write") drawWriting(page);
+  if (state.page === "quiz") drawQuiz(page);
   if (state.page === "dictionary") drawDictionary(page);
+  if (state.page === "cards") drawCards(page);
   if (state.page === "words") drawWords(page, quizNext);
   if (state.page === "settings") drawSettings(page);
   quizNext = false;
@@ -74,5 +78,6 @@ loadSettings().catch(() => {}).finally(() => {
   go();
   drawList();
   drawCoach();
+  drawQuizBadge();
   watchStatus();
 });

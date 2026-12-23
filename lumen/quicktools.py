@@ -1,4 +1,4 @@
-"""Exact answers for the time, the date and simple maths. No AI, so no mistakes."""
+"""Exact answers for the time, the date and maths. No AI, so no mistakes."""
 import ast
 import operator
 import re
@@ -18,13 +18,13 @@ WORDS = (("multiplied by", "*"), ("divided by", "/"), ("to the power of", "**"),
          ("minus", "-"), ("times", "*"), ("×", "*"), ("÷", "/"), ("−", "-"), ("^", "**"))
 
 
-def _evaluate(node):
+def evaluate(node):
     if isinstance(node, ast.Constant) and type(node.value) in (int, float):
         return node.value
     if isinstance(node, ast.UnaryOp):
-        return OPERATIONS[type(node.op)](_evaluate(node.operand))
+        return OPERATIONS[type(node.op)](evaluate(node.operand))
     if isinstance(node, ast.BinOp):
-        left, right = _evaluate(node.left), _evaluate(node.right)
+        left, right = evaluate(node.left), evaluate(node.right)
         if isinstance(node.op, ast.Pow) and (abs(left) > 1e6 or abs(right) > 100):
             raise ValueError("too large")
         return OPERATIONS[type(node.op)](left, right)
@@ -46,7 +46,7 @@ def _maths(text):
     if re.fullmatch(r"\d{1,4}[-/]\d{1,2}[-/]\d{1,4}", sum_.replace(" ", "")):
         return None                                     # that is a date, such as 22/12/2026
     try:
-        result = _evaluate(ast.parse(sum_, mode="eval").body)
+        result = evaluate(ast.parse(sum_, mode="eval").body)
     except ZeroDivisionError:
         return "You can't divide by zero."
     except (SyntaxError, ValueError, KeyError, OverflowError, TypeError):

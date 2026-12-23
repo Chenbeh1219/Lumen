@@ -23,6 +23,12 @@ def tidy(text):
     return " ".join(text.split()).strip(" .,!?;:\"“”()")
 
 
+def clean_sound(sound):
+    """The pronunciation without the old typing marks in the data: "i^ˈzæktli" is "igˈzæktli", and ".infəˈmeiʃən" is "ˌinfəˈmeiʃən"."""
+    sound = re.sub(r"\\+ː?", "əː", sound).replace("^", "g").replace("є", "ɛ").replace("ε", "ɛ").replace(". ", ", ").replace("ˌˈ", ", ˈ")
+    return sound.replace(".", "ˌ") if "ˈ" in sound else sound
+
+
 def _one_change(word):
     """Every spelling that is one typing mistake away."""
     parts = [(word[:i], word[i:]) for i in range(len(word) + 1)]
@@ -88,7 +94,7 @@ class Dictionary:
         forms = corrected(row["key"], [{"name": FORM_NAMES[code], "word": form} for code, form in codes if code in FORM_NAMES])
         base = next((form for code, form in codes if code == "0" and form.lower() != row["key"]), None)
         kinds = next((form for code, form in codes if code == "1"), "")
-        entry = {"word": row["word"], "sound": row["sound"], "chinese": self._chinese(row["chinese"]),
+        entry = {"word": row["word"], "sound": clean_sound(row["sound"]), "chinese": self._chinese(row["chinese"]),
                  "senses": json.loads(row["senses"]), "forms": forms, "base": None,
                  "sentences": self._sentences(row["key"])}
         if text.strip() == row["key"] and any("as" not in sense for sense in entry["senses"]):

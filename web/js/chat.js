@@ -1,5 +1,5 @@
 // The Chat and Speak pages.
-import { get, post, remove, stream, Problem } from "./api.js";
+import { get, post, put, remove, stream, Problem } from "./api.js";
 import { $, el, fill, icon, marked, richText } from "./dom.js";
 import { state, on, tell } from "./state.js";
 import { Recorder, speak, stopSpeaking } from "./voice.js";
@@ -7,11 +7,13 @@ import { Recorder, speak, stopSpeaking } from "./voice.js";
 const messages = $("#messages"), scroll = $("#scroll"), welcome = $("#welcome");
 const form = $("#composer"), box = $("#message"), sendButton = $("#send"), mic = $("#mic");
 const listening = $("#listening"), listeningText = $("#listening-text");
+const lengths = document.querySelectorAll("#length input");
 
 // Chat and Speak each keep their own open conversation
 const open = { chat: null, speak: null };
 let busy = null;               // stops the current answer
 let topics = [];
+let lengthSaved = Promise.resolve();       // the next answer waits for this, so it has the length that was just chosen
 
 const STARTERS = [
   ["Improve my speaking", "How can I speak English more fluently?"],
@@ -23,11 +25,19 @@ const STARTERS = [
 const mode = () => (state.page === "speak" ? "speak" : "chat");
 const toBottom = () => { scroll.scrollTop = scroll.scrollHeight; };
 
+// Show the newest text. A long answer stops moving when its beginning is at the top, so the user can read it from there
+function toNewest() {
+  const question = [...messages.querySelectorAll(".you")].at(-1), answer = question?.nextElementSibling;
+  if (!answer) return toBottom();
+  const start = answer.getBoundingClientRect().top - scroll.getBoundingClientRect().top + scroll.scrollTop;
+  scroll.scrollTop = Math.min(scroll.scrollHeight - scroll.clientHeight, start - Math.min(question.offsetHeight + 28, 120));
+}
+
 // Change the conversation, and follow it only if the user has not scrolled up to read something
 function follow(change) {
   const nearEnd = scroll.scrollHeight - scroll.scrollTop - scroll.clientHeight < 120;
   change();
-  if (nearEnd) toBottom();
+  if (nearEnd) toNewest();
 }
 
 // ---- showing messages ----
@@ -152,13 +162,14 @@ export async function send(text, again = null) {
   };
 
   try {
+    await lengthSaved;
     await stream("/api/chat", { message: text, chat_id: open[place]?.id }, (event) => {
       if (event.type === "start") {
         if (!open[place]) open[place] = { id: event.chat_id, title: event.title };
         tell("chats");
       } else if (event.type === "goal") {
         goal = event.text;
-        waiting.firstChild.textContent = "Writing";
+        waiting.firstChild.textContent = event.next || "Writing";
       } else if (event.type === "token") {
         written += event.text;
         if (!drawing) { drawing = true; requestAnimationFrame(draw); }
@@ -190,8 +201,8 @@ export async function send(text, again = null) {
         el("button", { type: "button", class: "small", onclick: () => { box.remove(); send(text, mine); } }, "Try again"));
       waiting.replaceWith(box);
       tell("status");
+      toNewest();
     }
-    toBottom();
   } finally {
     if (busy === controller) setBusy(null);
   }
@@ -214,6 +225,17 @@ box.addEventListener("keydown", (event) => {
 });
 const grow = () => { box.style.height = "auto"; box.style.height = `${box.scrollHeight + 2}px`; };
 box.addEventListener("input", grow);
+
+// ---- how long the answers are ----
+
+const showLength = () => { for (const input of lengths) input.checked = input.value === state.settings.answer_length; };
+for (const input of lengths) {
+  input.addEventListener("change", () => {
+    lengthSaved = put("/api/settings", { answer_length: input.value })
+      .then((settings) => { state.settings = settings; }, () => tell("status"))
+      .finally(showLength);
+  });
+}
 
 // ---- speaking to Lumen ----
 
@@ -324,6 +346,7 @@ export async function show() {
   $("#talk-title").textContent = place === "speak" ? "Speak" : "Chat";
   $("#leave-talk").hidden = true;
   form.hidden = place === "speak" && !current;
+  showLength();
   box.placeholder = place === "speak" ? "Click the microphone, or type your answer" : "Ask anything, or “open YouTube”";
   if (current) {
     try {

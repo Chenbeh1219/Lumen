@@ -1,0 +1,713 @@
+# The words on the cards of the Cards page. The explanations and examples were written for Lumen.
+#
+#   word | part | English meaning | example sentence | Chinese meaning | example in Chinese
+#
+# You can add your own words. Put them under the right heading: A2, B1, B2, C1 or IELTS.
+
+== A2 ==
+advice | noun | words that tell someone what they should do | My teacher gave me good advice about the exam. | 建议；忠告 | 老师给了我关于考试的好建议。
+arrive | verb | to get to a place | The bus arrives at eight o'clock. | 到达 | 公交车八点到。
+believe | verb | to think that something is true | I believe your story. | 相信 | 我相信你说的事。
+borrow | verb | to take something from someone and give it back later | Can I borrow your pen for a minute? | 借（入） | 我可以借你的笔用一下吗？
+bridge | noun | something that people build over a river or road, so they can cross it | We walked over the bridge to the other side of the river. | 桥 | 我们走过桥，到了河的对岸。
+careful | adjective | thinking about what you do, so nothing bad happens | Be careful, the plate is very hot. | 小心的 | 小心，盘子很烫。
+carry | verb | to hold something and take it somewhere | He carried the heavy box up the stairs. | 搬；携带 | 他把重箱子搬上了楼。
+cheap | adjective | not costing much money | This shirt was cheap, only ten ringgit. | 便宜的 | 这件衬衫很便宜，只要十令吉。
+choose | verb | to decide which thing you want | You can choose any cake you like. | 选择 | 你喜欢哪块蛋糕都可以选。
+climb | verb | to go up something, often with your hands and feet | The children like to climb that tree. | 爬 | 孩子们喜欢爬那棵树。
+comfortable | adjective | soft and nice to sit on, lie on or wear | These shoes are so comfortable that I wear them every day. | 舒适的 | 这双鞋很舒服，我每天都穿。
+corner | noun | the place where two walls, sides or roads meet | There is a small shop on the corner of our street. | 角落；拐角 | 我们街道的拐角处有一家小店。
+crowded | adjective | full of people | The train is always crowded in the morning. | 拥挤的 | 早上的火车总是很拥挤。
+customer | noun | a person who buys something in a shop | The customer asked for a bigger size. | 顾客 | 顾客要大一号的。
+dangerous | adjective | able to hurt you | It is dangerous to swim here, because the water is deep. | 危险的 | 在这里游泳很危险，因为水很深。
+decide | verb | to think about something and make a choice | I can't decide what to eat. | 决定 | 我决定不了吃什么。
+delicious | adjective | having a very good taste | Your mother's soup is delicious. | 美味的 | 你妈妈做的汤很好喝。
+describe | verb | to say what someone or something is like | Can you describe the man you saw? | 描述 | 你能描述一下你看到的那个人吗？
+difficult | adjective | not easy to do or understand | The last question was too difficult for me. | 困难的 | 最后一题对我来说太难了。
+dream | noun | the pictures and stories in your head when you sleep | I had a strange dream about a talking cat. | 梦 | 我做了一个奇怪的梦，梦见一只会说话的猫。
+empty | adjective | with nothing inside | The box was empty, so he threw it away. | 空的 | 盒子是空的，所以他把它扔了。
+enjoy | verb | to like doing something | We enjoyed the party very much. | 享受；喜欢 | 我们在聚会上玩得很开心。
+enough | adverb | as much as you need | You are old enough to travel alone. | 足够 | 你已经够大了，可以独自旅行。
+exciting | adjective | making you feel very happy and full of energy | It was an exciting game, and our team won. | 令人兴奋的 | 那场比赛很刺激，而且我们队赢了。
+explain | verb | to make something easy to understand | The teacher explained the rule again. | 解释 | 老师又解释了一遍规则。
+famous | adjective | known by many people | Paris is famous for the Eiffel Tower. | 著名的 | 巴黎以埃菲尔铁塔闻名。
+favourite | adjective | liked more than all the others | Blue is my favourite colour. | 最喜欢的 | 蓝色是我最喜欢的颜色。
+fix | verb | to make something broken work again | My father fixed the old radio. | 修理 | 我爸爸修好了那台旧收音机。
+follow | verb | to go behind someone | The dog followed me home. | 跟随 | 那只狗跟着我回家了。
+foreign | adjective | from another country | She can speak two foreign languages. | 外国的 | 她会说两门外语。
+forget | verb | to not remember something | Don't forget your umbrella. | 忘记 | 别忘了带伞。
+friendly | adjective | kind and nice to other people | Our new neighbours are very friendly. | 友好的 | 我们的新邻居很友好。
+gift | noun | something that you give to someone, for example on their birthday | This book is a gift from my aunt. | 礼物 | 这本书是我阿姨送的礼物。
+guess | verb | to give an answer when you are not sure | Can you guess how old I am? | 猜 | 你能猜出我几岁吗？
+guest | noun | a person who visits your home or stays in a hotel | We have three guests for dinner tonight. | 客人 | 今晚有三位客人来吃饭。
+healthy | adjective | strong and not ill | She runs every day to stay healthy. | 健康的 | 她每天跑步来保持健康。
+heavy | adjective | hard to lift, because it weighs a lot | This bag is too heavy for me. | 重的 | 这个包对我来说太重了。
+hobby | noun | something you like to do in your free time | His hobby is taking photos of birds. | 爱好 | 他的爱好是拍鸟。
+hurry | verb | to move or do something quickly, because there is little time | We must hurry, or we will miss the bus. | 赶快 | 我们得快点，不然就赶不上公交车了。
+improve | verb | to become better, or to make something better | I read every day to improve my English. | 提高；改善 | 我每天阅读来提高英语。
+invite | verb | to ask someone to come to your home or a party | They invited all their friends to the wedding. | 邀请 | 他们邀请了所有朋友参加婚礼。
+island | noun | land with water all around it | We took a boat to a small island. | 岛 | 我们坐船去了一座小岛。
+journey | noun | a trip from one place to another | The journey to my grandmother's village takes five hours. | 旅程 | 去我奶奶的村子要五个小时。
+lend | verb | to give something to someone who will give it back later | Could you lend me your ruler? | 借（出） | 你能把尺子借给我吗？
+lonely | adjective | sad because you are not with other people | He felt lonely in the new city. | 孤独的 | 他在新城市里感到孤独。
+lucky | adjective | having good things happen to you by chance | You are lucky to live near the sea. | 幸运的 | 你住在海边，真幸运。
+message | noun | words that you send to someone | She sent me a message to say she was late. | 信息；消息 | 她发信息给我，说她迟到了。
+mistake | noun | something that is not right | There is a spelling mistake in this word. | 错误 | 这个单词有一个拼写错误。
+neighbour | noun | a person who lives next to you or near you | Our neighbour looks after our cat when we travel. | 邻居 | 我们旅行时，邻居帮我们照顾猫。
+noisy | adjective | making a lot of sound | The street is noisy at night. | 吵闹的 | 这条街晚上很吵。
+practise | verb | to do something again and again to get better at it | She practises the piano every evening. | 练习 | 她每天晚上练习钢琴。
+prepare | verb | to get ready for something | I need to prepare for tomorrow's test. | 准备 | 我需要为明天的考试做准备。
+promise | verb | to say that you will really do something | He promised to call me every week. | 承诺；答应 | 他答应每周给我打电话。
+proud | adjective | very pleased about something that you or your family did | Her parents are proud of her good results. | 自豪的 | 父母为她的好成绩感到自豪。
+quiet | adjective | with very little sound | Please be quiet, the baby is sleeping. | 安静的 | 请安静，宝宝在睡觉。
+receive | verb | to get something that someone gives or sends to you | I received your letter this morning. | 收到 | 我今天早上收到了你的信。
+relax | verb | to rest and stop worrying | I like to relax with a book after school. | 放松 | 放学后我喜欢看书放松。
+remember | verb | to keep something in your mind | Do you remember the name of that film? | 记得 | 你记得那部电影的名字吗？
+repeat | verb | to say or do something again | Could you repeat the question, please? | 重复 | 请您再重复一遍问题，好吗？
+secret | noun | something that you do not tell other people | Don't tell anyone. It is a secret. | 秘密 | 别告诉任何人，这是秘密。
+share | verb | to give a part of something to another person | We shared the pizza with our friends. | 分享 | 我们和朋友分享了披萨。
+shout | verb | to say something very loudly | You don't have to shout. I can hear you. | 喊叫 | 你不用喊，我听得见。
+smell | noun | what you notice with your nose | I love the smell of fresh bread. | 气味 | 我喜欢新鲜面包的味道。
+spend | verb | to use money or time | He spends too much money on games. | 花费 | 他在游戏上花太多钱了。
+strange | adjective | not usual, and a little surprising | I heard a strange noise in the kitchen. | 奇怪的 | 我听到厨房里有奇怪的声音。
+suddenly | adverb | quickly, when nobody expects it | Suddenly, all the lights went out. | 突然 | 突然，所有的灯都灭了。
+surprise | noun | something that you did not expect | The party was a surprise for my brother. | 惊喜；意外 | 这个聚会是给我弟弟的惊喜。
+tidy | adjective | with everything in the right place | Her desk is always tidy. | 整洁的 | 她的书桌总是很整洁。
+together | adverb | with each other | We walk to school together. | 一起 | 我们一起走路上学。
+traffic | noun | all the cars and buses on a road | There was a lot of traffic, so we were late. | 交通（车流） | 路上车很多，所以我们迟到了。
+useful | adjective | helping you to do something | This app is useful for learning new words. | 有用的 | 这个应用对学新单词很有用。
+visitor | noun | a person who comes to see a place or someone | The museum has many visitors on Sundays. | 访客；游客 | 星期天博物馆有很多参观者。
+weather | noun | the sun, rain, wind and so on at one time | The weather was bad, so we stayed at home. | 天气 | 天气不好，所以我们待在家里。
+wonderful | adjective | very, very good | We had a wonderful holiday in Thailand. | 极好的 | 我们在泰国度过了一个美好的假期。
+worry | verb | to feel that something bad may happen | Don't worry. Everything will be fine. | 担心 | 别担心，一切都会好的。
+
+== B1 ==
+ability | noun | the skill or power to do something | She has the ability to learn languages quickly. | 能力 | 她有快速学会语言的能力。
+accept | verb | to say yes to something that someone offers | He accepted the job and starts on Monday. | 接受 | 他接受了那份工作，星期一开始上班。
+achieve | verb | to reach a goal by working hard | You can achieve a lot if you practise every day. | 达到；实现 | 如果你每天练习，就能取得很大成就。
+admire | verb | to think that someone is very good and to respect them | I admire my mother, because she never gives up. | 钦佩 | 我钦佩我妈妈，因为她从不放弃。
+adventure | noun | an exciting trip or experience that may be a little dangerous | Camping in the jungle was a great adventure. | 冒险 | 在丛林里露营是一次很棒的冒险。
+afford | verb | to have enough money to buy something | We can't afford a new car this year. | 买得起；负担得起 | 我们今年买不起新车。
+allow | verb | to let someone do something | My parents allow me to stay up late on Fridays. | 允许 | 父母允许我星期五晚睡。
+ancient | adjective | very, very old, from long ago in history | We visited an ancient temple in the mountains. | 古老的 | 我们参观了山里的一座古庙。
+announce | verb | to tell many people some news | The school announced the date of the exam. | 宣布 | 学校公布了考试日期。
+annoying | adjective | making you feel a little angry | It is annoying when people talk during a film. | 令人讨厌的 | 看电影时有人说话很烦人。
+apologise | verb | to say sorry | He apologised for being late. | 道歉 | 他为迟到道了歉。
+appear | verb | to start to be seen | A rainbow appeared after the rain. | 出现 | 雨后出现了彩虹。
+apply | verb | to ask for a job or a place at a school, often by filling in a form | She applied for a job at the airport. | 申请 | 她申请了机场的工作。
+appointment | noun | a time when you have agreed to meet someone, such as a doctor | I have an appointment with the dentist at three. | 预约 | 我三点和牙医有预约。
+appreciate | verb | to be thankful for something | I really appreciate your help. | 感激；欣赏 | 我真的很感谢你的帮助。
+argue | verb | to speak angrily with someone because you do not agree | My brothers always argue about the computer. | 争吵；争论 | 我的兄弟们总是为电脑争吵。
+arrange | verb | to plan something and make it ready | We arranged a meeting for Friday morning. | 安排 | 我们安排了星期五早上的会议。
+ashamed | adjective | feeling bad about something wrong that you did | He was ashamed of his angry words. | 羞愧的 | 他为自己说的气话感到羞愧。
+attend | verb | to go to a class, meeting or event | About fifty students attended the talk. | 参加；出席 | 大约五十名学生参加了讲座。
+attitude | noun | the way you think and feel about something | She has a positive attitude to life. | 态度 | 她对生活的态度很积极。
+attract | verb | to make people or animals want to come closer | The bright flowers attract many bees. | 吸引 | 鲜艳的花吸引了很多蜜蜂。
+average | adjective | usual, not very high and not very low | The average student sleeps seven hours a night. | 平均的；一般的 | 一般学生每晚睡七个小时。
+avoid | verb | to try not to do or meet something | I avoid the main road, because it is always busy. | 避免 | 我避开主路，因为那里总是很堵。
+awake | adjective | not sleeping | I was still awake at midnight. | 醒着的 | 半夜我还醒着。
+aware | adjective | knowing about something | Are you aware of the new rule? | 知道的；意识到的 | 你知道那条新规定吗？
+balance | noun | having the right amount of different things | Try to find a balance between study and rest. | 平衡 | 试着在学习和休息之间找到平衡。
+behave | verb | to act in a certain way | The children behaved well at the restaurant. | 表现；举止 | 孩子们在餐厅里表现很好。
+blame | verb | to say that something bad happened because of someone | Don't blame me. I wasn't even there. | 责怪 | 别怪我，我根本不在那里。
+brave | adjective | not showing fear in a dangerous or difficult situation | The brave girl jumped into the water to save the dog. | 勇敢的 | 勇敢的女孩跳进水里救那只狗。
+calm | adjective | not angry, worried or excited | Stay calm and read the question again. | 冷静的 | 保持冷静，再读一遍题目。
+cancel | verb | to say that a planned event will not happen | They cancelled the match because of the rain. | 取消 | 因为下雨，他们取消了比赛。
+celebrate | verb | to do something special because it is an important day | We celebrated my birthday at the beach. | 庆祝 | 我们在海滩庆祝我的生日。
+challenge | noun | something new and difficult that tests you | Learning to drive was a big challenge for me. | 挑战 | 学开车对我来说是很大的挑战。
+collect | verb | to bring things together from different places | He collects stamps from all over the world. | 收集 | 他收集世界各地的邮票。
+compare | verb | to look at how things are the same or different | Compare the prices before you buy a phone. | 比较 | 买手机之前先比较价格。
+compete | verb | to try to win against other people | Twelve teams will compete for the cup. | 竞争；比赛 | 十二支队伍将争夺奖杯。
+complain | verb | to say that you are not happy about something | The guests complained about the cold food. | 抱怨；投诉 | 客人抱怨菜是冷的。
+confident | adjective | sure that you can do something well | I feel more confident when I speak English now. | 自信的 | 我现在说英语更自信了。
+confused | adjective | not able to understand what is happening or what to do | I was confused by all the different buttons. | 困惑的 | 那么多不同的按钮让我很困惑。
+connect | verb | to join two things together | This road connects the two villages. | 连接 | 这条路连接两个村庄。
+consider | verb | to think about something carefully before you decide | We are considering a move to a bigger house. | 考虑 | 我们正在考虑搬到更大的房子。
+contain | verb | to have something inside | This bottle contains two litres of water. | 包含；装有 | 这个瓶子装了两升水。
+convince | verb | to make someone believe something | He convinced me that the plan was safe. | 说服；使相信 | 他让我相信这个计划是安全的。
+courage | noun | the power to do something even when you are afraid | It takes courage to speak in front of many people. | 勇气 | 在很多人面前讲话需要勇气。
+create | verb | to make something new | The students created a website for their club. | 创造；创建 | 学生们为社团创建了一个网站。
+curious | adjective | wanting to know more about something | Little children are curious about everything. | 好奇的 | 小孩子对什么都好奇。
+damage | verb | to break or hurt something, so it is not as good as before | The storm damaged many roofs. | 损坏 | 暴风雨损坏了许多屋顶。
+delay | noun | the extra time you have to wait when something is late | There was a delay of two hours at the airport. | 延误 | 机场延误了两个小时。
+deliver | verb | to take something to a person's home or office | The shop delivers food until ten at night. | 递送；送货 | 这家店送餐到晚上十点。
+depend | verb | to change because of something else | The price depends on the size. | 取决于 | 价格取决于尺寸。
+deserve | verb | to have done something, so it is right that you get something | You worked hard, so you deserve a rest. | 应得；值得 | 你工作很努力，应该休息一下。
+destroy | verb | to break something so badly that it cannot be used again | The fire destroyed the whole building. | 摧毁 | 大火烧毁了整栋楼。
+disappear | verb | to go away and not be seen any more | My keys have disappeared again. | 消失 | 我的钥匙又不见了。
+disappointed | adjective | sad because something was not as good as you hoped | She was disappointed with her test result. | 失望的 | 她对考试成绩感到失望。
+discover | verb | to find or learn something for the first time | We discovered a small café behind the station. | 发现 | 我们在车站后面发现了一家小咖啡馆。
+discuss | verb | to talk about something with other people, often to decide something | Let's discuss the plan after lunch. | 讨论 | 我们午饭后讨论一下计划吧。
+disturb | verb | to stop someone from working, resting or sleeping | Please don't disturb him. He is studying. | 打扰 | 请别打扰他，他在学习。
+divide | verb | to make something into two or more parts | The teacher divided the class into four groups. | 分开；划分 | 老师把全班分成四组。
+doubt | verb | to think that something is probably not true | I doubt that he will come in this rain. | 怀疑 | 雨这么大，我怀疑他会不会来。
+earn | verb | to get money for your work | He earns a little money by washing cars. | 赚（钱） | 他靠洗车赚一点钱。
+educate | verb | to teach someone, especially at a school | The museum educates visitors about the history of the city. | 教育 | 博物馆向参观者讲解这座城市的历史。
+effort | noun | the hard work that you put into something | Learning a language takes time and effort. | 努力 | 学语言需要时间和努力。
+embarrassed | adjective | feeling shy or silly because of something that happened in front of others | I was embarrassed when I forgot her name. | 尴尬的 | 我忘了她的名字，觉得很尴尬。
+emergency | noun | a sudden dangerous situation that needs help at once | In an emergency, call this number. | 紧急情况 | 遇到紧急情况，请拨打这个号码。
+encourage | verb | to give someone hope, so they want to try | My coach encouraged me to join the race. | 鼓励 | 教练鼓励我参加比赛。
+equipment | noun | the tools and machines that you need for a job or sport | The gym has new equipment. | 设备；器材 | 健身房有新器材。
+escape | verb | to get away from a place or a danger | The bird escaped from its cage. | 逃脱 | 那只鸟从笼子里逃走了。
+examine | verb | to look at something very carefully | The doctor examined my throat. | 检查 | 医生检查了我的喉咙。
+expect | verb | to think that something will happen | I expect the bus to be late again. | 预料；期待 | 我料到公交车又会晚点。
+experience | noun | what you know and can do because you have done it before | She has five years of teaching experience. | 经验 | 她有五年的教学经验。
+fail | verb | to not pass a test, or to not do what you tried to do | He failed the driving test twice. | 失败；不及格 | 他两次没通过驾驶考试。
+familiar | adjective | easy to recognise, because you have seen or heard it before | Your face looks familiar. Have we met? | 熟悉的 | 你看起来很面熟。我们见过吗？
+focus | verb | to give all your attention to one thing | Turn off your phone and focus on your homework. | 专注；集中 | 把手机关掉，专心做作业。
+force | verb | to make someone do something that they do not want to do | Nobody can force you to eat it. | 强迫 | 没有人能强迫你吃它。
+forgive | verb | to stop being angry with someone who did something wrong | I forgave him, because he was really sorry. | 原谅 | 我原谅了他，因为他真的很后悔。
+freedom | noun | being able to do what you want | At university, students have more freedom. | 自由 | 在大学里，学生有更多自由。
+gather | verb | to come together in one place | A big crowd gathered in front of the shop. | 聚集 | 一大群人聚集在商店门前。
+generous | adjective | happy to give money, time or help to other people | It was generous of her to pay for everyone. | 慷慨的 | 她替所有人付钱，真慷慨。
+gentle | adjective | kind and soft, not rough | Be gentle with the baby. | 温柔的；轻柔的 | 对宝宝要温柔。
+goal | noun | something that you want to do or reach in the future | My goal is to speak English without fear. | 目标 | 我的目标是不害怕说英语。
+grateful | adjective | wanting to thank someone | I am grateful for everything you have done. | 感激的 | 我感谢你所做的一切。
+guarantee | verb | to promise that something will surely happen | I can't guarantee that we will win. | 保证 | 我不能保证我们会赢。
+habit | noun | something you do often, almost without thinking | Biting your nails is a bad habit. | 习惯 | 咬指甲是个坏习惯。
+handle | verb | to deal with a problem or a situation | She handled the angry customer very well. | 处理；应对 | 她把那位生气的顾客应对得很好。
+harm | verb | to hurt someone or something | Too much sun can harm your skin. | 伤害 | 晒太多太阳会伤害皮肤。
+hide | verb | to put something in a place where nobody can find it | He hid the present under the bed. | 隐藏 | 他把礼物藏在床底下。
+honest | adjective | telling the truth | To be honest, I didn't like the film. | 诚实的 | 说实话，我不喜欢那部电影。
+huge | adjective | very, very big | They live in a huge house with ten bedrooms. | 巨大的 | 他们住在一栋有十间卧室的大房子里。
+ignore | verb | to act as if you do not see or hear someone or something | I said hello, but he ignored me. | 忽视；不理睬 | 我跟他打招呼，他却不理我。
+imagine | verb | to make a picture of something in your mind | Imagine a world without the internet. | 想象 | 想象一个没有互联网的世界。
+impress | verb | to make someone think that you are very good | Her clear answers impressed the teacher. | 给…留下好印象 | 她清晰的回答给老师留下了好印象。
+include | verb | to have something as one part | The price includes breakfast. | 包括 | 价格包括早餐。
+independent | adjective | able to do things without help from others | Living alone made me more independent. | 独立的 | 独自生活让我更独立。
+injured | adjective | hurt in an accident or a fight | Two people were injured in the crash. | 受伤的 | 两人在车祸中受伤。
+inspire | verb | to give someone the wish to do something good or new | Her story inspired me to learn the guitar. | 激励；启发 | 她的故事激励我去学吉他。
+instruction | noun | words that tell you how to do something | Read the instructions before you start. | 说明；指示 | 开始之前先读说明。
+intend | verb | to plan to do something | I intend to finish this book tonight. | 打算 | 我打算今晚读完这本书。
+interrupt | verb | to stop someone while they are speaking or working | Sorry to interrupt, but there is a phone call for you. | 打断 | 抱歉打断一下，有你的电话。
+introduce | verb | to tell someone another person's name when they meet | Let me introduce my sister to you. | 介绍 | 让我把我妹妹介绍给你。
+invent | verb | to make or think of something that did not exist before | Who invented the telephone? | 发明 | 谁发明了电话？
+jealous | adjective | unhappy because someone has what you want | He was jealous of his friend's new bike. | 嫉妒的 | 他嫉妒朋友的新自行车。
+knowledge | noun | the things that you know about a subject | His knowledge of plants is amazing. | 知识 | 他的植物知识令人惊叹。
+lack | noun | not having enough of something | The plants died because of a lack of water. | 缺乏 | 这些植物因缺水而死。
+lazy | adjective | not wanting to work or move | I was too lazy to cook, so I ordered pizza. | 懒惰的 | 我懒得做饭，所以点了披萨。
+local | adjective | from the area where you are or live | You should try the local food here. | 当地的 | 你应该尝尝这里的当地美食。
+loyal | adjective | always staying a good friend, also in bad times | Dogs are loyal animals. | 忠诚的 | 狗是忠诚的动物。
+manage | verb | to be able to do something difficult | We managed to catch the last train. | 设法做到 | 我们总算赶上了末班车。
+mention | verb | to say a few words about something | She mentioned that you are looking for a job. | 提到 | 她提到你在找工作。
+mood | noun | the way you feel at one time | Dad is in a good mood today. | 心情 | 爸爸今天心情很好。
+nervous | adjective | worried and a little afraid | I am always nervous before an exam. | 紧张的 | 考试前我总是很紧张。
+notice | verb | to see or hear something and think about it | Did you notice her new glasses? | 注意到 | 你注意到她的新眼镜了吗？
+obvious | adjective | easy to see or understand | It was obvious that he was lying. | 明显的 | 他显然在说谎。
+offer | verb | to ask someone if they would like something | He offered me a cup of tea. | 主动提供 | 他问我要不要喝杯茶。
+opinion | noun | what you think about something | In my opinion, the book is better than the film. | 意见；看法 | 在我看来，书比电影好。
+opportunity | noun | a chance to do something | This trip is a great opportunity to speak English. | 机会 | 这次旅行是说英语的好机会。
+ordinary | adjective | normal, not special | It was just an ordinary day. | 普通的 | 那只是普通的一天。
+owe | verb | to have to give money back to someone | I still owe you five dollars. | 欠 | 我还欠你五块钱。
+patient | adjective | able to wait or stay calm for a long time | Good teachers are patient with slow learners. | 有耐心的 | 好老师对学得慢的人有耐心。
+perform | verb | to sing, dance or act in front of people | Our class will perform a play next week. | 表演 | 我们班下周要表演一出戏。
+permission | noun | when someone says that you may do something | You need permission to take photos here. | 许可 | 在这里拍照需要得到许可。
+persuade | verb | to make someone agree to do something by talking to them | We persuaded Dad to buy a dog. | 说服 | 我们说服爸爸买了一只狗。
+polite | adjective | speaking and acting in a nice way that shows respect | It is polite to say thank you. | 有礼貌的 | 说谢谢是有礼貌的。
+popular | adjective | liked by many people | Football is popular all over the world. | 受欢迎的 | 足球在全世界都很受欢迎。
+predict | verb | to say what will happen in the future | Nobody can predict the winner. | 预测 | 没有人能预测谁会赢。
+prefer | verb | to like one thing more than another | I prefer tea to coffee. | 更喜欢 | 比起咖啡，我更喜欢茶。
+pretend | verb | to act as if something is true when it is not | She pretended to be asleep. | 假装 | 她假装睡着了。
+prevent | verb | to stop something before it happens | Washing your hands helps to prevent illness. | 预防；防止 | 洗手有助于预防疾病。
+progress | noun | getting better or closer to a goal | You have made a lot of progress this year. | 进步 | 你今年进步很大。
+protect | verb | to keep someone or something safe | A helmet protects your head. | 保护 | 头盔能保护你的头。
+prove | verb | to show that something is true | Can you prove that this bag is yours? | 证明 | 你能证明这个包是你的吗？
+provide | verb | to give people something that they need | The hotel provides free towels. | 提供 | 酒店提供免费毛巾。
+purpose | noun | the reason why you do something | What is the purpose of your visit? | 目的 | 你来访的目的是什么？
+quality | noun | how good or bad something is | The sound quality of this phone is very good. | 质量 | 这部手机的音质很好。
+realise | verb | to suddenly know or understand something | I realised that I had left my wallet at home. | 意识到 | 我意识到把钱包落在家里了。
+recent | adjective | happening a short time ago | Here is a recent photo of my family. | 最近的 | 这是我家人的一张近照。
+recognise | verb | to know someone or something, because you have seen them before | I didn't recognise you with short hair. | 认出 | 你剪了短发，我没认出你。
+recommend | verb | to say that something is good and someone should try it | Can you recommend a good dictionary? | 推荐 | 你能推荐一本好词典吗？
+recover | verb | to become healthy again after being ill or hurt | It took her a month to recover from the operation. | 康复；恢复 | 她手术后花了一个月才康复。
+reduce | verb | to make something smaller or less | You should reduce the amount of sugar you eat. | 减少 | 你应该减少糖的摄入量。
+refuse | verb | to say no to something | He refused to answer my question. | 拒绝 | 他拒绝回答我的问题。
+regret | verb | to feel sorry about something you did or did not do | I regret buying these expensive shoes. | 后悔 | 我后悔买了这双贵鞋。
+reliable | adjective | able to be trusted to work well or do what is promised | This old car is still very reliable. | 可靠的 | 这辆旧车仍然很可靠。
+remind | verb | to help someone remember something | Please remind me to call the bank. | 提醒 | 请提醒我给银行打电话。
+replace | verb | to put a new thing or person in the place of the old one | We need to replace the broken window. | 更换；代替 | 我们需要更换破窗户。
+request | verb | to ask for something in a polite or formal way | She requested a room with a view of the sea. | 请求；要求 | 她要求一间能看到海的房间。
+rescue | verb | to save someone from danger | Firefighters rescued the cat from the roof. | 营救 | 消防员从屋顶救下了猫。
+responsible | adjective | having the job of taking care of something | Who is responsible for the keys? | 负责的 | 谁负责保管钥匙？
+reward | noun | something good that you get because you did something well | He got a reward for finding the lost dog. | 奖励；报酬 | 他因为找到走失的狗而得到奖励。
+risk | noun | the chance that something bad will happen | There is a risk of rain this afternoon. | 风险 | 今天下午有下雨的可能。
+rude | adjective | not polite | It is rude to talk with your mouth full. | 粗鲁的 | 嘴里有食物时说话很不礼貌。
+satisfied | adjective | pleased, because something is as good as you wanted | Are you satisfied with your new phone? | 满意的 | 你对新手机满意吗？
+selfish | adjective | thinking only about yourself | It was selfish of him to eat all the cake. | 自私的 | 他把蛋糕全吃了，真自私。
+sensible | adjective | making good decisions, not silly | Wear sensible shoes for the long walk. | 明智的；合理的 | 走远路要穿合适的鞋。
+sensitive | adjective | easily hurt or upset | He is sensitive about his weight. | 敏感的 | 他对自己的体重很敏感。
+separate | adjective | not joined or not together | The two boys sleep in separate rooms. | 分开的 | 两个男孩睡在不同的房间。
+similar | adjective | almost the same | Your bag is similar to mine. | 相似的 | 你的包和我的很像。
+solve | verb | to find the answer to a problem | We solved the puzzle in ten minutes. | 解决 | 我们十分钟就解开了谜题。
+spread | verb | to move to more places or more people | The news spread quickly through the school. | 传播；蔓延 | 消息很快传遍了学校。
+stubborn | adjective | not wanting to change your mind, even when you should | He is too stubborn to ask for help. | 固执的 | 他太固执了，不肯求助。
+succeed | verb | to do what you tried to do | If you keep trying, you will succeed. | 成功 | 只要不断尝试，你就会成功。
+suffer | verb | to feel pain or have something bad happen to you | My aunt suffers from bad headaches. | 遭受；患有 | 我阿姨患有严重的头痛。
+suggest | verb | to tell someone an idea that they can think about | I suggest that we take a taxi. | 建议 | 我建议我们坐出租车。
+suitable | adjective | right for a person or a situation | This film is not suitable for children. | 合适的 | 这部电影不适合儿童。
+support | verb | to help someone, often by saying that they are right | My friends supported me when I was sad. | 支持 | 我难过的时候，朋友们支持我。
+survive | verb | to stay alive after something dangerous | Only a few trees survived the fire. | 幸存 | 只有几棵树在大火中幸存。
+temporary | adjective | only for a short time | This is only a temporary job for the summer. | 暂时的 | 这只是一份暑期的临时工作。
+trust | verb | to believe that someone is honest and will not hurt you | I trust you with my secret. | 信任 | 我信任你，把秘密告诉你。
+typical | adjective | just like most others of its kind | Rice and fish is a typical lunch here. | 典型的 | 米饭和鱼是这里典型的午餐。
+upset | adjective | sad or angry because something bad happened | She was upset because nobody called her. | 难过的；心烦的 | 没有人给她打电话，她很难过。
+valuable | adjective | worth a lot of money, or very useful | Don't leave valuable things in the car. | 贵重的；有价值的 | 不要把贵重物品留在车里。
+various | adjective | many different | The shop sells various kinds of cheese. | 各种各样的 | 这家店卖各种奶酪。
+warn | verb | to tell someone about a danger or a problem | The sign warns drivers about the ice. | 警告 | 牌子提醒司机注意路上的冰。
+waste | verb | to use more of something than you need, in a bad way | Turn off the tap and don't waste water. | 浪费 | 关上水龙头，不要浪费水。
+whisper | verb | to speak very quietly | She whispered the answer in my ear. | 低声说 | 她在我耳边低声说出答案。
+wise | adjective | knowing a lot about life and making good decisions | My grandfather is a wise old man. | 有智慧的 | 我爷爷是一位有智慧的老人。
+wonder | verb | to ask yourself a question about something | I wonder where he is now. | 想知道 | 我想知道他现在在哪里。
+
+== B2 ==
+abandon | verb | to leave a person, place or thing and not come back | They had to abandon their car in the snow. | 抛弃；丢下 | 他们不得不把车丢弃在雪地里。
+absorb | verb | to take in water, heat or information | The towel absorbed all the water on the floor. | 吸收 | 毛巾把地上的水全吸干了。
+accuse | verb | to say that someone did something wrong | She accused me of taking her phone. | 指责；控告 | 她指责我拿了她的手机。
+accurate | adjective | correct in every detail | We need accurate numbers for the report. | 准确的 | 我们的报告需要准确的数字。
+adapt | verb | to change so that you fit a new situation | It took him a year to adapt to life in Canada. | 适应 | 他花了一年时间适应加拿大的生活。
+adjust | verb | to change something a little to make it better | You can adjust the height of this chair. | 调整 | 你可以调整这把椅子的高度。
+adopt | verb | to take a child into your family by law, or to start to use a new idea | They adopted a little girl from Vietnam. | 收养；采用 | 他们收养了一个来自越南的小女孩。
+ambition | noun | a strong wish to be successful or to do something great | Her ambition is to become a pilot. | 抱负；雄心 | 她的抱负是成为飞行员。
+amuse | verb | to make someone smile or laugh | The clown amused the children for an hour. | 逗乐 | 小丑逗孩子们开心了一个小时。
+anxious | adjective | very worried about what may happen | He is anxious about his first day at work. | 焦虑的 | 他为第一天上班感到焦虑。
+approve | verb | to say officially that something can happen | The boss approved my holiday. | 批准；赞成 | 老板批准了我的假期。
+artificial | adjective | made by people, not by nature | These flowers are artificial, so they need no water. | 人造的 | 这些花是人造的，所以不用浇水。
+assume | verb | to think that something is true without checking | I assumed that you had already eaten. | 假定；以为 | 我以为你已经吃过了。
+astonished | adjective | very, very surprised | We were astonished by the size of the whale. | 吃惊的 | 鲸鱼的大小令我们大吃一惊。
+attempt | verb | to try to do something difficult | She will attempt to swim across the lake. | 尝试；试图 | 她将尝试游过这个湖。
+awkward | adjective | making people feel shy or not comfortable | There was an awkward silence after his joke. | 尴尬的；笨拙的 | 他讲完笑话后，出现了尴尬的沉默。
+bargain | noun | something that costs less than it is worth | This coat was a real bargain at half the price. | 便宜货；划算的东西 | 这件外套半价买的，真划算。
+barrier | noun | something that stops people from moving forward or from understanding each other | Language can be a barrier when you travel. | 障碍 | 旅行时，语言可能成为障碍。
+betray | verb | to hurt someone who trusted you, for example by telling a secret | He betrayed his friend by telling everyone the secret. | 背叛 | 他把秘密告诉了所有人，背叛了朋友。
+boost | verb | to make something higher, stronger or better | A little praise can boost a child's confidence. | 提高；增强 | 一点表扬就能增强孩子的自信。
+bother | verb | to make someone feel worried or to give them trouble | Does the noise bother you? | 打扰；使烦恼 | 这噪音打扰你吗？
+brief | adjective | short in time or in words | We had a brief talk before the class. | 简短的 | 我们上课前简短地聊了聊。
+burden | noun | a heavy or difficult thing that you have to carry or do | He did not want to be a burden to his children. | 负担 | 他不想成为孩子们的负担。
+casual | adjective | relaxed, not formal | You can wear casual clothes at our office. | 随意的；休闲的 | 在我们办公室可以穿休闲装。
+cautious | adjective | careful, because there may be danger | Be cautious when you buy things from strangers online. | 谨慎的 | 在网上向陌生人买东西时要谨慎。
+clumsy | adjective | often dropping things or falling, because you do not move well | I am so clumsy that I broke two glasses today. | 笨手笨脚的 | 我太笨手笨脚了，今天打碎了两个杯子。
+coincidence | noun | when two things happen at the same time by chance | What a coincidence! We have the same birthday. | 巧合 | 真巧！我们的生日是同一天。
+collapse | verb | to fall down suddenly | The old bridge collapsed after the flood. | 倒塌 | 洪水过后，那座旧桥倒塌了。
+compromise | noun | an agreement where each side gets only part of what it wants | We found a compromise: one hour of games and one hour of study. | 妥协；折中 | 我们找到了折中办法：玩一小时游戏，学习一小时。
+conceal | verb | to hide something so that nobody sees it or knows it | She tried to conceal her tears. | 隐藏；掩饰 | 她努力掩饰自己的眼泪。
+concern | noun | a feeling of worry about something important | There is growing concern about the river. | 担忧；关心 | 人们对这条河越来越担忧。
+confess | verb | to say that you did something wrong | The boy confessed that he had broken the window. | 承认；坦白 | 男孩承认是他打破了窗户。
+confront | verb | to talk to someone directly about a problem, even if it is unpleasant | She confronted him about his lies. | 当面质问；面对 | 她当面质问他为什么撒谎。
+conscience | noun | the voice inside you that tells you what is right and wrong | My conscience told me to give the money back. | 良心 | 良心告诉我要把钱还回去。
+contradict | verb | to say that what someone said is not true, or to be the opposite of it | His story contradicts what the police found. | 与…矛盾；反驳 | 他的说法和警方发现的情况相矛盾。
+cope | verb | to manage a difficult situation | How do you cope with so much homework? | 应付 | 这么多作业你怎么应付？
+criticise | verb | to say what is bad about someone or something | He always criticises my cooking. | 批评 | 他总是批评我做的菜。
+cruel | adjective | making people or animals suffer, and not caring about it | It is cruel to hit an animal. | 残忍的 | 打动物是残忍的。
+deceive | verb | to make someone believe something that is not true | The advertisement deceived many people. | 欺骗 | 那则广告欺骗了很多人。
+delicate | adjective | easy to break or damage | Be careful with that delicate glass bowl. | 易碎的；精致的 | 小心那个易碎的玻璃碗。
+desperate | adjective | ready to do anything, because the situation is so bad | The desperate man shouted for help. | 绝望的；拼命的 | 那个绝望的人大声呼救。
+determined | adjective | sure that you will do something, even if it is hard | She is determined to finish the race. | 有决心的 | 她决心跑完比赛。
+devote | verb | to give most of your time or energy to something | He devoted his life to helping the poor. | 奉献；致力于 | 他把一生都奉献给帮助穷人。
+disguise | noun | clothes or other things that change how you look, so nobody knows you | The actor went shopping in disguise. | 伪装 | 那位演员乔装打扮去购物。
+dismiss | verb | to decide that an idea is not worth thinking about, or to send someone away from a job | The manager dismissed my idea in one second. | 不予考虑；解雇 | 经理一秒钟就否定了我的想法。
+distinguish | verb | to see or hear the difference between two things | It is hard to distinguish the twins from each other. | 区分 | 很难区分这对双胞胎。
+distract | verb | to take someone's attention away from what they are doing | My phone distracts me when I study. | 使分心 | 我学习时手机让我分心。
+dominate | verb | to be the strongest or most important, and control the others | One team dominated the whole match. | 支配；占主导地位 | 整场比赛都由一支队伍主导。
+dramatic | adjective | sudden, big and easy to notice | There was a dramatic change in the weather. | 巨大的；戏剧性的 | 天气发生了巨大的变化。
+eager | adjective | wanting to do something very much | The children were eager to open their presents. | 渴望的；热切的 | 孩子们迫不及待地想打开礼物。
+elegant | adjective | beautiful in a simple and stylish way | She wore an elegant black dress. | 优雅的 | 她穿了一件优雅的黑色连衣裙。
+embrace | verb | to accept a new idea or change happily, or to hold someone in your arms | Many teachers have embraced the new technology. | 欣然接受；拥抱 | 许多老师欣然接受了新技术。
+emerge | verb | to come out from a place where you could not be seen | The sun emerged from behind the clouds. | 出现；浮现 | 太阳从云后出来了。
+emphasise | verb | to show that something is very important | My teacher emphasised the need for more practice. | 强调 | 老师强调需要更多练习。
+endure | verb | to live through something painful or difficult for a long time | They endured a long and cold winter. | 忍受 | 他们熬过了漫长寒冷的冬天。
+enthusiasm | noun | a strong feeling of interest and excitement | He talks about football with great enthusiasm. | 热情 | 他谈起足球来充满热情。
+envy | verb | to wish that you had what another person has | I envy people who can sing well. | 羡慕；嫉妒 | 我羡慕唱歌好听的人。
+exaggerate | verb | to say that something is bigger, better or worse than it really is | Don't exaggerate. You waited ten minutes, not two hours! | 夸大；夸张 | 别夸张，你等了十分钟，不是两个小时！
+exhausted | adjective | very, very tired | I was exhausted after the long walk. | 筋疲力尽的 | 走了很长的路，我筋疲力尽。
+explore | verb | to travel around a place to learn about it | We explored the old town on foot. | 探索 | 我们步行探索了老城区。
+expose | verb | to show something that was hidden, or to leave something without protection | The newspaper exposed the truth. | 揭露；暴露 | 报纸揭露了真相。
+fascinating | adjective | extremely interesting | It was fascinating to watch the spider make its web. | 迷人的；极有趣的 | 看蜘蛛织网真是太有趣了。
+flatter | verb | to say nice things to someone, often because you want something | He flattered his boss to get more money. | 奉承 | 他奉承老板，想多拿点钱。
+fragile | adjective | easily broken | Old bones are fragile. | 脆弱的；易碎的 | 老年人的骨头很脆弱。
+frustrated | adjective | annoyed, because you cannot do what you want to do | I get frustrated when the internet is slow. | 沮丧的；懊恼的 | 网络很慢时我会很懊恼。
+fulfil | verb | to do what you promised, or to make a dream come true | She fulfilled her dream of seeing the Northern Lights. | 实现；履行 | 她实现了看北极光的梦想。
+furious | adjective | very, very angry | My sister was furious when I lost her camera. | 狂怒的 | 我弄丢了姐姐的相机，她非常生气。
+genuine | adjective | real, not false | Is this bag genuine leather? | 真正的；真诚的 | 这个包是真皮的吗？
+glance | verb | to look at something for a very short time | He glanced at his watch and ran to the bus stop. | 瞥一眼 | 他看了一眼手表，就跑向公交车站。
+grab | verb | to take something quickly with your hand | I grabbed my coat and left. | 抓住；抓起 | 我抓起外套就走了。
+gradually | adverb | slowly, a little at a time | My listening is gradually getting better. | 逐渐地 | 我的听力在逐渐进步。
+guilty | adjective | feeling bad because you did something wrong | I felt guilty about eating the last cake. | 内疚的；有罪的 | 我吃了最后一块蛋糕，感到内疚。
+hesitate | verb | to wait a moment before you do something, because you are not sure | Don't hesitate to call me if you need help. | 犹豫 | 需要帮忙的话，别犹豫，给我打电话。
+hostile | adjective | very unfriendly and ready to fight | The crowd became hostile when the match was stopped. | 敌对的；不友好的 | 比赛被中止后，人群变得充满敌意。
+humble | adjective | not thinking that you are better than others | He is rich and famous, but still very humble. | 谦虚的 | 他有钱又出名，但仍然很谦虚。
+humiliate | verb | to make someone feel stupid in front of others | The teacher should never humiliate a student. | 羞辱 | 老师绝不应该羞辱学生。
+illusion | noun | something that looks real but is not | The mirrors give the illusion of a bigger room. | 错觉；幻觉 | 镜子让人产生房间更大的错觉。
+imitate | verb | to do something the same way as another person | The little boy imitates everything his brother does. | 模仿 | 小男孩模仿哥哥做的每一件事。
+inevitable | adjective | certain to happen, and impossible to stop | After so many mistakes, defeat was inevitable. | 不可避免的 | 犯了这么多错误，失败是不可避免的。
+innocent | adjective | not having done anything wrong | The judge said that the man was innocent. | 无罪的；天真的 | 法官说那个人是无罪的。
+insist | verb | to say very strongly that something must happen or is true | She insisted on paying for lunch. | 坚持 | 她坚持要付午餐的钱。
+instinct | noun | what people or animals do without learning it or thinking about it | Birds build nests by instinct. | 本能；直觉 | 鸟类凭本能筑巢。
+insult | verb | to say something rude that hurts someone | He insulted me by calling me lazy. | 侮辱 | 他说我懒，侮辱了我。
+interfere | verb | to get involved in something when nobody wants you to | Please don't interfere in our family matters. | 干涉 | 请不要干涉我们的家事。
+isolated | adjective | far away from others, or feeling alone | They live on an isolated farm in the hills. | 孤立的；偏远的 | 他们住在山里一个偏远的农场。
+keen | adjective | very interested in something and wanting to do it | My brother is keen on chess. | 热衷的 | 我弟弟热衷于下棋。
+launch | verb | to start something new, such as a product, or to send a rocket into the sky | The company will launch a new phone in May. | 推出；发射 | 这家公司将在五月推出新手机。
+mature | adjective | behaving like a sensible adult | She is very mature for her age. | 成熟的 | 就她的年龄来说，她很成熟。
+mercy | noun | kindness to someone that you have the power to hurt | The king showed mercy and let them go. | 仁慈；怜悯 | 国王大发慈悲，放了他们。
+miserable | adjective | very unhappy | He was cold, wet and miserable. | 痛苦的；悲惨的 | 他又冷又湿，十分难受。
+modest | adjective | not talking much about how good you are | She is modest about her success. | 谦虚的 | 她对自己的成功很谦虚。
+motivate | verb | to make someone want to work hard or do something | A good teacher motivates her students. | 激励 | 好老师会激励学生。
+negotiate | verb | to talk with someone to reach an agreement | We negotiated a lower price for the car. | 谈判；协商 | 我们把车价谈低了。
+neglect | verb | to not give enough care or attention to someone or something | He neglected his garden, and everything died. | 忽视；疏于照顾 | 他疏于照料花园，结果所有植物都死了。
+obsessed | adjective | thinking about one thing all the time | My cousin is obsessed with K-pop. | 着迷的；痴迷的 | 我表妹痴迷于韩国流行音乐。
+occupy | verb | to fill a space or time | Books occupy most of the shelves. | 占用；占据 | 书占了大部分书架。
+offend | verb | to make someone upset by something you say or do | I am sorry. I didn't mean to offend you. | 冒犯；得罪 | 对不起，我不是有意冒犯你。
+optimistic | adjective | believing that good things will happen | Doctors are optimistic that he will walk again. | 乐观的 | 医生们乐观地认为他能重新走路。
+outstanding | adjective | much better than others | She won a prize for her outstanding work. | 杰出的 | 她因出色的工作获了奖。
+overcome | verb | to win against a problem or a fear | He overcame his fear of flying. | 克服 | 他克服了对坐飞机的恐惧。
+overwhelming | adjective | so big or strong that you do not know what to do | The amount of work was overwhelming at first. | 压倒性的；难以承受的 | 刚开始时，工作量多得让人难以承受。
+panic | verb | to suddenly be so afraid that you cannot think clearly | Don't panic. The exit is right here. | 惊慌 | 别惊慌，出口就在这里。
+passion | noun | a very strong love for something | Her passion for music started when she was five. | 热爱；激情 | 她五岁时就开始热爱音乐。
+peculiar | adjective | strange, often in a way that you do not like | This milk has a peculiar smell. | 奇怪的；古怪的 | 这牛奶有股怪味。
+permanent | adjective | staying for ever or for a very long time | The accident left a permanent mark on his arm. | 永久的 | 那场事故在他手臂上留下了永久的疤痕。
+persist | verb | to continue, even when it is difficult or others are against it | If the pain persists, see a doctor. | 持续；坚持 | 如果疼痛持续，就去看医生。
+pessimistic | adjective | thinking that bad things will happen | Don't be so pessimistic. We can still win. | 悲观的 | 别这么悲观，我们还能赢。
+praise | verb | to say that someone did something well | The coach praised the whole team. | 表扬 | 教练表扬了全队。
+precious | adjective | very valuable and important to you | These old letters are precious to me. | 珍贵的 | 这些旧信件对我来说很珍贵。
+prejudice | noun | a bad opinion about people that you do not really know | We must fight prejudice against foreigners. | 偏见 | 我们必须消除对外国人的偏见。
+privilege | noun | a special right or chance that only some people have | It was a privilege to meet the president. | 特权；荣幸 | 能见到总统是我的荣幸。
+provoke | verb | to make someone angry on purpose, or to cause a strong reaction | Don't provoke the dog. It may bite. | 激怒；挑起 | 别惹那只狗，它可能会咬人。
+pursue | verb | to try for a long time to reach a goal | She moved to London to pursue a career in fashion. | 追求 | 她搬到伦敦追求时尚事业。
+reject | verb | to not accept something or someone | The magazine rejected his story. | 拒绝；退回 | 杂志社退了他的稿。
+relief | noun | the good feeling when something bad ends or does not happen | It was a relief to hear that you are safe. | 宽慰；解脱 | 听到你平安，我松了一口气。
+reluctant | adjective | not really wanting to do something | He was reluctant to talk about his past. | 不情愿的 | 他不愿意谈自己的过去。
+remarkable | adjective | so special or unusual that people notice it | She has a remarkable memory for faces. | 非凡的；显著的 | 她对人脸有非凡的记忆力。
+reputation | noun | what people think and say about someone or something | This restaurant has a good reputation. | 名声；声誉 | 这家餐厅的口碑很好。
+resemble | verb | to look like someone or something | He resembles his grandfather. | 像；与…相似 | 他长得像他爷爷。
+resign | verb | to tell your boss that you are leaving your job | The manager resigned after the scandal. | 辞职 | 丑闻过后，经理辞职了。
+resist | verb | to stop yourself from doing something that you want to do | I can't resist chocolate. | 抵抗；忍住 | 我抵挡不住巧克力的诱惑。
+restore | verb | to make something as good as it was before | They are restoring the old theatre. | 修复；恢复 | 他们正在修复那座老剧院。
+reveal | verb | to let people know or see something that was hidden | He finally revealed his plan. | 揭示；透露 | 他终于透露了他的计划。
+revenge | noun | something bad you do to someone because they hurt you | He wanted revenge for the broken bike. | 报复 | 自行车被弄坏了，他想报复。
+ridiculous | adjective | so silly that people laugh at it | You look ridiculous in that hat! | 荒谬的；可笑的 | 你戴那顶帽子看起来真可笑！
+rumour | noun | a story that people tell each other but that may not be true | There is a rumour that the shop will close. | 谣言；传闻 | 有传闻说那家店要关门。
+sacrifice | verb | to give up something important to help someone or to reach a goal | She sacrificed her free time to look after her mother. | 牺牲 | 她牺牲空闲时间照顾母亲。
+scold | verb | to speak angrily to a child who did something wrong | Mum scolded me for coming home late. | 责骂 | 我回家晚了，妈妈责骂了我。
+sincere | adjective | really meaning what you say | Please accept my sincere thanks. | 真诚的 | 请接受我真诚的感谢。
+struggle | verb | to try very hard to do something that is difficult | Many students struggle with maths. | 努力；挣扎 | 很多学生学数学很吃力。
+superficial | adjective | looking only at the outside of things, not deep | His knowledge of history is superficial. | 肤浅的；表面的 | 他的历史知识很肤浅。
+surrender | verb | to stop fighting because you cannot win | The soldiers surrendered after three days. | 投降 | 士兵们三天后投降了。
+suspicious | adjective | feeling that someone is doing something wrong | The police became suspicious when he started to run. | 怀疑的；可疑的 | 他一跑，警察就起了疑心。
+sympathy | noun | kind feelings for someone who is sad or in trouble | We felt sympathy for the people who lost their homes. | 同情 | 我们同情那些失去家园的人。
+tempt | verb | to make someone want to do something that may not be good for them | The smell of cake tempted me to stop my diet. | 诱惑 | 蛋糕的香味诱惑我放弃节食。
+tolerate | verb | to accept something that you do not like | I can't tolerate this noise any longer. | 容忍 | 我再也忍受不了这噪音了。
+tragedy | noun | a very sad event, often with death | The plane crash was a terrible tragedy. | 悲剧；惨剧 | 那次空难是一场可怕的悲剧。
+transform | verb | to change something completely | The new owner transformed the old house. | 彻底改变 | 新主人让这栋老房子焕然一新。
+tremble | verb | to shake because you are afraid, cold or excited | Her hands trembled as she opened the letter. | 颤抖 | 她打开信时双手发抖。
+trivial | adjective | not important at all | Don't fight about such trivial things. | 琐碎的；微不足道的 | 别为这种小事吵架。
+urge | verb | to strongly advise someone to do something | Doctors urge people to stop smoking. | 敦促；力劝 | 医生们敦促人们戒烟。
+urgent | adjective | needing action right now | I have an urgent message for your mother. | 紧急的 | 我有急事要转告你妈妈。
+vague | adjective | not clear or not exact | I have only a vague memory of that day. | 模糊的 | 我对那天只有模糊的记忆。
+vanish | verb | to disappear suddenly | The thief vanished into the crowd. | 突然消失 | 小偷消失在人群中。
+vivid | adjective | so clear and bright that you can almost see it | He gave a vivid description of the storm. | 生动的；鲜艳的 | 他生动地描述了那场暴风雨。
+weird | adjective | very strange | I had a weird feeling that someone was watching me. | 怪异的 | 我有种奇怪的感觉，好像有人在看着我。
+withdraw | verb | to take money out of a bank, or to stop taking part in something | I need to withdraw some cash. | 取（款）；退出 | 我需要取些现金。
+witness | noun | a person who sees a crime or an accident | The police are looking for a witness. | 目击者；证人 | 警方正在寻找目击者。
+
+== C1 ==
+abrupt | adjective | sudden and not expected, often in an unpleasant way | The talk came to an abrupt end when the lights went out. | 突然的；唐突的 | 灯一灭，讲座就突然结束了。
+absurd | adjective | completely silly and against common sense | It is absurd to wear a winter coat in this heat. | 荒唐的 | 这么热还穿冬衣，真荒唐。
+abundant | adjective | existing in very large amounts, more than enough | Fish are abundant in this lake. | 丰富的；充裕的 | 这个湖里鱼很多。
+ambiguous | adjective | having more than one possible meaning | His answer was ambiguous, so nobody knew what he wanted. | 模棱两可的 | 他的回答模棱两可，没人知道他想要什么。
+ambivalent | adjective | having both good and bad feelings about something | She is ambivalent about moving abroad. | 矛盾的（心情） | 她对搬到国外的心情很矛盾。
+apathy | noun | having no interest in anything and not wanting to act | The biggest problem at the election was the apathy of young voters. | 冷漠；漠不关心 | 选举最大的问题是年轻选民的冷漠。
+arbitrary | adjective | decided by chance or by what someone feels like, not by a reason | The choice of the date was completely arbitrary. | 任意的；武断的 | 这个日期的选择完全是随意的。
+articulate | adjective | able to say your ideas clearly and well | She is an articulate speaker who never needs notes. | 善于表达的 | 她是位善于表达的演讲者，从不需要稿子。
+assertive | adjective | saying what you want in a strong but polite way | You need to be more assertive and ask for a better salary. | 坚定自信的 | 你需要更坚定自信，要求更高的薪水。
+astute | adjective | quick to understand a situation and use it well | An astute buyer checks the engine first. | 精明的；敏锐的 | 精明的买家会先检查发动机。
+audacious | adjective | brave enough to take surprising risks | It was an audacious plan to climb the mountain in winter. | 大胆的 | 冬天登那座山是个大胆的计划。
+benevolent | adjective | kind and wanting to help others | A benevolent old lady paid for his studies. | 仁慈的；乐善好施的 | 一位好心的老太太资助他上学。
+bewildered | adjective | very confused, so you do not know what to think | The bewildered tourists stared at the map. | 困惑不解的 | 困惑的游客们盯着地图看。
+blunt | adjective | saying exactly what you think, even if it hurts | To be blunt, your essay is boring. | 直率的；直言不讳的 | 直说吧，你的作文很无聊。
+candid | adjective | open and honest, also about difficult things | He was candid about his mistakes. | 坦率的 | 他坦率地谈了自己的错误。
+coherent | adjective | clear and well ordered, so that all parts fit together | You need a coherent argument in your essay. | 连贯的；条理清楚的 | 你的文章需要条理清楚的论证。
+compassion | noun | the wish to help people who are in pain or trouble | The nurse treated every patient with compassion. | 同情心；怜悯 | 那位护士满怀同情地对待每个病人。
+compel | verb | to make someone do something, so they have no choice | The law compels drivers to wear a seat belt. | 强迫；迫使 | 法律强制司机系安全带。
+complacent | adjective | so happy with how things are that you stop trying | We won last year, but we must not become complacent. | 自满的 | 我们去年赢了，但不能自满。
+comply | verb | to do what a rule or an order says | All restaurants must comply with the new rules. | 遵守 | 所有餐馆都必须遵守新规定。
+condemn | verb | to say very strongly that something is bad or wrong | World leaders condemned the attack. | 谴责 | 各国领导人谴责了这次袭击。
+condescending | adjective | talking to people as if they are less clever than you | I hate his condescending tone. | 居高临下的 | 我讨厌他那居高临下的语气。
+conspicuous | adjective | very easy to see, because it is different | She felt conspicuous in her bright red coat. | 显眼的 | 她穿着鲜红的外套，觉得很显眼。
+contemplate | verb | to think about something deeply for a long time | He sat by the sea and contemplated his future. | 沉思；考虑 | 他坐在海边思考自己的未来。
+contempt | noun | the feeling that someone has no value and deserves no respect | She looked at the liar with contempt. | 轻蔑 | 她轻蔑地看着那个骗子。
+cynical | adjective | believing that people only do things for themselves | He is cynical about politicians and their promises. | 愤世嫉俗的 | 他不相信政客，也不相信他们的承诺。
+daunting | adjective | so big or difficult that it makes you feel afraid | Writing a whole book is a daunting task. | 令人望而生畏的 | 写一整本书是令人望而生畏的任务。
+deliberate | adjective | done on purpose, not by accident | It was a deliberate lie, not a mistake. | 故意的 | 那是故意撒谎，不是失误。
+depict | verb | to show something in a picture or in words | The painting depicts a busy market. | 描绘 | 这幅画描绘了一个热闹的市场。
+diligent | adjective | working hard and with care | She is a diligent student who never misses a class. | 勤奋的 | 她是个勤奋的学生，从不缺课。
+discreet | adjective | careful not to let others notice or know something private | Please be discreet. Nobody else knows about it. | 谨慎的；不声张的 | 请不要声张，没有别人知道这件事。
+disdain | noun | the feeling that someone or something is not good enough for you | He looked at the cheap wine with disdain. | 鄙视；不屑 | 他不屑地看着那瓶便宜的酒。
+dubious | adjective | probably not true, honest or good | He made money in dubious ways. | 可疑的；半信半疑的 | 他用可疑的手段赚钱。
+eccentric | adjective | behaving in a strange but often funny way | Our eccentric neighbour talks to his plants. | 古怪的 | 我们那位古怪的邻居会跟植物说话。
+elaborate | adjective | having many careful details or parts | They made elaborate plans for the wedding. | 精心制作的；复杂的 | 他们为婚礼制定了周密的计划。
+eloquent | adjective | using words very well, so people listen and feel something | Her eloquent speech made people cry. | 雄辩的；有说服力的 | 她动人的演讲让人落泪。
+elusive | adjective | very hard to find, catch or remember | The tiger is an elusive animal. | 难以捉摸的；难找到的 | 老虎是一种难以见到的动物。
+embark | verb | to start something new and important | She is ready to embark on a new career. | 开始；着手 | 她准备好开始新的事业。
+empathy | noun | being able to feel what another person feels | A good doctor listens with empathy. | 同理心 | 好医生会带着同理心倾听。
+endeavour | noun | a serious try to do something new or difficult | Good luck in your new endeavour! | 努力；尝试 | 祝你在新的尝试中好运！
+enigma | noun | a person or thing that nobody can understand | After forty years of marriage, he is still an enigma to her. | 谜；难以理解的人 | 结婚四十年了，他对她来说仍是个谜。
+evoke | verb | to bring a feeling or a memory into someone's mind | This song evokes memories of my childhood. | 唤起 | 这首歌唤起了我童年的回忆。
+exemplary | adjective | so good that others should copy it | The students were praised for their exemplary behaviour. | 模范的 | 学生们因模范行为受到表扬。
+exquisite | adjective | extremely beautiful and made with great care | The museum has exquisite Chinese vases. | 精美的 | 博物馆里有精美的中国花瓶。
+fickle | adjective | changing your mind or feelings very often | Fans can be fickle: today they love you, tomorrow they don't. | 善变的 | 粉丝很善变：今天爱你，明天就不爱了。
+flaw | noun | a small mistake or weak point that makes something not perfect | There is one flaw in your plan: we have no money. | 缺陷；瑕疵 | 你的计划有一个缺陷：我们没有钱。
+fleeting | adjective | lasting only a very short time | I caught a fleeting look at the famous singer. | 短暂的 | 我匆匆看了那位著名歌手一眼。
+frugal | adjective | spending very little money and wasting nothing | My frugal grandmother never throws food away. | 节俭的 | 我节俭的奶奶从不扔掉食物。
+futile | adjective | having no chance of success, so useless | It is futile to argue with him. | 徒劳的 | 跟他争论是徒劳的。
+grim | adjective | very serious and sad, with little hope | The news from the hospital was grim. | 严峻的；令人沮丧的 | 医院传来的消息很不乐观。
+gullible | adjective | believing everything, so easy to trick | He was gullible enough to pay for a fake ticket. | 容易上当的 | 他太容易上当，竟花钱买了假票。
+haphazard | adjective | with no plan or order | The books were piled up in a haphazard way. | 杂乱无章的 | 书被杂乱无章地堆着。
+hinder | verb | to make it harder for someone to do something | Heavy rain hindered the rescue. | 阻碍 | 大雨阻碍了救援。
+hypocrite | noun | a person who tells others to be good but does not do it himself or herself | He is a hypocrite: he tells us to save water and washes his car every day. | 伪君子 | 他是个伪君子：叫我们节水，自己却天天洗车。
+immaculate | adjective | perfectly clean, without any mark | Her white shoes were immaculate. | 一尘不染的 | 她的白鞋一尘不染。
+impartial | adjective | not helping one side more than the other | A judge must be impartial. | 公正的；不偏不倚的 | 法官必须公正。
+impeccable | adjective | without any mistake, so nothing could be better | His English is impeccable. | 无可挑剔的 | 他的英语无可挑剔。
+impulsive | adjective | doing things suddenly, without thinking first | It was an impulsive decision to buy the motorbike. | 冲动的 | 买那辆摩托车是一时冲动的决定。
+indifferent | adjective | not caring about something at all | He seemed indifferent to the bad news. | 冷漠的；不在乎的 | 他对坏消息似乎毫不在乎。
+indispensable | adjective | so important that you cannot do without it | A good dictionary is indispensable for a translator. | 不可缺少的 | 好词典对译者来说不可缺少。
+infer | verb | to decide that something is true from the facts that you have | From her red eyes, I inferred that she had been crying. | 推断 | 从她红红的眼睛，我推断她哭过。
+inherent | adjective | being a natural part of something that you cannot take away | There are inherent dangers in mountain climbing. | 固有的 | 登山有其固有的危险。
+integrity | noun | being honest and always doing what you believe is right | She is a leader of great integrity. | 正直；诚信 | 她是一位非常正直的领导者。
+intricate | adjective | with many small parts or details that fit together | The watch has an intricate mechanism. | 错综复杂的；精细的 | 这只手表有精细复杂的机械结构。
+intrigue | verb | to make someone very interested, because something is strange or new | The old map intrigued the children. | 激起…的好奇心 | 那张旧地图激起了孩子们的好奇心。
+intuition | noun | a feeling that tells you something is true, without facts | My intuition told me not to trust him. | 直觉 | 直觉告诉我不要相信他。
+irony | noun | when what happens is the opposite of what you expect, in a strange or funny way | The irony is that the fire station burned down. | 讽刺；反语 | 讽刺的是，消防站被烧毁了。
+jeopardise | verb | to put something important in danger | One stupid message could jeopardise your career. | 危及 | 一条愚蠢的信息就可能危及你的事业。
+lenient | adjective | not punishing someone as strongly as you could | The teacher was lenient and gave him one more day. | 宽容的；宽大的 | 老师很宽容，多给了他一天时间。
+lethargic | adjective | having no energy and moving slowly | The hot weather made everyone lethargic. | 无精打采的 | 炎热的天气让大家都无精打采。
+linger | verb | to stay longer than necessary | The smell of coffee lingered in the room. | 逗留；萦绕 | 咖啡的香味在房间里久久不散。
+meticulous | adjective | very careful about every small detail | He keeps meticulous notes of every experiment. | 一丝不苟的 | 他对每个实验都做一丝不苟的记录。
+mundane | adjective | ordinary and a little boring | Washing the dishes is a mundane job. | 平凡的；乏味的 | 洗碗是件平凡乏味的事。
+naive | adjective | too ready to believe that people are good, because you know little about life | It was naive to give your password to a stranger. | 天真的 | 把密码告诉陌生人真是太天真了。
+nostalgia | noun | a warm but sad feeling when you think about happy times in the past | The old photos filled her with nostalgia. | 怀旧之情 | 旧照片让她充满怀旧之情。
+notorious | adjective | famous for something bad | This road is notorious for accidents. | 臭名昭著的 | 这条路因事故多而臭名昭著。
+novice | noun | a person who is new at something and still has a lot to learn | I am a complete novice at skiing. | 新手 | 我是个滑雪新手。
+nuance | noun | a very small difference in meaning, colour or feeling | A translator must understand every nuance of a sentence. | 细微差别 | 译者必须理解句子的每个细微差别。
+obnoxious | adjective | very unpleasant and rude | An obnoxious man was shouting at the waiter. | 令人讨厌的 | 一个讨厌的男人在对服务员大喊大叫。
+ominous | adjective | making you feel that something bad is going to happen | There were ominous black clouds over the sea. | 不祥的 | 海面上乌云密布，预示着不祥。
+paradox | noun | something that seems impossible because it says two opposite things, but may be true | It is a paradox that you can feel lonely in a big crowd. | 悖论；自相矛盾 | 在人群中也会感到孤独，这是个悖论。
+pragmatic | adjective | thinking about what works in real life, not only about ideas | We need a pragmatic answer, not a perfect one. | 务实的 | 我们需要务实的答案，而不是完美的答案。
+precarious | adjective | not safe or not certain, so it could go wrong at any time | The ladder was in a precarious position. | 不稳的；危险的 | 梯子放得很不稳。
+prudent | adjective | careful and wise, especially about the future | It is prudent to save some money every month. | 谨慎的；明智的 | 每月存一点钱是明智的。
+reckless | adjective | doing dangerous things without thinking about what could happen | He lost his licence because of reckless driving. | 鲁莽的 | 他因鲁莽驾驶被吊销了驾照。
+redundant | adjective | not needed, because there is already enough | The word is redundant, so you can cut it. | 多余的 | 这个词是多余的，可以删掉。
+reconcile | verb | to become friends again, or to make two different things fit together | The brothers reconciled after ten years. | 和解；使协调 | 兄弟俩十年后和解了。
+resent | verb | to feel angry about something that you think is unfair | She resents doing all the housework alone. | 怨恨；不满 | 她对独自做所有家务感到不满。
+resilient | adjective | able to become strong or happy again after a hard time | Children are often more resilient than adults. | 有韧性的；适应力强的 | 孩子往往比大人更有韧性。
+rigorous | adjective | very careful, exact and strict | New medicines go through rigorous tests. | 严格的；严谨的 | 新药要经过严格的测试。
+sceptical | adjective | not sure that something is true | I am sceptical about this miracle diet. | 怀疑的 | 我对这种神奇减肥法持怀疑态度。
+scrutinise | verb | to look at something very carefully to find mistakes | The lawyer scrutinised every line of the contract. | 仔细审查 | 律师仔细审查了合同的每一行。
+serene | adjective | very calm and peaceful | The lake is serene early in the morning. | 宁静的 | 清晨的湖面十分宁静。
+spontaneous | adjective | done suddenly because you want to, not planned | We made a spontaneous trip to the beach. | 自发的；即兴的 | 我们即兴去了一趟海滩。
+subtle | adjective | so small or quiet that it is not easy to notice | There is a subtle difference between the two colours. | 细微的；微妙的 | 这两种颜色有细微的差别。
+tedious | adjective | long, slow and boring | Copying the numbers by hand was tedious. | 冗长乏味的 | 手工抄写数字很乏味。
+tenacious | adjective | never giving up, holding on strongly | She is a tenacious player who fights for every ball. | 顽强的；坚韧的 | 她是个顽强的球员，每个球都拼。
+ubiquitous | adjective | seeming to be everywhere | Phones are ubiquitous on the train. | 无处不在的 | 火车上手机随处可见。
+unanimous | adjective | with every person agreeing | The decision was unanimous: ten votes for, none against. | 一致同意的 | 决定是一致通过的：十票赞成，零票反对。
+unprecedented | adjective | never having happened before | The storm caused unprecedented damage. | 前所未有的 | 暴风雨造成了前所未有的破坏。
+versatile | adjective | able to do many different things well | An egg is a versatile food: you can boil it, fry it or bake with it. | 多才多艺的；多用途的 | 鸡蛋用途很广：可以煮、煎或用来烘焙。
+volatile | adjective | likely to change suddenly and become dangerous | Oil prices are very volatile this year. | 不稳定的；易变的 | 今年油价很不稳定。
+wary | adjective | not trusting someone or something completely, because there may be a problem | Be wary of emails that ask for your password. | 警惕的 | 要警惕索要密码的电子邮件。
+
+== IELTS ==
+fluctuate | verb | to go up and down again and again | The price of oil fluctuated between 40 and 60 dollars. | 波动 | 油价在40到60美元之间波动。
+decline | verb | to slowly become less or worse | The number of visitors declined after 2015. | 下降；衰退 | 2015年之后，游客人数下降了。
+steady | adjective | going on slowly in the same way, without sudden changes | There was a steady rise in house prices. | 稳定的；持续的 | 房价持续稳定上涨。
+significant | adjective | large or important enough to notice | There was a significant increase in online shopping. | 显著的；重要的 | 网上购物显著增加。
+slight | adjective | very small | The chart shows a slight fall in 2010. | 轻微的 | 图表显示2010年略有下降。
+proportion | noun | how big one part is, compared with the whole | A large proportion of the students come from abroad. | 比例；部分 | 很大一部分学生来自国外。
+percentage | noun | an amount given as a part of a hundred, such as 20% | The percentage of smokers fell to 20% in 2010. | 百分比 | 2010年，吸烟者的百分比降到了20%。
+majority | noun | more than half of a group | The majority of people travel to work by car. | 大多数 | 大多数人开车上班。
+minority | noun | less than half of a group | Only a minority of families own two houses. | 少数 | 只有少数家庭拥有两套房子。
+approximately | adverb | not exactly, but close to a number | Approximately half of the energy comes from coal. | 大约 | 大约一半的能源来自煤炭。
+peak | noun | the highest point | Sales reached a peak in December. | 顶峰；最高点 | 销售额在十二月达到顶峰。
+remain | verb | to stay the same | The number remained at 200 for five years. | 保持；仍然是 | 这个数字五年来一直保持在200。
+overall | adverb | when you look at everything together | Overall, more people used the train than the bus. | 总体上 | 总体上，坐火车的人比坐公交车的多。
+trend | noun | the general way in which something is changing | There is a trend towards smaller families. | 趋势 | 现在有家庭规模变小的趋势。
+whereas | conjunction | but, used to show how two things are different | Men preferred football, whereas women preferred swimming. | 而；然而 | 男性更喜欢足球，而女性更喜欢游泳。
+respectively | adverb | in the same order as the things you have just said | Japan and Korea produced 9 and 4 million cars respectively. | 分别地 | 日本和韩国分别生产了900万辆和400万辆汽车。
+category | noun | a group of things that are alike in some way | The table shows spending in five categories. | 类别 | 这张表显示了五个类别的支出。
+exceed | verb | to be more than a number or a limit | The cost must not exceed 500 dollars. | 超过 | 费用不得超过500美元。
+double | verb | to become two times as big | The population doubled between 1960 and 2000. | 翻倍 | 1960年到2000年间，人口翻了一倍。
+figure | noun | a number, especially one in a report | The figure for 2020 was much lower. | 数字；数据 | 2020年的数字低得多。
+rapid | adjective | very fast | China has seen rapid growth in its cities. | 迅速的 | 中国的城市发展迅速。
+stable | adjective | not changing much | Prices stayed stable for ten years. | 稳定的 | 价格十年来保持稳定。
+vary | verb | to be different from each other | School hours vary from country to country. | 变化；各不相同 | 各国的上学时间各不相同。
+data | noun | facts and numbers that people collect to study | The data come from a survey of 2,000 people. | 数据 | 这些数据来自一项2000人的调查。
+survey | noun | a set of questions that you ask many people to learn what they think or do | The survey showed that most teenagers sleep too little. | 调查 | 调查显示大多数青少年睡眠不足。
+pollution | noun | dirty or dangerous things in the air, water or land | Air pollution is a serious problem in big cities. | 污染 | 空气污染是大城市的严重问题。
+emission | noun | gas that goes into the air, for example from cars | Electric buses produce no emissions on the road. | 排放（物） | 电动公交车在路上没有排放。
+climate | noun | the usual weather of a place over many years | Malaysia has a hot and wet climate. | 气候 | 马来西亚气候炎热潮湿。
+conserve | verb | to use something carefully, so it is not lost or wasted | We must conserve water in the dry season. | 保护；节约 | 旱季我们必须节约用水。
+habitat | noun | the natural home of a plant or an animal | The forest is the habitat of many rare birds. | 栖息地 | 这片森林是许多珍稀鸟类的栖息地。
+endangered | adjective | so few in number that they may soon all be gone | The tiger is an endangered animal. | 濒危的 | 老虎是濒危动物。
+extinct | adjective | no longer living anywhere on earth | Dinosaurs became extinct millions of years ago. | 灭绝的 | 恐龙在数百万年前就灭绝了。
+sustainable | adjective | able to continue for a long time without hurting nature | We need sustainable ways to produce food. | 可持续的 | 我们需要可持续的粮食生产方式。
+renewable | adjective | never used up, like the sun and the wind | Wind is a renewable source of energy. | 可再生的 | 风是可再生能源。
+fossil fuel | noun | coal, oil or gas from deep under the ground | Burning fossil fuels makes the earth warmer. | 化石燃料 | 燃烧化石燃料使地球变暖。
+recycle | verb | to use old paper, glass or plastic to make new things | We recycle all our bottles and newspapers. | 回收利用 | 我们回收所有的瓶子和报纸。
+drought | noun | a long time without rain | The drought killed most of the plants. | 干旱 | 干旱使大部分植物枯死了。
+flood | noun | a lot of water covering land that is usually dry | The flood destroyed hundreds of homes. | 洪水 | 洪水摧毁了数百座房屋。
+deforestation | noun | cutting down all the trees in a large area | Deforestation leaves many animals without a home. | 滥伐森林 | 滥伐森林使许多动物失去家园。
+ecosystem | noun | all the plants and animals in one place and how they live together | One new kind of fish can change the whole ecosystem of a lake. | 生态系统 | 一种新的鱼就能改变整个湖的生态系统。
+resource | noun | something useful that a country or a person has and can use | Water is our most important natural resource. | 资源 | 水是我们最重要的自然资源。
+species | noun | one kind of plant or animal | There are over 10,000 species of birds. | 物种 | 世界上有一万多种鸟类。
+agriculture | noun | the work of growing plants and keeping animals for food | Agriculture uses most of the country's water. | 农业 | 农业用掉了全国大部分的水。
+crop | noun | a plant that farmers grow for food, such as rice | Rice is the main crop in this area. | 庄稼；作物 | 水稻是这个地区的主要作物。
+contaminate | verb | to make something dirty or poisonous | Chemicals from the factory contaminated the river. | 污染 | 工厂的化学物质污染了河流。
+shortage | noun | when there is not enough of something | There is a shortage of doctors in small villages. | 短缺 | 小村庄缺少医生。
+disaster | noun | a terrible event that hurts many people | The earthquake was the worst disaster in fifty years. | 灾难 | 那次地震是五十年来最严重的灾难。
+toxic | adjective | containing poison | Toxic smoke came out of the burning factory. | 有毒的 | 着火的工厂冒出有毒的烟。
+landfill | noun | a place where rubbish is put under the ground | Most of our plastic ends up in a landfill. | 垃圾填埋场 | 我们的大部分塑料最终进了垃圾填埋场。
+curriculum | noun | all the subjects that students learn at a school | Cooking should be part of the school curriculum. | 课程（设置） | 烹饪应该成为学校课程的一部分。
+compulsory | adjective | that you must do, because of a rule or law | English is compulsory in all our schools. | 必修的；强制的 | 英语在我们所有学校都是必修课。
+discipline | noun | teaching people to follow rules and control themselves | Good discipline helps students to learn. | 纪律 | 良好的纪律有助于学生学习。
+literacy | noun | being able to read and write | The country has a very high level of literacy. | 识字；读写能力 | 这个国家的识字率很高。
+academic | adjective | about studying at a school or university | Her academic results are excellent. | 学业的；学术的 | 她的学业成绩非常优秀。
+assessment | noun | a careful look at how good someone or something is | The final assessment is a short talk. | 评估；考核 | 最终考核是一个简短的演讲。
+tuition | noun | teaching, or the money you pay to study | Many families cannot pay for university tuition. | 学费；教学 | 许多家庭付不起大学学费。
+qualification | noun | an exam or course that shows you can do a job | You need a teaching qualification for this job. | 资格；学历 | 这份工作需要教师资格。
+scholarship | noun | money given to a good student to pay for school | She won a scholarship to study in Japan. | 奖学金 | 她获得了去日本留学的奖学金。
+lecture | noun | a talk to a large group of students at a university | The lecture on world history starts at nine. | 讲座；大学的课 | 世界历史课九点开始。
+assignment | noun | a piece of work that a teacher gives you | We have to hand in the assignment by Friday. | 作业；任务 | 我们必须在星期五前交作业。
+vocational | adjective | teaching the skills for one kind of job | Vocational schools train cooks and mechanics. | 职业的 | 职业学校培养厨师和技工。
+theory | noun | an idea that tries to explain something | Not every scientist agrees with this theory. | 理论 | 并非每位科学家都同意这个理论。
+extracurricular | adjective | happening outside normal lessons at school | Chess is my favourite extracurricular activity. | 课外的 | 下棋是我最喜欢的课外活动。
+enrol | verb | to put your name on the list for a course or school | More than 300 students enrolled on the course. | 注册；报名 | 三百多名学生报名参加了这门课。
+obesity | noun | being so fat that it is bad for your health | Fast food is one cause of obesity in children. | 肥胖症 | 快餐是儿童肥胖的原因之一。
+nutrition | noun | the food that your body needs to grow and stay healthy | Good nutrition is important for growing children. | 营养 | 良好的营养对成长中的孩子很重要。
+epidemic | noun | an illness that spreads to many people very quickly | The flu epidemic closed all the schools. | 流行病；疫情 | 流感疫情导致所有学校停课。
+symptom | noun | a sign that you are ill | A high temperature is a symptom of flu. | 症状 | 发高烧是流感的症状。
+sedentary | adjective | sitting most of the time and moving very little | Office workers often have a sedentary lifestyle. | 久坐的 | 上班族常常过着久坐的生活。
+treatment | noun | something that doctors do to make you healthy again | The treatment lasted three months. | 治疗 | 治疗持续了三个月。
+disease | noun | an illness that people, animals or plants can have | Smoking can cause heart disease. | 疾病 | 吸烟会引起心脏病。
+immune | adjective | safe from an illness, because your body can fight it | You are immune to this illness after you have had it once. | 免疫的 | 得过一次这种病后，你就有免疫力了。
+diagnose | verb | to find out what illness someone has | The doctor diagnosed her with asthma. | 诊断 | 医生诊断她患有哮喘。
+fatigue | noun | the feeling of being extremely tired | Driver fatigue causes many accidents. | 疲劳 | 疲劳驾驶导致许多事故。
+addiction | noun | when you cannot stop doing or taking something, even if it is bad for you | Phone addiction is common among teenagers. | 上瘾 | 手机成瘾在青少年中很常见。
+hygiene | noun | keeping yourself and things around you clean, to stop illness | Good hygiene is very important in a kitchen. | 卫生 | 厨房里良好的卫生非常重要。
+life expectancy | noun | how many years people usually live | Life expectancy in Japan is more than eighty years. | 预期寿命 | 日本的预期寿命超过八十岁。
+ingredient | noun | one of the things that you use to make a dish | Mix all the ingredients in a large bowl. | 配料；成分 | 把所有配料放在大碗里拌匀。
+innovation | noun | a new idea or a new way of doing something | This innovation made phones much cheaper. | 创新 | 这项创新让手机便宜了很多。
+device | noun | a small machine or tool made for one job | This device measures how much you sleep. | 设备；装置 | 这个设备能测量你的睡眠时间。
+automation | noun | using machines or computers to do work without people | Automation has replaced many factory workers. | 自动化 | 自动化取代了许多工厂工人。
+digital | adjective | using computers and the internet | More and more people read digital books. | 数字的；数码的 | 越来越多的人看电子书。
+access | noun | the chance or the right to use or enter something | Not every village has access to clean water. | 使用权；接近的机会 | 不是每个村庄都能用上干净的水。
+privacy | noun | being able to keep your life and information to yourself | Many people worry about their privacy online. | 隐私 | 许多人担心自己的网络隐私。
+revolutionise | verb | to completely change the way something is done | The internet revolutionised the way we shop. | 彻底改变 | 互联网彻底改变了我们购物的方式。
+breakthrough | noun | an important discovery after a lot of work | Scientists made a breakthrough in cancer research. | 突破 | 科学家在癌症研究上取得了突破。
+virtual | adjective | happening on a computer, not in the real world | We took a virtual tour of the museum. | 虚拟的 | 我们虚拟参观了博物馆。
+surveillance | noun | watching people carefully, for example with cameras | The bank is under surveillance day and night. | 监视；监控 | 银行日夜都有监控。
+efficient | adjective | working well without wasting time, money or energy | The new trains are fast and efficient. | 高效的 | 新列车又快又高效。
+population | noun | all the people who live in a place | The population of the city is two million. | 人口 | 这座城市的人口是两百万。
+urban | adjective | about towns and cities | Urban areas have better public transport. | 城市的 | 城市地区的公共交通更好。
+rural | adjective | about the countryside | Many young people leave rural areas to find work. | 乡村的 | 许多年轻人离开农村去找工作。
+migration | noun | when many people or animals move to another place | Migration from villages to cities is growing. | 迁移；移民 | 从农村向城市的迁移越来越多。
+poverty | noun | being very poor | Millions of children still live in poverty. | 贫困 | 仍有数百万儿童生活在贫困中。
+inequality | noun | when some people have much more money or better chances than others | The gap in pay shows the inequality between men and women. | 不平等 | 薪酬差距显示了男女之间的不平等。
+welfare | noun | the health and happiness of people, or money from the government for people in need | Schools are responsible for the welfare of their students. | 福利；安康 | 学校要对学生的安康负责。
+legislation | noun | laws made by a government | New legislation will protect workers. | 法律；立法 | 新的法律将保护工人。
+policy | noun | a plan that a government or company follows | The school has a strict policy on phones. | 政策 | 学校对手机有严格的规定。
+authority | noun | the power to give orders and make rules | Only the headteacher has the authority to close the school. | 权力；权威 | 只有校长有权决定停课。
+infrastructure | noun | the roads, power, water and other basic systems of a country | Good infrastructure helps businesses to grow. | 基础设施 | 良好的基础设施有助于企业发展。
+congestion | noun | too many cars on the road at the same time | Congestion is worst between five and seven. | 拥堵 | 五点到七点之间拥堵最严重。
+commute | verb | to travel a long way to work every day | He commutes two hours to his office. | 通勤 | 他每天通勤两小时去办公室。
+community | noun | all the people who live in one area | The whole community helped to clean the beach. | 社区；群体 | 整个社区都帮忙清理海滩。
+diversity | noun | having many different kinds of people or things | The city is proud of its cultural diversity. | 多样性 | 这座城市以文化多样性为荣。
+tradition | noun | something that a group of people has done for a very long time | It is a tradition to eat mooncakes in autumn. | 传统 | 秋天吃月饼是一种传统。
+heritage | noun | the old buildings, art and customs that a country keeps from the past | These temples are part of our heritage. | 遗产 | 这些寺庙是我们文化遗产的一部分。
+globalisation | noun | the way countries are becoming more and more connected by trade and travel | Globalisation has brought foreign food to every city. | 全球化 | 全球化把外国美食带到了每座城市。
+offender | noun | a person who breaks the law | Young offenders need help, not only punishment. | 罪犯；违法者 | 年轻的违法者需要的是帮助，而不只是惩罚。
+deterrent | noun | something that makes people afraid to do something bad | High fines are a deterrent to fast drivers. | 威慑（物） | 高额罚款对超速司机有威慑作用。
+imprisonment | noun | being kept in a place for criminals | The punishment for this crime is five years' imprisonment. | 监禁 | 这项罪行的刑罚是五年监禁。
+rehabilitation | noun | helping someone to live a normal life again after prison, illness or drugs | Rehabilitation helps former prisoners to find a job. | 康复；改造 | 改造帮助刑满释放者找到工作。
+violence | noun | actions that hurt people | Some people think that games lead to violence. | 暴力 | 有些人认为游戏会导致暴力。
+gender | noun | being male or female | The job is open to everyone, whatever their gender. | 性别 | 这份工作向所有人开放，不分性别。
+elderly | adjective | old, used in a polite way for people | We should give our seats to elderly passengers. | 年长的 | 我们应该给年长的乘客让座。
+generation | noun | all the people who were born at about the same time | The younger generation spends more time online. | 一代人 | 年轻一代花更多时间上网。
+charity | noun | a group that gives money or help to people in need | She works for a charity that helps homeless people. | 慈善机构 | 她在一个帮助无家可归者的慈善机构工作。
+volunteer | noun | a person who works without being paid | Volunteers cleaned the park on Sunday. | 志愿者 | 志愿者星期天清理了公园。
+resident | noun | a person who lives in a place | Residents complained about the noise from the airport. | 居民 | 居民们抱怨机场的噪音。
+suburb | noun | an area with houses at the edge of a city | Many families move to a quiet suburb. | 郊区 | 许多家庭搬到安静的郊区。
+overcrowded | adjective | with too many people in it | The hospitals are overcrowded in winter. | 过度拥挤的 | 冬天医院人满为患。
+economy | noun | the way a country makes and uses its money and goods | Tourism is good for the local economy. | 经济 | 旅游业对当地经济有好处。
+unemployment | noun | when people who want to work have no job | Unemployment rose after the factory closed. | 失业 | 工厂关闭后，失业率上升了。
+income | noun | the money that you get, for example from your work | Families with a low income pay less tax. | 收入 | 低收入家庭交税较少。
+inflation | noun | when prices go up, so your money buys less | Because of inflation, bread costs twice as much as before. | 通货膨胀 | 因为通货膨胀，面包的价格是以前的两倍。
+consumer | noun | a person who buys and uses things | Consumers want cheap and safe products. | 消费者 | 消费者想要便宜又安全的产品。
+manufacture | verb | to make things in large numbers with machines | The company manufactures shoes in Vietnam. | 制造 | 这家公司在越南生产鞋子。
+export | verb | to sell things to another country | Brazil exports a lot of coffee. | 出口 | 巴西出口大量咖啡。
+investment | noun | money that you use now to get more money or a better result later | Education is an investment in the future. | 投资 | 教育是对未来的投资。
+budget | noun | a plan for how much money you can spend | The city has a small budget for new parks. | 预算 | 这座城市用于新公园的预算很少。
+tax | noun | money that people must pay to the government | The government put a tax on sugary drinks. | 税 | 政府对含糖饮料征税。
+profit | noun | the money that is left after a business has paid all its costs | The café made a small profit last year. | 利润 | 咖啡馆去年赚了一点利润。
+revenue | noun | all the money that a business or government receives | Most of the revenue comes from ticket sales. | 收入；收益 | 大部分收入来自门票销售。
+workforce | noun | all the people who work in a company or country | Half of the workforce is over fifty. | 劳动力；全体员工 | 一半的劳动力超过五十岁。
+career | noun | the kind of work that you do for a large part of your life | He wants a career in medicine. | 职业；事业 | 他想从事医学事业。
+productivity | noun | how much work people do in a certain time | Working from home can increase productivity. | 生产率；工作效率 | 在家工作可以提高工作效率。
+wage | noun | money that you get for your work, often paid by the hour or week | The workers asked for a higher wage. | 工资 | 工人们要求提高工资。
+retirement | noun | the time when you stop working because you are old | He took up gardening after his retirement. | 退休 | 他退休后开始种花。
+entrepreneur | noun | a person who starts a new business | The young entrepreneur sells soap that she makes herself. | 企业家；创业者 | 那位年轻的创业者卖自己做的肥皂。
+incentive | noun | something that makes you want to do something | Free bus tickets are an incentive to leave the car at home. | 激励；动力 | 免费公交车票能激励人们不开车。
+expenditure | noun | all the money that is spent on something | The government increased its expenditure on health. | 支出 | 政府增加了卫生支出。
+tourism | noun | the business of giving visitors places to stay and things to do | Tourism creates many jobs on the island. | 旅游业 | 旅游业为岛上创造了许多就业机会。
+claim | verb | to say that something is true, even if others do not believe it | Some people claim that homework is useless. | 声称 | 有些人声称家庭作业没有用。
+evidence | noun | facts that show something is true | There is strong evidence that exercise helps you sleep. | 证据 | 有充分证据表明锻炼有助于睡眠。
+factor | noun | one of the things that affect a result | Price is the most important factor for many buyers. | 因素 | 对许多买家来说，价格是最重要的因素。
+consequence | noun | something that happens because of something else | One consequence of the flood was a lack of clean water. | 后果；结果 | 洪水的一个后果是缺少干净的水。
+contribute | verb | to help to make something happen, or to give something | Cars contribute to air pollution. | 促成；贡献 | 汽车造成了空气污染。
+impact | noun | the strong effect that something has | Social media has a big impact on young people. | 影响 | 社交媒体对年轻人影响很大。
+beneficial | adjective | having a good effect | A short walk after dinner is beneficial to your health. | 有益的 | 晚饭后散散步对健康有益。
+detrimental | adjective | causing harm | Too little sleep is detrimental to your memory. | 有害的 | 睡眠太少对记忆力有害。
+essential | adjective | so important that you cannot live or work without it | Water is essential for life. | 必不可少的 | 水是生命必不可少的。
+crucial | adjective | extremely important for what happens next | The first five minutes of an interview are crucial. | 至关重要的 | 面试的头五分钟至关重要。
+adequate | adjective | enough or good enough for what you need | The room is small but adequate for two people. | 足够的；适当的 | 房间虽小，但够两个人住。
+sufficient | adjective | as much as you need | One hour is sufficient for this test. | 充足的 | 做这份试卷一小时足够了。
+controversial | adjective | making people disagree strongly | Building a road through the forest is a controversial idea. | 有争议的 | 修一条穿过森林的路是个有争议的想法。
+perspective | noun | a way of thinking about something | From a child's perspective, the world is full of rules. | 角度；观点 | 从孩子的角度看，世界上到处是规则。
+tackle | verb | to try to solve a difficult problem | The government must tackle traffic problems now. | 解决；应对 | 政府现在必须解决交通问题。
+address | verb | to think about a problem and start to deal with it | The new law addresses the problem of plastic waste. | 处理；着手解决 | 新法律着手解决塑料垃圾问题。
+implement | verb | to start to use a plan or a rule | The school will implement the new rules in January. | 实施 | 学校将在一月实施新规定。
+enhance | verb | to make something even better | A few pictures can enhance your presentation. | 提升；增强 | 几张图片可以让你的演讲更出色。
+facilitate | verb | to make something easier to do | A good map facilitates travel in a new city. | 使便利；促进 | 好的地图让你在陌生城市出行更方便。
+eliminate | verb | to remove something completely | The medicine helped to eliminate the disease. | 消除 | 这种药帮助消灭了那种疾病。
+alleviate | verb | to make pain or a problem less bad | This tea may alleviate your cold. | 减轻；缓解 | 这种茶也许能缓解你的感冒。
+deteriorate | verb | to become worse and worse | Her health deteriorated during the winter. | 恶化 | 她的健康在冬天恶化了。
+prohibit | verb | to say by law or rule that something must not be done | The law prohibits smoking in restaurants. | 禁止 | 法律禁止在餐馆吸烟。
+promote | verb | to help something to grow or become known | The city promotes cycling with new bike paths. | 促进；推广 | 这座城市通过修建新的自行车道来推广骑行。
+regulate | verb | to control something with rules | The government should regulate the price of medicine. | 管理；规范 | 政府应该规范药品价格。
+undermine | verb | to slowly make something or someone weaker | Lies undermine trust between friends. | 逐渐削弱；破坏 | 谎言会破坏朋友之间的信任。
+outweigh | verb | to be more important than something else | The advantages of the plan outweigh the disadvantages. | 比…更重要；超过 | 这个计划利大于弊。
+allocate | verb | to give money, time or space for a special use | We allocated two hours to each subject. | 分配 | 我们给每个科目分配了两小时。
+acquire | verb | to get or learn something | Children acquire a new language very fast. | 获得；学到 | 孩子学会一门新语言很快。
+establish | verb | to start something that will last a long time | The university was established in 1905. | 建立 | 这所大学建于1905年。
+maintain | verb | to keep something in good condition or at the same level | It costs a lot to maintain an old house. | 维护；保持 | 维护一座老房子要花很多钱。
+demonstrate | verb | to show something clearly | The study demonstrates the value of sleep. | 证明；展示 | 这项研究证明了睡眠的价值。
+indicate | verb | to show that something is true or likely | The figures indicate that fewer people smoke now. | 表明 | 数据表明现在吸烟的人更少了。
+determine | verb | to be the thing that decides what happens | Your marks determine which university you can enter. | 决定 | 你的分数决定你能上哪所大学。
+estimate | verb | to say about how much or how many, without knowing exactly | Experts estimate that the work will take two years. | 估计 | 专家估计这项工作需要两年。
+feasible | adjective | possible to do | It is not feasible to build a bridge in one month. | 可行的 | 一个月内建一座桥是不可行的。
+aspect | noun | one part of a situation, an idea or a problem | Cost is only one aspect of the problem. | 方面 | 费用只是问题的一个方面。
+issue | noun | an important problem that people talk about | Climate change is a global issue. | 问题；议题 | 气候变化是一个全球性问题。
+phenomenon | noun | something that happens and that people can see and study | Working from home is no longer a new phenomenon. | 现象 | 在家办公不再是新现象。
+concept | noun | an idea about how something is or should be | Young children do not understand the concept of time. | 概念 | 小孩子不理解时间的概念。
+approach | noun | a way of doing something or of solving a problem | We need a new approach to teaching maths. | 方法；途径 | 我们需要一种新的数学教学方法。
+strategy | noun | a careful plan for reaching a goal | What is your strategy for the reading test? | 策略 | 你做阅读考试的策略是什么？
+alternative | noun | another thing that you can choose instead | Trains are a good alternative to planes. | 替代品；另一种选择 | 火车是飞机的一个很好的替代选择。
+assess | verb | to decide how good, bad or important something is | Teachers assess students in many ways. | 评估 | 老师用多种方式评估学生。
+associate | verb | to connect two things in your mind | Many people associate summer with holidays. | 联想；把…联系起来 | 许多人把夏天和假期联系在一起。
+attribute | verb | to say that something happens because of something | She attributes her success to hard work. | 归因于 | 她把成功归因于努力。
+restrict | verb | to keep something within a limit | Some parents restrict screen time to one hour a day. | 限制 | 有些父母把看屏幕的时间限制在每天一小时。
+severe | adjective | very bad or very serious | The storm caused severe damage. | 严重的 | 暴风雨造成了严重破坏。
+prevalent | adjective | common in a place or at a time | Heart problems are more prevalent in older people. | 普遍的；流行的 | 心脏问题在老年人中更普遍。
+widespread | adjective | found or happening in many places | There is widespread support for the new law. | 广泛的 | 新法律得到广泛支持。
+thrive | verb | to grow very well or be very successful | Small shops can thrive if local people support them. | 繁荣；茁壮成长 | 如果当地人支持，小商店就能兴旺。
+substantial | adjective | large in amount or importance | A substantial number of students work part-time. | 大量的；相当大的 | 相当多的学生做兼职。
+furthermore | adverb | also, used to add another reason | Cycling is cheap. Furthermore, it keeps you fit. | 此外 | 骑车很便宜。此外，它还能让你保持健康。
+nevertheless | adverb | but still, even after what you have just said | The task was hard. Nevertheless, she finished it on time. | 尽管如此 | 任务很难。尽管如此，她还是按时完成了。
+consequently | adverb | because of this, so | The road was closed. Consequently, everyone arrived late. | 因此 | 道路封闭了。因此，大家都迟到了。

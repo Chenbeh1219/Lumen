@@ -241,11 +241,14 @@ class EnglishNotes(unittest.TestCase):
     def test_a_note_is_the_whole_answer_only_if_nothing_else_is_asked(self):
         for question in ("when do i use say and when tell", "borrow or lend?", "a or an", "can you explain the past simple to me please",
                          "what does used to mean", "difference between in and on", "teach me about conditionals", "when should i use a comma",
-                         "how do i make plurals", "what is the plural of trousers", "is police singular or plural", "plural of news"):
+                         "how do i make plurals", "what is the plural of trousers", "is police singular or plural", "plural of news",
+                         "what is the difference between see, look and watch", "difference between trip, travel and journey", "how do i use articles a, an, the", "how to use a, an and the",
+                         "when should i use would and could", "how to use although", "when do i use have been", "what is the difference between used to and be used to",
+                         "how do i use however in a sentence", "difference between at the end and in the end", "why do we say in the morning but at night"):
             self.assertIsNotNone(lookup.whole_answer(question), question)
         for question in ("write a story with borrow and lend", "give me one more example", "i still don't understand the present perfect",
                          "what's the past tense of teach", "what is the past tense of make", "teach me 5 phrasal verbs", "test me on the passive voice",
-                         "Can I say 'I am agree'?", "i have been gone", "what is the difference between a cat and a dog"):
+                         "Can I say 'I am agree'?", "i have been gone", "i have been to japan, what should i write about it", "write a sentence with although", "however i use it, my phone is slow", "could you tell me what you would do", "what is the difference between a cat and a dog"):
             self.assertIsNone(lookup.whole_answer(question), question)
 
     def test_typical_mistakes_help_to_correct_a_message(self):
@@ -518,7 +521,7 @@ class Memory(unittest.TestCase):
 
 def plan(**changes):
     return {"goal": "Know something.", "missing": "nothing", "action": "answer", "question": "", "options": [], "target": "",
-            "search": "", "topic": ""} | changes
+            "search": "", "topic": "", "kind": "explain", "points": []} | changes
 
 
 class WithFakeAI(unittest.TestCase):
@@ -526,16 +529,22 @@ class WithFakeAI(unittest.TestCase):
 
     def setUp(self):
         self.plan, self.words, self.fix = plan(), ["Great question! ", "Use “since” ", "for a point in time."], correction("")
-        self.asked, self.started = [], []
+        self.asked, self.started, self.steps, self.needed = [], [], [], {}
 
         async def ask_json(messages, form, **_):
             self.asked.append(messages)
             if isinstance(self.plan, Exception):
                 raise self.plan
+            if form is brain.STEPS_FORM:
+                return {"steps": self.steps.pop(0)}
+            if form is brain.NEEDED_FORM:
+                why = self.needed[messages[-1]["content"].rpartition("The number: ")[2]]
+                return {"asked": "", "why": why, "needed": bool(why)}
             return self.fix if form is coach.CORRECTION_FORM else dict(self.plan)
 
-        async def stream_text(messages, **_):
+        async def stream_text(messages, max_tokens=0, **_):
             self.asked.append(messages)
+            self.longest = max_tokens
             for word in self.words:
                 yield word
 
@@ -563,6 +572,99 @@ class WithFakeAI(unittest.TestCase):
         events = self.send("How can I learn faster?")
         self.assertEqual(events["answer"]["text"], "Use “since” for a point in time.")
         self.assertIn("done", events)
+
+    def test_the_kind_and_the_length_of_an_answer(self):
+        self.client.put("/api/settings", json={"corrections": False})            # so the last thing the AI was asked is the answer
+
+        def told(kind, length):
+            self.plan = plan(kind=kind, points=["what to do first", "how to stay calm"])
+            self.assertEqual(self.client.put("/api/settings", json={"answer_length": length}).json()["answer_length"], length)
+            self.send("i have my first job interview tomorrow")
+            return self.asked[-1][0]["content"]
+        for kind, length, words, points, longest in (
+                ("short", "auto", "in 1 to 4 sentences", False, 450), ("language", "auto", "about 60 to 120 words", False, 600), ("language", "detailed", "about 120 to 200 words", False, 1200),
+                ("language", "short", "in 1 to 4 sentences", False, 600), ("explain", "auto", "about 120 to 220 words", True, 900), ("write", "auto", "an email 60 to 130 words", True, 1000),
+                ("short", "short", "in 1 to 4 sentences", False, 450), ("explain", "short", "in 1 to 4 sentences", False, 900), ("write", "short", "as short as possible", True, 1000),
+                ("short", "detailed", "about 250 to 400 words", True, 900), ("explain", "detailed", "about 250 to 400 words", True, 1800), ("write", "detailed", "an email 120 to 220 words", True, 2000)):
+            with self.subTest(kind=kind, length=length):
+                text = told(kind, length)
+                self.assertIn(words, text)
+                self.assertEqual("what to do first; how to stay calm" in text, points)
+                self.assertEqual(self.longest, longest)
+        self.assertEqual(self.client.put("/api/settings", json={"answer_length": "very long"}).status_code, 422)
+        self.assertEqual(self.client.get("/api/settings").json()["answer_length"], "detailed")
+
+    def test_a_checked_note_can_be_detailed(self):
+        note = lookup.whole_answer("what is the difference between borrow and lend")
+        self.client.put("/api/settings", json={"answer_length": "detailed"})
+        answer = self.send("what is the difference between borrow and lend")["answer"]
+        self.assertTrue(answer["checked"])
+        self.assertEqual(answer["text"], "\n\n".join((note.text, note.easy, note.examples)))
+
+    def test_calculations_are_exact(self):
+        self.client.put("/api/settings", json={"corrections": False})
+        self.plan, question = plan(kind="calculate", goal="know the final price"), "a shirt costs RM80 and i get 25% off"
+        right = [{"what": "price", "unit": "RM", "calculate": "80 * (1 - 25/100)"}]
+        self.steps, self.words = [[{"what": "price", "unit": "RM", "calculate": "80 - 20"}], right, right], ["You pay ", "RM60."]
+        events = self.send(question)
+        self.assertIn("20 is not in the question", self.asked[-3][-1]["content"])        # the AI gets a second try
+        self.assertNotIn("20 is not in the question", self.asked[-2][-1]["content"])     # and has to find the same result again
+        self.assertIn("1. price: 80 × (1 − 25 ÷ 100) = RM60", self.asked[-1][0]["content"])
+        self.assertEqual(events["goal"]["next"], "Calculating")
+        self.assertEqual(events["answer"]["text"], "You pay RM60.\n\nHow to get it:\n- Price: 80 × (1 − 25 ÷ 100) = RM60")
+        self.steps, self.words = [right, right], ["You pay RM20."]                              # a wrong number never stays in the answer
+        self.client.put("/api/settings", json={"answer_length": "short"})
+        self.assertEqual(self.send(question)["answer"]["text"], "Price: RM60.")
+
+    def test_two_results_have_to_agree(self):
+        self.client.put("/api/settings", json={"corrections": False, "answer_length": "short"})
+        self.plan, question, self.words = plan(kind="calculate"), "a shirt costs RM80 and i get 25% off", ["Fine."]
+        right, wrong, worse = ([{"what": "price", "unit": "RM", "calculate": text}] for text in ("80 * (1 - 25/100)", "80 * 25/100", "80 + 25"))
+        for written, steps_left, sure in (([right, right, wrong], 1, True), ([wrong, right, right, wrong], 1, True), ([right, wrong, worse, [], [], [], []], 0, False)):
+            self.steps = list(written)
+            answer = self.send(question)["answer"]["text"]
+            self.assertEqual((len(self.steps), prompts.NOT_SURE not in answer), (steps_left, sure), written)
+        self.assertEqual(answer, f"Fine.\n\nHow to get it:\n- Price: 80 × (1 − 25 ÷ 100) = RM60\n\n{prompts.NOT_SURE}")
+
+    def test_shows_the_result_that_came_most_often(self):
+        self.client.put("/api/settings", json={"corrections": False, "answer_length": "short"})
+        self.plan, self.words, self.needed = plan(kind="calculate"), ["Fine."], {"two": "There are two tickets."}
+        question = "two tickets cost 54 dollars. a child pays half of the price for an adult. how much is the ticket for the child"
+        weak, wrong = ([{"what": "price", "unit": "dollars", "calculate": text}] for text in ("54 / 3", "54 * 2 - 54 - 54"))
+        for written, price in (([weak, weak, wrong, weak], "18 dollars"), ([weak, wrong, weak, []], "0 dollars")):          # 3 times 0.4 is more than 1
+            self.steps = [*written, [], [], []][:7]
+            answer = self.send(question)["answer"]["text"]
+            self.assertIn(f"= {price}\n", answer)
+            self.assertTrue(answer.endswith(prompts.NOT_SURE))
+
+    def test_a_number_that_is_not_needed(self):
+        self.client.put("/api/settings", json={"corrections": False})
+        self.plan, self.words = plan(kind="calculate"), ["You lost 1,399."]
+        self.steps, self.needed = [[{"what": "lost", "unit": "", "calculate": "3899 - 2500"}]] * 2, {"15": ""}
+        answer = self.send("my iphone 15 cost 3899 and i sold it for 2500. how much did i lose")["answer"]["text"]
+        self.assertEqual(answer, "You lost 1,399.\n\nHow to get it:\n- Lost: 3,899 − 2,500 = 1,399")
+
+    def test_a_forgotten_number(self):
+        self.client.put("/api/settings", json={"corrections": False, "answer_length": "short"})
+        self.plan, self.words = plan(kind="calculate"), ["You have 1 hour 40 minutes."]
+        question = "I finish work at 6:45 pm and the shop closes at 9 pm. The bus takes 35 minutes. How much time do I have in the shop?"
+        forgets, right = ([{"what": "time in the shop", "unit": "minutes", "calculate": text}] for text in ("21:00 - 18:45", "21:00 - 18:45 - 0:35"))
+        self.steps, self.needed = [forgets, right, forgets, right], {"35 minutes": "I come to the shop later. So the time is shorter."}
+        self.assertEqual(self.send(question)["answer"]["text"], "You have 1 hour 40 minutes.")
+        self.assertIn("The steps forget 35 minutes from the question, but it changes the answer: I come to the shop later. Keep the other steps", self.asked[-4][-1]["content"])
+        self.assertTrue(self.asked[-3][-1]["content"].endswith("How much time do I have in the shop?"))          # once more from the beginning, and without the goal
+        self.steps = [forgets] * 7                          # the same mistake again and again is no proof
+        self.assertTrue(self.send(question)["answer"]["text"].endswith(f"= 135 minutes (2 hours 15 minutes)\n\n{prompts.NOT_SURE}"))
+
+    def test_says_when_a_calculation_was_not_checked(self):
+        self.client.put("/api/settings", json={"corrections": False})
+        self.plan = plan(kind="calculate")
+        self.steps = [[{"what": "price", "unit": "RM", "calculate": "about 60"}]] * 7
+        answer = self.send("a shirt costs RM80 and i get 25% off")["answer"]
+        self.assertEqual([len(asked) for asked in self.asked[1:8]], [2, 4, 6, 2, 4, 6, 2])          # two corrections, and then from the beginning
+        self.assertTrue(answer["text"].endswith(prompts.NOT_CHECKED))
+        self.assertIn("Work it out step by step", self.asked[-1][0]["content"])
+        self.assertEqual(self.client.get(f"/api/chats/{self.chat_id}").json()["messages"][-1]["text"], answer["text"])
 
     def test_notices_that_the_user_is_lost(self):
         for message in ("i still don't understand", "I dont understand", "sorry, i didnt get it", "i do not really understand this", "I'm confused", "i am still confused",
@@ -616,10 +718,11 @@ class WithFakeAI(unittest.TestCase):
 
     def test_opens_its_own_pages(self):
         for message, page in (("open the dictionary", "dictionary"), ("Open my words.", "words"), ("show me my word list", "words"), ("show my saved words", "words"), ("go to the speaking page", "speak"),
-                              ("can you open the write page please", "write"), ("open lumen's settings page", "settings"), ("open the chat page", "chat")):
+                              ("can you open the write page please", "write"), ("open my cards", "cards"), ("words of the day", "cards"), ("Today's words", "cards"), ("flashcards", "cards"), ("show me the words of the day", "cards"), ("open the cards page", "cards"),
+                              ("show me today's words", "cards"), ("open lumen's settings page", "settings"), ("open the chat page", "chat")):
             answer = self.send(message)["answer"]
             self.assertEqual((answer["page"], answer["go"]), (page, True), message)
-        for message in ("open word", "open settings", "open cambridge dictionary", "show me words about weather", "show me vocabulary", "show me the words", "open words", "open the page", "write a page about my dog"):
+        for message in ("open word", "open settings", "open cambridge dictionary", "open card", "open cards against humanity", "show me words about weather", "show me vocabulary", "show me the words", "open words", "open the page", "write a page about my dog"):
             self.assertIsNone(brain._own_page(message), message)
         self.plan = plan(action="open", target="Write page")
         self.assertEqual(self.send("take me to the place where you check texts")["answer"]["page"], "write")
@@ -831,7 +934,7 @@ class WithFakeAI(unittest.TestCase):
     def test_page_and_its_files_load(self):
         page = self.client.get("/")
         self.assertIn("default-src 'self'", page.headers["content-security-policy"])
-        for path in ("/style.css", "/icon.svg", "/js/app.js", "/js/recorder-worklet.js"):
+        for path in ("/style.css", "/icon.svg", "/js/app.js", "/js/cards.js", "/js/recorder-worklet.js"):
             self.assertEqual(self.client.get(path).status_code, 200, path)
 
 

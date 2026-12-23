@@ -139,14 +139,23 @@ ins { color: var(--right); background: var(--right-back); text-decoration: none;
 del + ins { margin-left: 3px; }
 
 /* ---- the message box ---- */
-.composer { display: flex; align-items: flex-end; gap: 8px; padding: 12px 28px 18px; max-width: 816px; margin-inline: auto; position: relative; }
-.composer textarea { resize: none; max-height: 180px; line-height: 1.45; padding: 10px 14px; border-radius: var(--round); }
+.composer { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; padding: 12px 28px 18px; max-width: 816px; margin-inline: auto; position: relative; }
+.composer textarea { flex: 1; width: 0; resize: none; max-height: 180px; line-height: 1.45; padding: 10px 14px; border-radius: var(--round); }
 .composer textarea::placeholder { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mic, .send { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border-radius: 50%; flex: none; }
 .send { background: var(--main); border-color: var(--main); color: var(--main-text); }
 .mic[aria-pressed=true] { background: var(--wrong); border-color: var(--wrong); color: var(--card); }
 .listening { position: absolute; left: 28px; right: 28px; bottom: calc(100% - 4px); display: flex; align-items: center; gap: 12px; padding: 9px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--round); box-shadow: var(--shadow); }
 .listening i { width: 90px; height: 8px; border-radius: 4px; background: linear-gradient(var(--right), var(--right)) no-repeat var(--tint); background-size: calc(var(--loud, 0) * 100%) 100%; flex: none; }
+.length { flex-basis: 100%; display: flex; align-items: center; gap: 2px; font-size: .85rem; color: var(--soft); padding-left: 52px; }
+.length > span { margin-right: 6px; }
+.length label { cursor: pointer; border-radius: 6px; }
+.length input { position: absolute; opacity: 0; pointer-events: none; }
+.length label span { display: block; padding: 2px 10px; border: 1px solid transparent; border-radius: 6px; }
+.length label:hover span { background: var(--tint); }
+.length input:checked + span { background: var(--tint); border-color: var(--main); color: var(--ink); font-weight: 600; }
+.length input:focus-visible + span { outline: 3px solid var(--note); outline-offset: 1px; }
+.speaking .length { display: none; }
 .speaking .composer { align-items: center; }
 .speaking .mic { width: 60px; height: 60px; background: var(--main); border-color: var(--main); color: var(--main-text); }
 .speaking .mic svg { width: 26px; height: 26px; }
@@ -198,6 +207,34 @@ progress { width: 160px; height: 8px; accent-color: var(--main); }
 .quiz .answers button { text-align: left; padding: 11px 14px; }
 .quiz .is-right { border-color: var(--right); background: var(--right-back); opacity: 1; }
 .quiz .is-wrong { border-color: var(--wrong); background: var(--wrong-back); opacity: 1; }
+
+/* ---- cards: the words of the day ---- */
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(236px, 100%), 1fr)); gap: 14px; }
+.card { perspective: 1200px; display: grid; min-height: 250px; --edge: var(--main); --back: var(--tint); }
+.card.exam { --edge: var(--note); --back: var(--note-back); }
+.card-turn { display: grid; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.3, .8, .3, 1); }
+.card.over .card-turn { transform: rotateY(180deg); }
+.card-side { grid-area: 1 / 1; min-width: 0; position: relative; backface-visibility: hidden; border: 1px solid var(--edge); border-radius: 14px; background: var(--card); }
+.card-side.front { background: var(--back); }
+.card-side.back { transform: rotateY(180deg); display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; cursor: pointer; }
+.card-side.back:focus-visible { outline-offset: 2px; }
+.card-word { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 40px 14px; border: 0; border-radius: inherit; background: none; text-align: center; }
+.card-word strong { font-size: 1.6rem; line-height: 1.2; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.card-word span { color: var(--soft); font-size: .9rem; }
+.card-word .card-list { position: absolute; top: 13px; left: 16px; font-size: .8rem; font-weight: 650; }
+.card-word .card-hint { position: absolute; bottom: 14px; left: 0; right: 0; font-size: .85rem; }
+.listen { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--soft); }
+.listen:hover { color: var(--ink); background: var(--tint); }
+.listen svg { width: 18px; height: 18px; }
+.card-name { padding-right: 30px; }
+.card-name strong { font-size: 1.08rem; }
+.card-name em { color: var(--soft); font-size: .9rem; }
+.card-meaning { line-height: 1.45; }
+.card-example { color: var(--soft); font-size: .925rem; line-height: 1.45; }
+.card-example mark { background: var(--note-back); color: inherit; border-radius: 3px; padding: 0 2px; font-weight: 600; }
+.card-chinese { border-top: 1px dashed var(--line); padding-top: 8px; }
+.card-chinese p + p { color: var(--soft); font-size: .925rem; }
+.card-buttons { margin-top: auto; padding-top: 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .875rem; }
 
 /* ---- dictionary ---- */
 .look-up { position: relative; display: flex; gap: 8px; margin-bottom: 22px; }
@@ -264,13 +301,14 @@ progress { width: 160px; height: 8px; accent-color: var(--main); }
   .app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
   .side { grid-row: 2; flex-direction: row; padding: 6px; gap: 2px; border-right: 0; border-top: 1px solid var(--line); }
   .brand, .history { display: none; }
-  .tabs { grid-auto-flow: column; grid-auto-columns: 1fr; flex: 5; }
+  .tabs { grid-auto-flow: column; grid-auto-columns: minmax(max-content, 1fr); flex: 1; min-width: 0; overflow-x: auto; }
   .side [data-page] { flex-direction: column; gap: 2px; font-size: .78rem; padding: 5px 2px; align-items: center; position: relative; }
-  .side > [data-page] { flex: 1; width: auto; }
+  .side > [data-page] { flex: none; width: auto; }
   .side b { position: absolute; top: 2px; right: 18%; }
   .page, .scroll { padding-inline: 16px; }
   .talk { padding: 0; }
   .talk .page-head, .composer { padding-inline: 16px; }
+  .length { padding-left: 0; }
   .listening { left: 16px; right: 16px; }
   .message { max-width: 95%; }
   .new-shortcut { grid-template-columns: 1fr; }

@@ -17,7 +17,7 @@ from fastapi.testclient import TestClient  # noqa: E402
 
 import build_dictionary as builder  # noqa: E402
 from lumen import config, launcher  # noqa: E402
-from lumen.dictionary import Dictionary  # noqa: E402
+from lumen.dictionary import Dictionary, clean_sound  # noqa: E402
 from lumen.server import create_app  # noqa: E402
 from lumen.store import Store  # noqa: E402
 
@@ -42,6 +42,13 @@ ENTRIES = [
     ("rune", "rune", "", "n. 古代北欧文字", [], "", 40_000),
     ("runic", "runic", "", "adj. 古代北欧文字的", [], "", 100_005),
 ]
+
+
+class Sounds(unittest.TestCase):
+    def test_old_typing_marks_are_replaced(self):
+        for old, new in (("i^ˈzæktli", "igˈzæktli"), (".infəˈmeiʃən", "ˌinfəˈmeiʃən"), ("ˈiːkəu.sistəm", "ˈiːkəuˌsistəm"), ("ˈriəlaizˌˈriː-", "ˈriəlaiz, ˈriː-"),
+                         ("liːd. led", "liːd, led"), ("ˈp\\\\ːməntli", "ˈpəːməntli"), ("ˈkєəful", "ˈkɛəful"), ("rʌn", "rʌn"), ("", "")):
+            self.assertEqual(clean_sound(old), new)
 
 
 class WithSmallDictionary(unittest.TestCase):

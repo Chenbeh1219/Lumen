@@ -43,6 +43,7 @@ The meaning is very similar.
 * But for languages, use only "speak": "Anna speaks English."
 + "Can you speak Spanish?" "We talked about our holiday."
 
+? look + see + watch
 ? look + see
 ? see + watch
 ? look + watch
@@ -119,6 +120,7 @@ You "win" a game, a prize or a competition: "He won $100 in a competition."
 * Anna has a job in a bank. Today she has a lot of work there.
 + "She is looking for a job." "I can't go out. I have too much work."
 
+? travel/travelling + trip + journey
 ? travel + trip
 ? trip + journey
 ? travel + journey
@@ -586,7 +588,7 @@ Choose by the SOUND of the next word, not by its letter.
 + "She ate an orange." "He is an honest man." "We wear a uniform." "It is a European country."
 
 ? a and the/a or the/the or a/the and a/a vs the/an and the/a an the/a an and the
-? = definite article/indefinite article/articles in english/english articles
+? = definite article/indefinite article/articles in english/english articles/articles a an the/articles a an and the/articles like a an and the/a an and the/a an or the
 Use "a" or "an" for one thing when the listener does not know which one: "I saw a dog."
 Use "the" when both of you know which one: "The dog was huge." "the sun", "the best".
 Use no article for things in general: "I like dogs." "Water is important."
@@ -672,6 +674,7 @@ Say "depend on": "It depends on the weather." "Depend of" is wrong.
 + "I was late because I missed the bus." "I was late because of the traffic."
 
 ? although/though + despite/however/in spite of/but
+? = use although/using although/use though
 ? ~ although/though/even though + but
 ? despite + however
 "Although" + a subject and a verb: "Although it was late, we went out."
@@ -861,6 +864,7 @@ In "look forward to", the word "to" is a preposition, so use a noun or -ing afte
 + "We look forward to hearing from you." "She is looking forward to her birthday."
 
 ? used to
+? used to and be used to/be used to and used to/used to or be used to/be used to or used to/used to vs be used to/used to and get used to/be used to and get used to
 "Used to" + verb = a past habit or state that is finished: "I used to live in Ipoh."
 "Be used to" + a noun or -ing = something is normal for you now: "I'm used to the heat."
 "Get used to" = something slowly becomes normal: "I'm getting used to my new school."
@@ -1073,6 +1077,48 @@ For things: one thing takes "is", and more than one takes "are": "My bag is heav
 * Near me: "this book" (one), "these books" (more than one).
 * Not near me: "that book" (one), "those books" (more than one).
 + "These shoes are new." "Who is that man over there?"
+
+? would and could/could and would/would or could/could or would/would vs could/could vs would
+"Could" = ability in the past, or something that is possible: "I could swim when I was five." "It could rain later."
+"Would" = something that is only imagined: "I would buy a car if I had the money."
+For polite requests, both are right: "Could you open the window, please?" "Would you open the window, please?"
+* It is possible = could: "We could go by bus." There is a bus, so we can choose it.
+* It is only imagined = would: "I would go by car, but I don't have one."
++ "Could I use your phone?" "Would you like some tea?" "She could read when she was four."
+
+? = use have been/using have been/use has been/have been and has been/has been and have been/have been or has been/has been or have been
+"Have been" joins the past with now. With he, she and it, use "has been".
+It started in the past and is still true: "I have been ill since Monday."
+An action that is still going on, with -ing: "I have been waiting for an hour."
+A place that you visited, with "to": "I have been to Japan."
+With a finished time, use "was" or "were": "I was ill last week."
+* Ben got ill on Monday. Today is Thursday, and he is still ill: "Ben has been ill since Monday."
+* Anna was ill last week. Now she is fine: "Anna was ill last week."
++ "She has been a teacher for ten years." "It has been raining all day." "Have you ever been to London?"
+
+? = use however/using however/however in a sentence/however and but/but and however/however or but/but or however
+"However" shows a contrast with the sentence before it.
+Start a new sentence with it, and put a comma after it: "It was late. However, we went out."
+It can also come later, with commas: "It was late. We went out, however."
+Do not join two sentences with only a comma: "It was late, however we went out" is wrong. With "but", this is fine: "It was late, but we went out."
+* "But" joins two parts of one sentence: "It was late, but we went out."
+* "However" starts a new sentence: "It was late. However, we went out."
++ "The hotel was cheap. However, it was very clean." "I like coffee. However, I never drink it at night."
+
+? at the end and in the end/in the end and at the end/at the end or in the end/in the end or at the end/at the end vs in the end/in the end vs at the end
+"At the end" = in the last part of something. It often has "of": "at the end of the film", "at the end of the street".
+"In the end" = finally, after some time or some problems: "We waited for an hour. In the end, we took a taxi."
+* The last part of a thing = at the end: "They get married at the end of the film."
+* The final result = in the end: "Ben could not choose. In the end, he bought both."
++ "We have an exam at the end of the month." "It was a long search, but in the end we found the keys."
+
+? = at night and in the morning/in the morning and at night/in the morning but at night/at night but in the morning/in the night and at night/at night and in the night/in the night or at night/at night or in the night
+Say "in the morning", "in the afternoon" and "in the evening", but "at night".
+These are fixed phrases, so learn them like words. There is no rule that explains the difference.
+"In the night" also exists. It means during one night: "I woke up twice in the night."
+* Three parts of the day have "in the": in the morning, in the afternoon, in the evening.
+* Night is different: "at night", without "the".
++ "I study in the morning." "It is cold here at night." "She called me in the evening."
 
 ? will and would/would and will/will or would/would or will/will vs would/would vs will
 "Will" is for the real future, offers and promises: "I will call you tonight."

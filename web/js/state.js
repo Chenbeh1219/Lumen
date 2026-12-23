@@ -1,6 +1,6 @@
 // What the page needs to remember while it is open.
 export const state = {
-  settings: { corrections: true, speak_replies: false, check_before_send: false, voice: "", voice_speed: 1 },
+  settings: { answer_length: "auto", corrections: true, speak_replies: false, check_before_send: false, voice: "", voice_speed: 1 },
   page: "chat",
 };
 

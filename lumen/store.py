@@ -22,6 +22,11 @@ CREATE TABLE IF NOT EXISTS words (
     id INTEGER PRIMARY KEY, word TEXT NOT NULL UNIQUE COLLATE NOCASE, meaning TEXT NOT NULL, example TEXT NOT NULL,
     part TEXT NOT NULL, sound TEXT NOT NULL, source TEXT NOT NULL, level INTEGER NOT NULL DEFAULT 0,
     due REAL NOT NULL, created REAL NOT NULL);
+CREATE TABLE IF NOT EXISTS daily (
+    day TEXT NOT NULL, list TEXT NOT NULL, place INTEGER NOT NULL, word TEXT NOT NULL, PRIMARY KEY (day, list, place));
+CREATE TABLE IF NOT EXISTS quiz_rounds (
+    id INTEGER PRIMARY KEY, kind TEXT NOT NULL, step TEXT NOT NULL, day TEXT NOT NULL, items TEXT NOT NULL DEFAULT '[]',
+    finished INTEGER NOT NULL DEFAULT 0, score INTEGER NOT NULL DEFAULT 0, summary TEXT NOT NULL DEFAULT '{}');
 CREATE TABLE IF NOT EXISTS settings (name TEXT PRIMARY KEY, value TEXT NOT NULL);
 """
 
@@ -31,6 +36,7 @@ REVIEW_AFTER = [0, 1, 3, 7, 14, 30, 60]
 
 DEFAULT_SETTINGS = {
     "level": "B1",              # how hard Lumen's English is: A2, B1, B2 or C1
+    "answer_length": "auto",    # answers in Chat: short, auto (Lumen decides) or detailed
     "corrections": True,        # check every message for mistakes
     "online_facts": True,       # look up facts and words online
     "speak_replies": False,     # read answers aloud in Chat (always on in Speak)
@@ -133,6 +139,24 @@ class Store:
         return self._read("SELECT kind, COUNT(*) AS times FROM mistakes WHERE created > ? AND kind != 'other' "
                           "GROUP BY kind ORDER BY times DESC, MAX(id) DESC LIMIT ?", time.time() - days * DAY, limit)
 
+    # ---- words of the day ----
+
+    def save_daily(self, day, name, words):
+        with self._lock, self._db:
+            self._db.executemany("INSERT OR IGNORE INTO daily (day, list, place, word) VALUES (?, ?, ?, ?)",
+                                 [(day, name, place, word) for place, word in enumerate(words)])
+
+    def daily_words(self, day, name):
+        return [row["word"] for row in self._read("SELECT word FROM daily WHERE day = ? AND list = ? ORDER BY place", day, name)]
+
+    def daily_history(self, name):
+        """{word: the last day it was on a card}"""
+        return {row["word"]: row["day"] for row in self._read(
+            "SELECT lower(word) AS word, MAX(day) AS day FROM daily WHERE list = ? GROUP BY lower(word)", name)}
+
+    def daily_seen(self):
+        return [(row["list"], row["word"]) for row in self._read("SELECT list, word FROM daily ORDER BY day DESC, list, place")]
+
     # ---- words ----
 
     def add_word(self, word, meaning, example="", part="", sound="", source=""):
@@ -164,3 +188,41 @@ class Store:
         wait = REVIEW_AFTER[level] * DAY if correct else 10 * 60
         self._write("UPDATE words SET level = ?, due = ? WHERE id = ?", level, time.time() + wait, word_id)
         return self.word(word_id)
+
+    # ---- quiz ----
+
+    def _quizzes(self, where, *values):
+        return [row | {"items": json.loads(row["items"]), "summary": json.loads(row["summary"])}
+                for row in self._read(f"SELECT * FROM quiz_rounds WHERE {where} ORDER BY id", *values)]
+
+    def add_quiz(self, kind, step, day):
+        return self.quiz(self._write("INSERT INTO quiz_rounds (kind, step, day) VALUES (?, ?, ?)", kind, step, day).lastrowid)
+
+    def quiz(self, round_id):
+        found = self._quizzes("id = ?", round_id)
+        return found[0] if found else None
+
+    def last_quiz(self, kind, step, day):
+        found = self._quizzes("kind = ? AND step = ? AND day = ?", kind, step, day)
+        return found[-1] if found else None
+
+    def quizzes(self, since):
+        return self._quizzes("day >= ?", since)
+
+    def save_quiz(self, round_id, items, score=0, summary=None):
+        """With a summary, the round is finished."""
+        self._write("UPDATE quiz_rounds SET items = ?, score = ?, summary = ?, finished = ? WHERE id = ?", json.dumps(items, ensure_ascii=False),
+                    score, json.dumps(summary or {}, ensure_ascii=False), summary is not None, round_id)
+
+    def quiz_days(self):
+        """The days on which the user finished something on the Quiz page."""
+        return [row["day"] for row in self._read("SELECT DISTINCT day FROM quiz_rounds WHERE finished = 1 ORDER BY day")]
+
+    def quiz_scores(self):
+        """The best result for each step of the level map."""
+        return {row["step"]: row["best"] for row in self._read(
+            "SELECT step, MAX(score) AS best FROM quiz_rounds WHERE kind = 'step' AND finished = 1 GROUP BY step")}
+
+    def quiz_level(self):
+        found = self._read("SELECT value FROM settings WHERE name = 'quiz_level'")
+        return json.loads(found[0]["value"]) if found else None

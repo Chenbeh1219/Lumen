@@ -13,15 +13,33 @@ You do not need an API key.
 
 | Page | What it does | Try this |
 |---|---|---|
-| Chat | Answers your questions. Then it shows a short correction of your English below the answer. | "What is the difference between since and for?" |
+| Chat | Answers your questions. Then it shows a short correction of your English below the answer. | "How can I make friends at university? I am shy" |
 | Speak | A conversation with your voice. Choose a topic, click the microphone and talk. | "At a café" |
 | Write | Checks essays, emails and IELTS answers. | Paste your text |
+| Quiz | A short grammar quiz for every day, and a map with 49 grammar steps. The questions follow your English level. | Click "Find my level" |
 | Dictionary | Gives the Chinese translation, the English meaning and example sentences for a word. It suggests words while you type. | Type "beau" |
+| Cards | Ten new words every day: five for your level and five for the IELTS exam. A click turns the card to the meaning in easy English. The Chinese only appears when you ask for it. | Say what the word means, then turn the card |
 | Words | Saves new words and tests you on them. A word comes back after 1, 3, 7, 14, 30 and 60 days. | Select a word in any answer |
 
 If your question is not clear, Lumen asks you first. It does not guess.
+Choose how long the answers are, below the message box: **Short**, **Auto** or **Detailed**. With Auto, Lumen decides what your question needs.
 If you don't understand an answer, write "I still don't understand". Lumen then explains it in an easier way.
 For the forms of a word, ask for example "past tense of teach", "plural of child" or "comparative of good". Lumen looks them up on your PC.
+For questions with prices, times or dates, the AI only plans the steps. Lumen calculates them exactly and shows you how, because a small AI is bad at numbers. The AI has to find the same result twice. If it does not, the answer asks you to check the steps yourself.
+
+### The quiz
+
+There are two games: "Fill the gap" and "Find the mistake".
+
+- The first time, 12 questions find your level, from A2 to C1. Then your level moves a little with every answer, and the next questions
+  follow it. You can also click "Too easy" or "Too hard".
+- The daily quiz has 10 questions. The ones you get wrong come back after 1, 3 and 7 days. Topics that you often get wrong in your chats
+  come more often.
+- On the map, one star opens the next step. You can play as many steps as you like.
+- One finished quiz or step is enough to keep your days in a row.
+
+The questions and the reasons are not written by the AI. They are in `lumen/quiz_questions.txt`. You can add your own: the first lines
+of that file show you how. Then start Lumen again.
 
 ### Lumen's voice
 
@@ -42,7 +60,7 @@ Type or say "open" and a name:
 - Apps: "open Calculator", "open Word"
 - Folders and files: "open Downloads", "open the file biology notes"
 - Windows settings: "open Wi-Fi settings"
-- Lumen's own pages: "open the dictionary", "show my words"
+- Lumen's own pages: "open the dictionary", "show my words", "open my cards", "start today's quiz"
 
 You can give any website your own short name on the Settings page.
 
@@ -75,7 +93,7 @@ It is not the Oxford dictionary, because Oxford's text is protected by copyright
 
 ## Your data and your keys
 
-- Your chats, mistakes and words are saved in `data/lumen.db` on this PC. Delete that file to start fresh.
+- Your chats, mistakes, words and quiz results are saved in `data/lumen.db` on this PC. Delete that file to start fresh.
 - To check facts, Lumen sends only the topic to Wikipedia. It looks up words on your PC. Only a word that is not in your dictionary
   is sent to a free online dictionary. You can turn both off on the Settings page.
 - Lumen needs no API key. If you add an online service one day, put its key in a file called `.env`. Never put a key in the code.
@@ -91,7 +109,11 @@ It is not the Oxford dictionary, because Oxford's text is protected by copyright
 | `lumen/coach.py` | Corrections, writing feedback, word meanings and quizzes |
 | `lumen/launcher.py`, `lumen/places.py` | Finds and opens websites, apps, files and settings. Add websites in `places.py` |
 | `lumen/lookup.py` | Finds checked facts for the answers |
+| `lumen/quicktools.py`, `lumen/steps.py` | The time, the date and exact calculations. In a longer question, the AI writes the steps and `steps.py` calculates them |
+| `lumen/daily.py`, `lumen/daily_words.txt` | The words of the day, with about 700 words. You can add your own to the text file |
 | `lumen/english_notes.txt` | Checked notes about common English questions and typical mistakes, such as "borrow or lend", with easier explanations. You can add your own |
+| `lumen/quiz.py` | The daily quiz, the level map and your level |
+| `lumen/quiz_questions.txt` | The questions of the quiz, with the rules and the reasons. You can add your own |
 | `lumen/dictionary.py`, `build_dictionary.py` | Searches the dictionary, and makes its file |
 | `lumen/forms.py` | Plurals, past tenses and comparatives. It also corrects mistakes in the dictionary, such as "sheeps" |
 | `lumen/small_words.txt` | Explanations of grammar words like "the" and "because". You can edit them, then run `build_dictionary.py` again |

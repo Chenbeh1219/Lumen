@@ -14,7 +14,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from lumen import coach, config, llm  # noqa: E402
+from lumen import coach, config, llm, prompts  # noqa: E402
 from lumen.brain import Brain  # noqa: E402
 
 # What should Lumen do? (earlier conversation, message, actions that are right)
@@ -232,6 +232,26 @@ FACTS = [
 ]
 
 
+# The AI writes the steps, and Python calculates them. (question, the right result)
+CALCULATIONS = [
+    ("A shirt costs RM80. It has a 25% discount, and then 6% tax is added. How much do I pay?", r"63\.60?\b"),
+    ("i studied from 2:20 pm to 5:05 pm with a 20 minute break. how long did i study", r"2 hours,? (?:and )?25 minutes"),
+    ("My flight leaves at 14:30. I must be there 3 hours before, and the trip to the airport takes 1 hour 15 minutes. When should I leave home?", r"\b10:15"),
+    ("It takes me 25 minutes to walk to school, and school starts at 7:40. When should I leave if I want to be 10 minutes early?", r"\b7:05"),
+    ("i sleep at 11:45 pm and wake up at 6:20 am, how long do i sleep", r"6 hours,? (?:and )?35 minutes"),
+    ("I finish work at 6:45 pm and the shop closes at 9 pm. The bus takes 35 minutes. How much time do I have in the shop?", r"1 hour,? (?:and )?40 minutes"),
+    ("It is 22:30 now and my train leaves at 7:05 am. I need 1 hour in the morning. How long can I sleep?", r"7 hours,? (?:and )?35 minutes"),
+    ("My iPhone 15 cost 3899 and I sold it for 2500. How much did I lose?", r"1,?399"),
+    ("a book and a pen cost 12 together. the book costs 10 more than the pen. how much is the pen?", r"pen (?:costs|is)(?: only)? 1\b(?![.,]\d)|= 1$"),
+    ("my phone costs 1899 and i save 150 every month. how many months until i can buy it?", r"\b13\b"),
+    ("I got 72, 85 and 91 in my three exams. What is my average?", r"82\.67"),
+    ("How many days are there between 3 March 2027 and 20 April 2027?", r"\b48 days"),
+    ("I work 8 hours a day, 5 days a week, for RM12 an hour. How much do I earn in 4 weeks?", r"1,?920"),
+    ("Anna is older than Ben, Ben is older than Cara, and Dan is older than Anna. Who is the second oldest?", r"oldest (?:person )?is Anna|Anna is"),
+    ("一张票 45 元，学生打八折，我们 3 个学生要付多少钱？", r"\b108\b"),
+]
+
+
 def _turns(texts):
     return [{"role": "user" if i % 2 == 0 else "assistant", "content": text} for i, text in enumerate(texts)]
 
@@ -250,7 +270,7 @@ async def compare(model, only, at_once):
                 return await test(*case) if isinstance(case, tuple) else await test(case)
         for ok, note in await asyncio.gather(*map(one, cases)):
             right += ok
-            if not ok or name in ("mistakes", "typical", "grammar", "facts"):       # read these yourself
+            if not ok or name in ("mistakes", "typical", "grammar", "facts", "calculations"):       # read these yourself
                 notes.append(("   " if ok else " x ") + note)
         score[name], times[name] = (right, len(cases)), (time.time() - started) / len(cases)
         print(f"{name}: {right} of {len(cases)}, {times[name]:.1f} s each", flush=True)
@@ -273,11 +293,14 @@ async def compare(model, only, at_once):
         return found is None, f"{message!r} -> {found and found['corrected']!r}"
 
     async def fact(question, pattern, wrong):
-        settings = {"level": "B1", "online_facts": False}
+        settings = {"level": "B1", "online_facts": False, "answer_length": "auto"}
         answer = [event async for event in brain._think_and_answer(question, [], "", 0, settings)][-1]
         plain = re.sub(r"[*_“”\"]", "", answer["text"])
         return (bool(re.search(pattern, plain, re.I)) and not re.search(wrong, plain, re.I),
                 f"{'[checked note] ' if answer.get('checked') else ''}{question} -> {' '.join(answer['text'].split())}")
+
+    async def calculation(question, pattern):
+        return await fact(question, pattern, f"{prompts.NOT_CHECKED}|{prompts.NOT_SURE}")
 
     for name, (cases, test) in {
         "plans": (PLANS, plan),                 # understands what the user wants
@@ -289,6 +312,7 @@ async def compare(model, only, at_once):
         "looks-wrong": (LOOKS_WRONG, fine),
         "grammar": (GRAMMAR, fact),
         "facts": (FACTS, fact),
+        "calculations": (CALCULATIONS, calculation),
     }.items():
         if not only or name in only:
             await run(name, cases, test)
@@ -299,7 +323,7 @@ async def compare(model, only, at_once):
 async def main():
     options = argparse.ArgumentParser(description="Compare AI models on Lumen's jobs.")
     options.add_argument("models", nargs="*", default=[config.MODEL])
-    options.add_argument("--only", nargs="*", help="plans, new-plans, unseen-plans, mistakes, fine, grammar or facts")
+    options.add_argument("--only", nargs="*", help="plans, new-plans, unseen-plans, mistakes, fine, grammar, facts or calculations")
     options.add_argument("--at-once", type=int, default=1, help="questions at the same time (OLLAMA_NUM_PARALLEL)")
     chosen = options.parse_args()
     for model in chosen.models:

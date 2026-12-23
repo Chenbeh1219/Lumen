@@ -5,6 +5,7 @@ import logging
 import random
 import secrets
 from contextlib import asynccontextmanager
+from datetime import date
 from typing import Literal
 from urllib.parse import urlsplit
 
@@ -16,8 +17,10 @@ from pydantic import BaseModel, Field, field_validator
 
 from . import coach, config, llm, prompts
 from .brain import Brain
+from .daily import Daily
 from .dictionary import Dictionary
 from .launcher import Launcher
+from .quiz import add_routes as add_quiz_page
 from .speech import Listener, SpeechError
 from .store import Store
 from .voice import NAME as UK_VOICE
@@ -95,6 +98,10 @@ class DictionaryWordIn(BaseModel):
     word: str = Field(min_length=1, max_length=60)
 
 
+class CardWordIn(BaseModel):
+    word: str = Field(min_length=1, max_length=40)
+
+
 class ReviewIn(BaseModel):
     id: int
     correct: bool
@@ -124,6 +131,7 @@ class Shortcut(BaseModel):
 
 class SettingsIn(BaseModel):
     level: Literal["A2", "B1", "B2", "C1"] | None = None
+    answer_length: Literal["short", "auto", "detailed"] | None = None
     corrections: bool | None = None
     online_facts: bool | None = None
     speak_replies: bool | None = None
@@ -143,6 +151,7 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
     listener = listener or Listener()
     speaker = speaker or Speaker()
     dictionary = dictionary or Dictionary(config.DICTIONARY_FILE)
+    daily = Daily(store)
     choices, background = {}, set()
     awake = {"ready": False, "trying": False}
 
@@ -426,6 +435,28 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
             raise HTTPException(404, "That word is not in the dictionary.")
         return saved_word(found["word"]) or store.add_word(**found)
 
+    # ---- words of the day ----
+
+    def sound_of(word):
+        """How to say a word, such as "/əˈbændən/". Only the dictionary knows it, and it may not be on this PC."""
+        entry = dictionary.look_up(word) if dictionary.ready else None
+        return f"/{entry['sound']}/" if entry and entry["sound"] and entry["word"].lower() == word.lower() else ""
+
+    @app.get("/api/daily")
+    def daily_cards():
+        day, level = date.today(), store.settings()["level"]
+        saved = {item["word"].lower() for item in store.words()}
+        return {"day": f"{day:%A}, {day.day} {day:%B}", "level": level,
+                "cards": [card._asdict() | {"sound": sound_of(card.word), "saved": card.word.lower() in saved} for card in daily.today(level, day)]}
+
+    @app.post("/api/daily/save")
+    def save_card(sent: CardWordIn):
+        """Puts the word of a card into My words. This also works when the AI is not running."""
+        card = daily.find(sent.word)
+        if not card:
+            raise HTTPException(404, "I can't find that card. Please reload the page.")
+        return saved_word(card.word) or store.add_word(card.word, card.meaning, card.example, card.part, sound_of(card.word), "card")
+
     # ---- words, quiz and coach panel ----
 
     @app.get("/api/words")
@@ -467,6 +498,8 @@ def create_app(store=None, launcher=None, listener=None, wake_ai=True, dictionar
     def panel():
         return {"mistakes": store.recent_mistakes(), "weak_points": store.weak_points(),
                 "due": len(store.due_words()), "words": store.words()[:4]}
+
+    add_quiz_page(app, store)
 
     # ---- the page ----
 
